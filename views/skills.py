@@ -5,7 +5,7 @@ import streamlit as st
 import pandas as pd
 import altair as alt
 
-BASE_PATH = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/Synthetic_Alumni_Data"
+BASE_PATH = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/App/Synthetic_Alumni_Data"
 SKILLS_CSV = os.path.join(BASE_PATH, "skills_interests.csv")
 
 

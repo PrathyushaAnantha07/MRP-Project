@@ -2,7 +2,7 @@ import pandas as pd
 
 def load_data():
     # TODO: if you move the CSVs, update this base_path
-    base_path = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/Synthetic_Alumni_Data"
+    base_path = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/App/Synthetic_Alumni_Data"
 
     alumni = pd.read_csv(f"{base_path}/alumni_profiles.csv")
     skills = pd.read_csv(f"{base_path}/skills_interests.csv")

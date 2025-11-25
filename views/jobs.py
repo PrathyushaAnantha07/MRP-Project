@@ -6,7 +6,7 @@ import altair as alt
 import os
 
 # 👇 adjust this path for your machine if needed
-BASE_PATH = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/Synthetic_Alumni_Data"
+BASE_PATH = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/App/Synthetic_Alumni_Data"
 DATA_PATH = os.path.join(BASE_PATH, "jobs_applications.csv")
 
 
