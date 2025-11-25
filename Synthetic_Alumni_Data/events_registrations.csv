@@ -1,0 +1,1001 @@
+registration_id,event_id,event_name,event_type,event_date,city,alumni_id,rsvp_status,invite_sent_date,registration_date,attended,check_in_time,channel,feedback_score
+1,35,Webinar: AI in Careers,Social,06/24/2024,San Diego,19,No Response,05/19/2024,,false,,SMS,
+2,38,Career Fair,Fundraiser,05/11/2025,Namasuba,983,Declined,04/19/2025,,false,,SMS,
+3,38,Regional Alumni Meetup,Fundraiser,05/28/2024,Majalengka,717,Going,05/03/2024,05/17/2024,true,05/28/2024,Email,4
+4,30,Tech Talk Series,Workshop,09/14/2024,Yanas,877,Interested,08/18/2024,08/31/2024,false,,App,
+5,28,Regional Alumni Meetup,Webinar,10/11/2025,Koina,293,No Response,09/15/2025,,false,,Social Media,
+6,43,Fundraising Gala,Fundraiser,07/25/2025,Stapleford,672,Interested,07/06/2025,07/09/2025,true,07/25/2025,SMS,4
+7,35,Tech Talk Series,Social,07/06/2024,Kasama,963,Declined,06/02/2024,,false,,Social Media,
+8,18,Startup Showcase,Webinar,04/09/2025,Oshnavīyeh,516,No Response,03/15/2025,,false,,App,
+9,21,Tech Talk Series,Fundraiser,05/13/2025,Leuwibuleud,311,Interested,04/15/2025,04/22/2025,true,05/13/2025,App,5
+10,18,Webinar: AI in Careers,Fundraiser,03/15/2025,Sungi Liput,950,Interested,01/31/2025,02/12/2025,true,03/15/2025,App,3
+11,18,Career Fair,Social,09/09/2025,Kafr Nubl,848,Interested,08/11/2025,08/25/2025,true,09/09/2025,App,5
+12,18,Young Alumni Social,Networking,08/25/2024,Shimen,383,Going,07/22/2024,08/01/2024,true,08/25/2024,Phone,5
+13,12,Alumni Networking Night,Fundraiser,11/08/2025,Porangatu,540,Going,10/16/2025,10/28/2025,true,11/08/2025,SMS,4
+14,11,Alumni Networking Night,Webinar,12/07/2025,Francisco I Madero,621,Declined,11/04/2025,,false,,App,
+15,22,Young Alumni Social,Social,07/31/2024,Lysychovo,745,Declined,06/16/2024,,false,,SMS,
+16,36,Webinar: AI in Careers,Networking,07/30/2025,Sololá,637,Declined,06/25/2025,,false,,Social Media,
+17,17,Webinar: AI in Careers,Webinar,10/15/2025,Tucson,929,Declined,09/21/2025,,false,,SMS,
+18,37,Homecoming Mixer,Networking,05/16/2024,Gibbons,742,Going,04/05/2024,04/07/2024,true,05/16/2024,Social Media,5
+19,17,Homecoming Mixer,Networking,05/31/2025,Växjö,392,Interested,05/01/2025,05/07/2025,true,05/31/2025,Phone,5
+20,25,Career Fair,Fundraiser,02/25/2024,Chicago,157,Declined,02/03/2024,,false,,SMS,
+21,50,Tech Talk Series,Webinar,07/10/2025,Thị Trấn Yên Phú,627,Interested,06/21/2025,07/06/2025,true,07/10/2025,Phone,3
+22,22,Mentorship Kickoff,Social,09/27/2024,Tiyuguan,450,Going,09/04/2024,09/08/2024,true,09/27/2024,SMS,4
+23,48,Startup Showcase,Career Fair,06/20/2024,Pandanrejokrajan,150,Going,05/27/2024,06/03/2024,true,06/20/2024,App,4
+24,24,Tech Talk Series,Social,06/11/2025,Mawu,400,No Response,05/12/2025,,false,,Social Media,
+25,17,Fundraising Gala,Webinar,12/22/2024,Leńcze,338,No Response,11/19/2024,,false,,Email,
+26,23,Startup Showcase,Career Fair,12/15/2024,Abades,19,Going,11/08/2024,11/11/2024,true,12/15/2024,Social Media,4
+27,49,Regional Alumni Meetup,Workshop,09/15/2025,Bularit,373,No Response,08/08/2025,,false,,Phone,
+28,7,Young Alumni Social,Social,06/15/2024,Niba,911,Interested,05/07/2024,05/15/2024,true,06/15/2024,Phone,4
+29,23,Young Alumni Social,Fundraiser,01/01/2025,Hezuo,332,Declined,11/25/2024,,false,,Social Media,
+30,23,Fundraising Gala,Webinar,08/17/2025,Līgatne,128,Interested,07/07/2025,07/13/2025,false,,Email,
+31,28,Webinar: AI in Careers,Webinar,06/12/2024,Bunigeulis,871,Declined,05/12/2024,,false,,Phone,
+32,43,Career Fair,Fundraiser,04/13/2025,Kegeyli Shahar,691,Declined,03/27/2025,,false,,Social Media,
+33,26,Regional Alumni Meetup,Networking,06/16/2025,Gnosjö,455,Going,05/03/2025,05/07/2025,true,06/16/2025,SMS,3
+34,23,Mentorship Kickoff,Networking,05/17/2024,Kaavi,61,Interested,04/29/2024,05/08/2024,false,,App,
+35,45,Mentorship Kickoff,Networking,02/20/2025,Seke,208,Declined,01/09/2025,,false,,SMS,
+36,43,Homecoming Mixer,Workshop,04/02/2025,Gegernoong,820,Interested,02/25/2025,03/08/2025,true,04/02/2025,SMS,4
+37,39,Webinar: AI in Careers,Webinar,03/03/2025,Yakimovo,22,Going,01/31/2025,02/15/2025,true,03/03/2025,Phone,3
+38,43,Homecoming Mixer,Webinar,04/07/2024,Rudna Mała,951,Interested,02/29/2024,03/12/2024,false,,Phone,
+39,28,Career Fair,Social,10/19/2025,Cimenga,895,Going,09/07/2025,09/14/2025,true,10/19/2025,SMS,3
+40,43,Homecoming Mixer,Networking,11/16/2024,Komyshnya,178,Declined,10/20/2024,,false,,Phone,
+41,46,Startup Showcase,Fundraiser,04/02/2024,Qinggis Han,73,Going,03/15/2024,03/25/2024,true,04/02/2024,App,4
+42,22,Webinar: AI in Careers,Networking,10/01/2025,Yichun,32,Declined,09/08/2025,,false,,Social Media,
+43,17,Mentorship Kickoff,Social,11/25/2024,Aygestan,556,Interested,11/06/2024,11/11/2024,true,11/25/2024,Social Media,5
+44,25,Tech Talk Series,Career Fair,08/07/2025,Ampelgading,105,Interested,07/04/2025,07/13/2025,true,08/07/2025,Phone,4
+45,31,Career Fair,Workshop,09/11/2025,Khāsh,785,Declined,08/25/2025,,false,,App,
+46,36,Webinar: AI in Careers,Webinar,07/06/2025,Quimper,464,Interested,06/10/2025,06/19/2025,true,07/06/2025,App,5
+47,26,Mentorship Kickoff,Social,04/26/2024,Santo Tomé,962,Going,03/12/2024,03/18/2024,true,04/26/2024,Phone,4
+48,44,Mentorship Kickoff,Social,07/24/2025,Jakartovice,180,Going,06/28/2025,07/13/2025,true,07/24/2025,App,3
+49,34,Homecoming Mixer,Networking,09/27/2024,Taklale,935,No Response,08/27/2024,,false,,SMS,
+50,6,Mentorship Kickoff,Networking,09/11/2024,Ibaraki,771,No Response,08/22/2024,,false,,Social Media,
+51,38,Mentorship Kickoff,Webinar,07/25/2024,Níkaia,563,Going,06/29/2024,07/10/2024,true,07/25/2024,Phone,5
+52,46,Career Fair,Fundraiser,06/29/2025,Peddie,841,Interested,05/19/2025,05/22/2025,false,,Social Media,
+53,34,Homecoming Mixer,Social,05/11/2024,Borovo,712,Interested,04/06/2024,04/21/2024,true,05/11/2024,App,3
+54,35,Young Alumni Social,Workshop,01/15/2024,Olympia,633,Going,12/08/2023,12/15/2023,true,01/15/2024,App,3
+55,31,Alumni Networking Night,Webinar,07/07/2024,Eskilstuna,179,Declined,05/25/2024,,false,,App,
+56,1,Tech Talk Series,Fundraiser,09/28/2025,Mahajanga,628,Going,09/13/2025,09/18/2025,true,09/28/2025,App,4
+57,32,Young Alumni Social,Fundraiser,10/11/2024,Sassandra,419,Going,08/30/2024,09/12/2024,true,10/11/2024,SMS,5
+58,38,Career Fair,Fundraiser,06/06/2025,Rędziny,588,Declined,05/05/2025,,false,,Email,
+59,35,Startup Showcase,Networking,09/23/2024,Hollola,415,Declined,08/17/2024,,false,,Email,
+60,23,Fundraising Gala,Networking,05/09/2024,Nytva,999,Going,04/12/2024,04/23/2024,true,05/09/2024,Social Media,3
+61,22,Homecoming Mixer,Social,10/03/2025,Margoyoso,51,No Response,08/29/2025,,false,,Email,
+62,47,Startup Showcase,Career Fair,02/22/2024,Zgornje Gorje,862,Going,01/20/2024,01/26/2024,true,02/22/2024,SMS,5
+63,30,Mentorship Kickoff,Workshop,01/23/2025,Orodo,132,Going,12/14/2024,12/23/2024,true,01/23/2025,Email,4
+64,49,Young Alumni Social,Fundraiser,01/31/2024,Pnikut,437,Interested,12/24/2023,01/03/2024,true,01/31/2024,SMS,4
+65,23,Regional Alumni Meetup,Networking,08/10/2024,Ordino,608,Declined,07/02/2024,,false,,Email,
+66,26,Startup Showcase,Workshop,06/19/2025,Shuanghekou,467,No Response,05/08/2025,,false,,SMS,
+67,6,Young Alumni Social,Networking,03/16/2024,Giado,840,Declined,02/23/2024,,false,,Email,
+68,33,Homecoming Mixer,Webinar,03/01/2024,Outeiro,265,Going,02/14/2024,02/25/2024,true,03/01/2024,Email,5
+69,1,Regional Alumni Meetup,Networking,07/14/2025,Kambia,322,Interested,06/15/2025,06/21/2025,true,07/14/2025,Social Media,4
+70,50,Young Alumni Social,Fundraiser,01/15/2024,Dongbang,655,No Response,12/08/2023,,false,,Social Media,
+71,29,Regional Alumni Meetup,Webinar,11/24/2025,Lương Bằng,97,Interested,10/27/2025,11/04/2025,false,,Social Media,
+72,19,Homecoming Mixer,Webinar,11/17/2024,Bègles,782,Interested,10/24/2024,10/31/2024,false,,SMS,
+73,6,Mentorship Kickoff,Workshop,05/18/2025,Jinrui,566,Interested,04/21/2025,05/04/2025,true,05/18/2025,Phone,4
+74,23,Career Fair,Workshop,09/21/2025,Kuncen,112,Declined,08/09/2025,,false,,Phone,
+75,30,Homecoming Mixer,Social,05/14/2024,Ligang,700,Going,04/29/2024,05/08/2024,true,05/14/2024,App,3
+76,43,Alumni Networking Night,Networking,01/01/2025,Kuala Lumpur,337,Going,11/26/2024,11/28/2024,true,01/01/2025,Social Media,5
+77,5,Homecoming Mixer,Webinar,08/02/2025,Totok,301,Going,06/24/2025,06/26/2025,true,08/02/2025,Phone,3
+78,35,Young Alumni Social,Fundraiser,10/25/2024,Gongdao,931,Declined,09/19/2024,,false,,Social Media,
+79,7,Startup Showcase,Social,08/18/2025,Busia,306,Interested,07/25/2025,08/05/2025,true,08/18/2025,Phone,3
+80,50,Regional Alumni Meetup,Networking,06/11/2025,Höllviken,868,Going,04/29/2025,05/10/2025,true,06/11/2025,Email,5
+81,37,Homecoming Mixer,Networking,01/04/2024,Uren’,337,Interested,11/20/2023,11/28/2023,false,,Social Media,
+82,25,Startup Showcase,Fundraiser,04/14/2024,Solna,840,Going,03/07/2024,03/21/2024,true,04/14/2024,Phone,4
+83,33,Fundraising Gala,Networking,05/20/2024,Butungan,84,Going,04/22/2024,05/04/2024,true,05/20/2024,Social Media,4
+84,14,Startup Showcase,Social,05/22/2024,Bīrganj,653,Interested,05/04/2024,05/11/2024,true,05/22/2024,App,4
+85,41,Homecoming Mixer,Fundraiser,04/24/2024,Brahin,657,Interested,03/13/2024,03/23/2024,false,,App,
+86,31,Mentorship Kickoff,Social,09/08/2024,Ul,617,Going,08/12/2024,08/20/2024,true,09/08/2024,Phone,3
+87,42,Tech Talk Series,Career Fair,06/13/2024,Hovtashen,680,Declined,05/10/2024,,false,,Social Media,
+88,35,Tech Talk Series,Workshop,01/31/2025,Seremban,936,No Response,12/24/2024,,false,,Social Media,
+89,44,Fundraising Gala,Career Fair,05/17/2025,Itatuba,733,Declined,04/03/2025,,false,,Phone,
+90,5,Young Alumni Social,Career Fair,10/26/2024,Ayacucho,661,Going,09/26/2024,10/07/2024,true,10/26/2024,App,5
+91,13,Young Alumni Social,Social,05/25/2024,Lipovljani,953,Going,04/16/2024,04/22/2024,true,05/25/2024,Email,3
+92,38,Alumni Networking Night,Networking,10/12/2024,Maungatapere,829,Interested,09/21/2024,10/02/2024,true,10/12/2024,Phone,5
+93,13,Young Alumni Social,Career Fair,11/21/2025,Talisay,144,Going,10/19/2025,10/29/2025,true,11/21/2025,Email,4
+94,24,Career Fair,Social,01/14/2024,Stockholm,225,Going,12/23/2023,12/29/2023,true,01/14/2024,Email,5
+95,20,Regional Alumni Meetup,Career Fair,09/30/2025,Guilhabreu,143,Interested,09/04/2025,09/15/2025,false,,App,
+96,30,Homecoming Mixer,Social,06/28/2025,Palapye,946,Going,06/06/2025,06/16/2025,true,06/28/2025,SMS,3
+97,12,Mentorship Kickoff,Career Fair,06/14/2025,Chiţcani,672,Interested,05/13/2025,05/17/2025,true,06/14/2025,Email,4
+98,1,Young Alumni Social,Networking,12/09/2025,Dongbang,807,Going,11/24/2025,11/29/2025,true,12/09/2025,SMS,5
+99,16,Tech Talk Series,Webinar,11/02/2025,Tilik,689,Declined,10/10/2025,,false,,SMS,
+100,46,Mentorship Kickoff,Fundraiser,12/05/2024,Cotorra,924,Going,11/16/2024,11/29/2024,true,12/05/2024,Phone,3
+101,47,Fundraising Gala,Fundraiser,07/07/2025,Carlos Tejedor,557,No Response,06/10/2025,,false,,App,
+102,45,Webinar: AI in Careers,Workshop,10/29/2025,Foz Giraldo,234,No Response,09/21/2025,,false,,Phone,
+103,13,Homecoming Mixer,Workshop,01/03/2025,Kanoni,255,Going,12/12/2024,12/14/2024,true,01/03/2025,SMS,3
+104,45,Regional Alumni Meetup,Networking,06/09/2025,Pucheng,208,Declined,05/01/2025,,false,,Phone,
+105,20,Startup Showcase,Webinar,09/29/2025,Bergen,300,Declined,08/19/2025,,false,,Email,
+106,4,Alumni Networking Night,Social,12/06/2025,Bodeh,346,Interested,10/28/2025,11/07/2025,true,12/06/2025,Phone,4
+107,30,Alumni Networking Night,Fundraiser,08/15/2025,Fenglin,478,No Response,07/02/2025,,false,,Email,
+108,40,Fundraising Gala,Networking,03/04/2025,Mulyoagung,437,Interested,01/24/2025,02/06/2025,true,03/04/2025,SMS,4
+109,48,Career Fair,Webinar,12/06/2024,Wartburg,814,Going,10/30/2024,11/09/2024,true,12/06/2024,Social Media,3
+110,31,Fundraising Gala,Networking,09/03/2024,Del Monte,369,Declined,08/02/2024,,false,,SMS,
+111,25,Webinar: AI in Careers,Career Fair,10/20/2024,Jinxiang,845,Interested,09/06/2024,09/16/2024,true,10/20/2024,Social Media,4
+112,11,Alumni Networking Night,Career Fair,05/02/2024,Lipnica Wielka,601,Interested,04/07/2024,04/14/2024,true,05/02/2024,App,3
+113,16,Alumni Networking Night,Workshop,12/08/2025,Satka,40,Interested,11/15/2025,11/27/2025,false,,Email,
+114,41,Alumni Networking Night,Social,09/17/2024,Plavsk,92,Interested,08/31/2024,09/15/2024,false,,Social Media,
+115,43,Startup Showcase,Workshop,04/14/2024,Jingjiao,949,Going,03/25/2024,04/01/2024,true,04/14/2024,Email,4
+116,3,Career Fair,Career Fair,09/19/2024,Tokarnia,356,Declined,08/22/2024,,false,,Email,
+117,7,Tech Talk Series,Webinar,04/13/2024,Bolaoit,345,Declined,03/22/2024,,false,,Social Media,
+118,27,Webinar: AI in Careers,Webinar,07/23/2025,Zorgo,748,Going,06/29/2025,07/11/2025,true,07/23/2025,Social Media,3
+119,18,Webinar: AI in Careers,Career Fair,10/11/2024,Ōdate,589,Declined,09/26/2024,,false,,App,
+120,43,Webinar: AI in Careers,Social,04/16/2024,Bendo,246,Interested,03/14/2024,03/29/2024,false,,Social Media,
+121,24,Alumni Networking Night,Workshop,02/26/2024,Ngulakan,965,Going,02/11/2024,02/17/2024,true,02/26/2024,App,5
+122,35,Tech Talk Series,Networking,01/31/2025,Roma,11,No Response,01/15/2025,,false,,App,
+123,37,Young Alumni Social,Career Fair,08/06/2024,Luoshe,389,Interested,06/28/2024,07/01/2024,false,,Phone,
+124,29,Homecoming Mixer,Fundraiser,01/19/2024,Lunen,297,Interested,01/02/2024,01/06/2024,true,01/19/2024,App,4
+125,49,Young Alumni Social,Networking,07/02/2025,Letlhakane,293,Declined,05/23/2025,,false,,Email,
+126,29,Alumni Networking Night,Webinar,02/08/2025,Norrköping,86,Going,01/11/2025,01/14/2025,true,02/08/2025,SMS,3
+127,5,Homecoming Mixer,Workshop,02/24/2024,Montpellier,368,No Response,01/16/2024,,false,,Social Media,
+128,39,Young Alumni Social,Social,07/15/2025,Cisewu,632,Interested,06/15/2025,06/24/2025,false,,Social Media,
+129,14,Career Fair,Social,03/25/2024,Sambuluan,354,Going,02/10/2024,02/18/2024,true,03/25/2024,Email,5
+130,15,Career Fair,Workshop,08/05/2025,Skutskär,769,Declined,07/14/2025,,false,,Email,
+131,18,Startup Showcase,Fundraiser,10/14/2024,São Luís,355,Going,09/04/2024,09/09/2024,true,10/14/2024,App,4
+132,10,Tech Talk Series,Fundraiser,08/28/2025,Jebba,153,Declined,07/17/2025,,false,,App,
+133,50,Regional Alumni Meetup,Career Fair,12/27/2025,Dongqianhu,434,Going,11/14/2025,11/17/2025,true,12/27/2025,Email,3
+134,44,Regional Alumni Meetup,Networking,07/23/2025,Rawson,595,Going,06/15/2025,06/21/2025,true,07/23/2025,Social Media,5
+135,18,Webinar: AI in Careers,Webinar,11/05/2024,Oklahoma City,622,Interested,10/20/2024,11/04/2024,false,,App,
+136,7,Mentorship Kickoff,Networking,02/02/2024,Sarmīn,63,Interested,01/17/2024,01/25/2024,true,02/02/2024,Social Media,5
+137,47,Career Fair,Webinar,12/26/2025,Mesker-Yurt,788,Interested,11/12/2025,11/22/2025,true,12/26/2025,Phone,4
+138,47,Young Alumni Social,Webinar,09/15/2024,Krajan,621,Going,08/19/2024,09/01/2024,true,09/15/2024,Email,4
+139,13,Regional Alumni Meetup,Fundraiser,11/19/2025,Viedma,387,Interested,10/31/2025,11/14/2025,true,11/19/2025,Social Media,3
+140,50,Mentorship Kickoff,Fundraiser,01/22/2024,Bauta,729,No Response,12/19/2023,,false,,Email,
+141,33,Homecoming Mixer,Workshop,10/22/2025,Mora,327,Interested,10/03/2025,10/12/2025,true,10/22/2025,Phone,4
+142,42,Homecoming Mixer,Webinar,08/26/2024,Trelleborg,869,Declined,08/04/2024,,false,,Phone,
+143,49,Fundraising Gala,Workshop,09/11/2025,Chechenglu,286,Interested,08/08/2025,08/13/2025,true,09/11/2025,Phone,3
+144,11,Webinar: AI in Careers,Workshop,06/21/2024,Houyu,796,Going,05/20/2024,06/01/2024,true,06/21/2024,Phone,4
+145,12,Startup Showcase,Workshop,10/19/2024,Obolensk,405,Interested,09/06/2024,09/18/2024,true,10/19/2024,Social Media,3
+146,50,Startup Showcase,Workshop,04/17/2025,Yuli,247,Interested,03/18/2025,04/01/2025,true,04/17/2025,Phone,5
+147,44,Startup Showcase,Workshop,10/16/2024,Tongzi,161,No Response,10/01/2024,,false,,Social Media,
+148,10,Webinar: AI in Careers,Career Fair,09/12/2024,Lanxi,88,Declined,08/25/2024,,false,,Phone,
+149,40,Alumni Networking Night,Career Fair,09/14/2025,Skotoússa,523,Going,08/24/2025,08/30/2025,true,09/14/2025,Social Media,5
+150,5,Fundraising Gala,Networking,11/23/2024,Claveria,737,Declined,10/31/2024,,false,,App,
+151,37,Mentorship Kickoff,Fundraiser,03/24/2025,Daciyao,266,Going,03/03/2025,03/07/2025,true,03/24/2025,App,4
+152,33,Tech Talk Series,Social,07/07/2024,Capayán,797,Declined,06/19/2024,,false,,SMS,
+153,24,Tech Talk Series,Career Fair,06/02/2025,Gllogjan,256,Interested,05/07/2025,05/13/2025,false,,App,
+154,33,Fundraising Gala,Workshop,12/15/2025,General Lavalle,953,Going,11/13/2025,11/20/2025,true,12/15/2025,SMS,4
+155,44,Homecoming Mixer,Fundraiser,08/31/2024,Khartsyz’k,275,Declined,08/09/2024,,false,,Email,
+156,26,Startup Showcase,Fundraiser,10/17/2024,Lairoka,290,Interested,09/29/2024,10/04/2024,true,10/17/2024,Social Media,5
+157,17,Tech Talk Series,Career Fair,02/06/2025,Nashville,63,Declined,12/30/2024,,false,,Social Media,
+158,26,Mentorship Kickoff,Workshop,01/01/2025,Dargaz,544,Declined,12/08/2024,,false,,SMS,
+159,21,Regional Alumni Meetup,Workshop,12/23/2025,Arvika,186,Interested,12/02/2025,12/05/2025,false,,App,
+160,24,Alumni Networking Night,Workshop,06/15/2025,Wailolung,112,Going,05/08/2025,05/20/2025,true,06/15/2025,Email,5
+161,36,Regional Alumni Meetup,Fundraiser,12/27/2024,Guandu,362,Interested,12/09/2024,12/13/2024,false,,Social Media,
+162,43,Tech Talk Series,Workshop,04/04/2025,Chaka,512,Going,03/18/2025,03/27/2025,true,04/04/2025,Phone,5
+163,20,Startup Showcase,Networking,10/01/2025,Sydney,776,Interested,08/23/2025,08/31/2025,false,,SMS,
+164,13,Young Alumni Social,Webinar,09/26/2025,Stoszowice,4,Declined,08/14/2025,,false,,SMS,
+165,18,Alumni Networking Night,Social,01/10/2024,Shiniu,340,Interested,12/22/2023,01/05/2024,false,,SMS,
+166,17,Mentorship Kickoff,Social,07/23/2025,Encontrados,376,Declined,06/15/2025,,false,,Phone,
+167,30,Alumni Networking Night,Webinar,08/22/2025,Nangahale,564,Interested,07/28/2025,08/11/2025,true,08/22/2025,Email,4
+168,13,Mentorship Kickoff,Webinar,09/05/2024,Taoyuan,275,Going,08/17/2024,08/20/2024,true,09/05/2024,Social Media,5
+169,22,Tech Talk Series,Career Fair,11/26/2024,Xiagang,598,Going,11/02/2024,11/13/2024,true,11/26/2024,SMS,3
+170,11,Alumni Networking Night,Networking,11/10/2025,Talabaan,25,Interested,10/24/2025,11/04/2025,true,11/10/2025,Phone,3
+171,20,Homecoming Mixer,Networking,08/22/2024,Yimamu,309,Going,07/29/2024,08/10/2024,true,08/22/2024,Phone,4
+172,31,Regional Alumni Meetup,Workshop,01/08/2025,Puerto Berrío,103,No Response,12/19/2024,,false,,App,
+173,36,Webinar: AI in Careers,Workshop,07/09/2024,Vrbovec,260,Going,05/31/2024,06/09/2024,false,,Phone,
+174,24,Fundraising Gala,Workshop,07/03/2024,Pesek,898,Interested,05/27/2024,06/06/2024,true,07/03/2024,Phone,4
+175,6,Mentorship Kickoff,Networking,09/01/2025,Pavia,455,Interested,08/10/2025,08/18/2025,true,09/01/2025,Social Media,5
+176,19,Homecoming Mixer,Webinar,05/06/2025,Potrero Grande,186,Declined,04/17/2025,,false,,Social Media,
+177,14,Startup Showcase,Webinar,11/02/2024,Bururi,824,Going,10/15/2024,10/20/2024,true,11/02/2024,App,4
+178,26,Career Fair,Social,12/29/2024,Piggs Peak,876,Interested,11/29/2024,12/04/2024,true,12/29/2024,Phone,3
+179,32,Career Fair,Workshop,02/01/2024,La Gacilly,136,Going,01/11/2024,01/18/2024,true,02/01/2024,SMS,4
+180,13,Tech Talk Series,Webinar,12/02/2024,Umunede,885,No Response,10/25/2024,,false,,Phone,
+181,22,Homecoming Mixer,Networking,11/09/2025,Querecotillo,65,Interested,10/15/2025,10/25/2025,false,,Phone,
+182,20,Tech Talk Series,Fundraiser,09/07/2025,Mozdok,805,Declined,08/13/2025,,false,,SMS,
+183,25,Regional Alumni Meetup,Social,06/22/2025,Golovinskiy,592,Going,06/07/2025,06/20/2025,true,06/22/2025,Phone,4
+184,45,Regional Alumni Meetup,Fundraiser,03/31/2025,Québec,314,Interested,02/15/2025,02/19/2025,true,03/31/2025,Email,5
+185,43,Alumni Networking Night,Career Fair,04/30/2024,Maloma,228,Interested,03/31/2024,04/06/2024,false,,App,
+186,11,Young Alumni Social,Workshop,10/20/2024,Miskolc,413,Going,09/16/2024,09/22/2024,true,10/20/2024,SMS,5
+187,42,Fundraising Gala,Career Fair,09/02/2024,Lashkar Gāh,484,Interested,07/27/2024,08/11/2024,true,09/02/2024,Social Media,4
+188,30,Career Fair,Fundraiser,11/02/2025,Chenji,928,Going,09/26/2025,09/28/2025,true,11/02/2025,Social Media,3
+189,22,Fundraising Gala,Social,09/29/2024,Mégara,665,Declined,09/02/2024,,false,,Social Media,
+190,5,Alumni Networking Night,Networking,07/21/2025,Yangchun,446,Declined,06/12/2025,,false,,Email,
+191,33,Mentorship Kickoff,Workshop,12/20/2024,Dnestrovsc,953,Going,11/15/2024,11/30/2024,true,12/20/2024,Email,4
+192,32,Young Alumni Social,Fundraiser,04/14/2025,Tyresö,514,Interested,03/25/2025,04/04/2025,false,,Social Media,
+193,45,Career Fair,Networking,04/01/2025,Vera Cruz,730,Declined,02/25/2025,,false,,Phone,
+194,38,Tech Talk Series,Fundraiser,12/06/2024,Şaḩam,279,Interested,11/10/2024,11/25/2024,true,12/06/2024,App,4
+195,12,Webinar: AI in Careers,Career Fair,04/13/2025,Kanggye-si,262,No Response,03/28/2025,,false,,Email,
+196,15,Homecoming Mixer,Career Fair,06/26/2024,Slobidka,857,Interested,06/02/2024,06/05/2024,false,,Phone,
+197,29,Homecoming Mixer,Career Fair,10/19/2024,Rio,232,Going,09/04/2024,09/17/2024,true,10/19/2024,Phone,5
+198,31,Alumni Networking Night,Workshop,03/10/2025,Jiakexi,976,No Response,02/04/2025,,false,,Email,
+199,10,Fundraising Gala,Fundraiser,04/27/2025,Sebegen,658,Interested,03/25/2025,03/31/2025,true,04/27/2025,Phone,4
+200,10,Homecoming Mixer,Workshop,09/28/2024,Cikondang,954,Interested,09/10/2024,09/24/2024,true,09/28/2024,Email,5
+201,31,Tech Talk Series,Career Fair,02/04/2025,Tomado,319,Interested,12/21/2024,12/30/2024,true,02/04/2025,Email,5
+202,34,Young Alumni Social,Career Fair,03/06/2025,San Quintin,214,Going,02/18/2025,02/21/2025,false,,Email,
+203,42,Startup Showcase,Social,07/14/2024,Murmansk,680,Interested,06/17/2024,06/24/2024,true,07/14/2024,SMS,4
+204,47,Fundraising Gala,Webinar,07/29/2025,Marigot,171,Interested,06/15/2025,06/27/2025,false,,App,
+205,25,Homecoming Mixer,Webinar,03/29/2024,Yaozhuang,466,Interested,03/02/2024,03/13/2024,true,03/29/2024,App,5
+206,4,Tech Talk Series,Career Fair,03/21/2025,Brangsi,121,Interested,02/05/2025,02/08/2025,true,03/21/2025,Phone,5
+207,2,Tech Talk Series,Fundraiser,04/11/2025,Jönköping,241,Interested,03/26/2025,04/10/2025,false,,Email,
+208,18,Regional Alumni Meetup,Networking,06/12/2025,Pilang,69,Interested,05/25/2025,05/27/2025,false,,Email,
+209,19,Tech Talk Series,Fundraiser,11/05/2025,Toki,606,Going,10/21/2025,10/30/2025,true,11/05/2025,Phone,3
+210,7,Tech Talk Series,Webinar,02/04/2024,Pickering,112,Going,12/31/2023,01/14/2024,true,02/04/2024,App,4
+211,35,Fundraising Gala,Career Fair,02/09/2025,Nyima,533,Interested,01/06/2025,01/19/2025,false,,App,
+212,24,Homecoming Mixer,Career Fair,01/27/2025,Ashikaga,446,Interested,01/08/2025,01/22/2025,true,01/27/2025,Email,5
+213,22,Alumni Networking Night,Social,04/27/2025,Wakkanai,307,Going,03/18/2025,03/23/2025,true,04/27/2025,Social Media,3
+214,23,Career Fair,Fundraiser,08/01/2024,Malanville,947,Interested,06/28/2024,07/03/2024,true,08/01/2024,Phone,3
+215,44,Regional Alumni Meetup,Networking,10/24/2025,Shangyong,491,Declined,09/19/2025,,false,,SMS,
+216,18,Webinar: AI in Careers,Webinar,11/19/2024,Rönninge,780,Going,10/20/2024,10/27/2024,false,,App,
+217,43,Fundraising Gala,Career Fair,12/20/2025,Lons-le-Saunier,802,Declined,11/18/2025,,false,,Phone,
+218,17,Regional Alumni Meetup,Webinar,02/22/2024,Guanchi,576,Declined,01/09/2024,,false,,Email,
+219,27,Fundraising Gala,Workshop,09/08/2025,Padangtikar,569,Interested,08/09/2025,08/15/2025,true,09/08/2025,Phone,4
+220,43,Regional Alumni Meetup,Career Fair,05/17/2025,Zhushan Chengguanzhen,82,Interested,04/26/2025,05/09/2025,false,,SMS,
+221,48,Tech Talk Series,Fundraiser,02/03/2024,Kebonagung,629,Interested,12/22/2023,12/30/2023,false,,Email,
+222,4,Alumni Networking Night,Workshop,05/03/2024,Arnhem,967,Going,03/31/2024,04/07/2024,true,05/03/2024,App,3
+223,28,Regional Alumni Meetup,Workshop,04/10/2024,Moreira de Geraz do Lima,946,Interested,03/26/2024,04/08/2024,true,04/10/2024,App,5
+224,6,Regional Alumni Meetup,Social,05/18/2025,Huamali,466,Interested,04/24/2025,04/30/2025,false,,SMS,
+225,3,Career Fair,Workshop,05/12/2024,Kargasok,919,Going,04/03/2024,04/18/2024,true,05/12/2024,Email,3
+226,33,Mentorship Kickoff,Career Fair,03/17/2024,Pateros,929,Going,02/22/2024,03/07/2024,true,03/17/2024,SMS,3
+227,10,Tech Talk Series,Social,02/05/2025,Burujul,354,Going,01/20/2025,01/28/2025,false,,Phone,
+228,23,Homecoming Mixer,Fundraiser,07/21/2025,R S,390,Declined,06/25/2025,,false,,Social Media,
+229,27,Mentorship Kickoff,Workshop,11/11/2024,Duut,705,Declined,09/29/2024,,false,,Social Media,
+230,2,Mentorship Kickoff,Social,07/02/2024,Den Chai,892,Interested,06/07/2024,06/21/2024,false,,SMS,
+231,41,Fundraising Gala,Workshop,07/10/2024,Maracaju,509,Interested,06/04/2024,06/12/2024,false,,App,
+232,28,Young Alumni Social,Workshop,02/13/2025,Lotoshino,615,Going,01/01/2025,01/13/2025,true,02/13/2025,App,4
+233,48,Fundraising Gala,Career Fair,11/30/2024,Auray,579,Going,10/24/2024,11/04/2024,true,11/30/2024,Social Media,3
+234,36,Regional Alumni Meetup,Webinar,12/07/2024,Cabrobó,196,Declined,11/16/2024,,false,,Social Media,
+235,32,Webinar: AI in Careers,Career Fair,03/22/2025,Tremembé,162,Going,02/10/2025,02/12/2025,true,03/22/2025,Phone,5
+236,33,Young Alumni Social,Social,08/02/2024,Xieji,465,Declined,06/20/2024,,false,,Email,
+237,23,Mentorship Kickoff,Workshop,02/05/2025,Anjirserapat,283,Going,12/23/2024,12/31/2024,true,02/05/2025,App,4
+238,41,Mentorship Kickoff,Workshop,05/12/2024,Kalyny,439,Declined,03/29/2024,,false,,Email,
+239,35,Mentorship Kickoff,Social,06/18/2025,Tarariras,756,Interested,05/12/2025,05/27/2025,true,06/18/2025,Email,4
+240,1,Alumni Networking Night,Networking,05/21/2024,Turku,526,Going,05/04/2024,05/15/2024,true,05/21/2024,SMS,3
+241,26,Tech Talk Series,Fundraiser,02/08/2025,Playas,433,Going,01/15/2025,01/18/2025,true,02/08/2025,Phone,5
+242,15,Young Alumni Social,Workshop,04/13/2025,Jenamas,626,Going,02/28/2025,03/07/2025,true,04/13/2025,SMS,3
+243,48,Startup Showcase,Workshop,02/22/2024,Kingscourt,662,Declined,01/13/2024,,false,,App,
+244,5,Regional Alumni Meetup,Workshop,02/01/2024,Zhenqian,585,Interested,12/27/2023,12/30/2023,false,,Phone,
+245,27,Young Alumni Social,Webinar,05/06/2025,Buenlag,982,Declined,04/19/2025,,false,,Phone,
+246,34,Alumni Networking Night,Social,02/25/2024,Wangong,967,Going,01/30/2024,02/13/2024,true,02/25/2024,App,5
+247,7,Homecoming Mixer,Networking,01/17/2024,Masantol,909,Going,12/26/2023,01/04/2024,true,01/17/2024,Social Media,3
+248,48,Career Fair,Social,02/13/2025,Bryan,908,Interested,01/08/2025,01/20/2025,true,02/13/2025,Email,5
+249,42,Tech Talk Series,Career Fair,06/07/2024,Aleksandrovka,698,Going,04/23/2024,04/28/2024,true,06/07/2024,SMS,3
+250,36,Fundraising Gala,Fundraiser,08/13/2025,Tarumizu,381,Going,07/08/2025,07/14/2025,true,08/13/2025,App,4
+251,35,Alumni Networking Night,Career Fair,07/03/2024,Iñapari,564,Interested,06/10/2024,06/17/2024,true,07/03/2024,App,4
+252,31,Young Alumni Social,Networking,10/26/2025,Flores da Cunha,472,Declined,09/23/2025,,false,,App,
+253,19,Young Alumni Social,Workshop,07/31/2024,Banaran,852,Going,07/10/2024,07/16/2024,true,07/31/2024,App,3
+254,6,Homecoming Mixer,Fundraiser,02/05/2024,Tamontaka,619,Declined,01/14/2024,,false,,Email,
+255,11,Homecoming Mixer,Networking,07/02/2025,Levandeira,554,Declined,06/13/2025,,false,,Email,
+256,14,Startup Showcase,Career Fair,06/10/2024,Banjar Parekan,125,Declined,05/09/2024,,false,,SMS,
+257,18,Mentorship Kickoff,Webinar,07/16/2025,Loket,316,No Response,06/07/2025,,false,,SMS,
+258,26,Fundraising Gala,Workshop,10/08/2025,San Calixto,826,Declined,09/09/2025,,false,,App,
+259,7,Fundraising Gala,Networking,09/20/2025,Bīrganj,400,No Response,08/19/2025,,false,,Social Media,
+260,42,Mentorship Kickoff,Social,01/04/2025,Buliran Segundo,982,Going,11/29/2024,12/01/2024,true,01/04/2025,Social Media,3
+261,48,Webinar: AI in Careers,Webinar,09/29/2025,Xingcheng,395,Interested,08/22/2025,08/26/2025,false,,Phone,
+262,23,Webinar: AI in Careers,Social,11/15/2025,Rato,2,Going,10/02/2025,10/14/2025,true,11/15/2025,Email,4
+263,26,Fundraising Gala,Fundraiser,02/24/2025,Jelcz,134,Going,02/02/2025,02/15/2025,true,02/24/2025,SMS,5
+264,44,Webinar: AI in Careers,Career Fair,08/26/2024,Balrothery,807,No Response,07/30/2024,,false,,Phone,
+265,2,Fundraising Gala,Workshop,05/01/2025,Syriam,712,Going,04/10/2025,04/25/2025,true,05/01/2025,Phone,5
+266,41,Webinar: AI in Careers,Webinar,08/20/2024,Manika,634,Declined,08/04/2024,,false,,SMS,
+267,49,Webinar: AI in Careers,Social,03/24/2025,Xiamazhuang,459,Interested,02/22/2025,03/01/2025,true,03/24/2025,Phone,4
+268,39,Startup Showcase,Social,02/28/2024,Araçatuba,914,Interested,01/15/2024,01/25/2024,false,,Email,
+269,5,Webinar: AI in Careers,Career Fair,02/12/2024,Ukmerge,929,Going,01/22/2024,01/29/2024,true,02/12/2024,SMS,4
+270,49,Startup Showcase,Workshop,11/15/2024,Henghe,596,Interested,10/27/2024,11/09/2024,false,,Social Media,
+271,25,Mentorship Kickoff,Webinar,01/07/2024,Mników,529,Going,12/05/2023,12/11/2023,true,01/07/2024,Phone,3
+272,16,Career Fair,Career Fair,03/01/2024,Sendang,141,Declined,02/13/2024,,false,,Social Media,
+273,13,Alumni Networking Night,Career Fair,05/17/2025,Sūq ar Rabū‘,78,Going,04/12/2025,04/14/2025,true,05/17/2025,Social Media,3
+274,24,Regional Alumni Meetup,Networking,11/30/2025,Yaodu,477,Interested,11/02/2025,11/06/2025,true,11/30/2025,Email,4
+275,7,Webinar: AI in Careers,Webinar,07/15/2024,Dzyatlava,914,Declined,06/30/2024,,false,,SMS,
+276,30,Startup Showcase,Social,11/22/2024,Gostynin,971,Declined,11/06/2024,,false,,App,
+277,5,Young Alumni Social,Networking,01/12/2024,Tongzilin,704,Declined,12/07/2023,,false,,App,
+278,8,Startup Showcase,Workshop,02/26/2024,Arendal,25,Interested,02/02/2024,02/05/2024,true,02/26/2024,Phone,5
+279,32,Startup Showcase,Webinar,10/21/2024,Nanlin,43,Going,09/16/2024,09/29/2024,true,10/21/2024,App,3
+280,31,Startup Showcase,Webinar,06/03/2025,Leticia,229,Going,04/20/2025,04/28/2025,true,06/03/2025,Phone,5
+281,12,Career Fair,Workshop,03/23/2025,Arles,476,Declined,02/22/2025,,false,,Social Media,
+282,34,Homecoming Mixer,Workshop,06/06/2025,San Rafael,727,Going,04/30/2025,05/04/2025,true,06/06/2025,Email,4
+283,40,Regional Alumni Meetup,Career Fair,10/14/2025,Kaura Namoda,738,No Response,09/19/2025,,false,,App,
+284,46,Regional Alumni Meetup,Networking,01/16/2025,Järna,167,Interested,12/11/2024,12/22/2024,true,01/16/2025,Phone,5
+285,10,Career Fair,Fundraiser,03/17/2024,Tayu,492,Declined,02/08/2024,,false,,SMS,
+286,18,Alumni Networking Night,Networking,06/21/2025,Extremoz,595,No Response,05/25/2025,,false,,Email,
+287,17,Webinar: AI in Careers,Webinar,07/14/2024,Bromma,939,Declined,05/30/2024,,false,,Phone,
+288,41,Regional Alumni Meetup,Social,08/18/2025,Rathangan,447,Interested,07/18/2025,07/25/2025,true,08/18/2025,SMS,5
+289,20,Fundraising Gala,Webinar,09/04/2025,Jasień,568,Going,07/21/2025,08/02/2025,true,09/04/2025,Phone,5
+290,34,Webinar: AI in Careers,Webinar,11/23/2025,Eksjö,496,Interested,10/10/2025,10/22/2025,true,11/23/2025,Phone,4
+291,12,Fundraising Gala,Workshop,02/10/2025,Santo Estêvão,396,Declined,01/17/2025,,false,,App,
+292,1,Webinar: AI in Careers,Webinar,08/17/2024,Boisbriand,835,Going,07/23/2024,07/27/2024,true,08/17/2024,SMS,3
+293,30,Homecoming Mixer,Social,11/21/2024,Seremban,13,Going,10/18/2024,10/25/2024,true,11/21/2024,App,5
+294,15,Career Fair,Fundraiser,03/30/2024,Beyla,924,Interested,02/27/2024,03/04/2024,true,03/30/2024,Phone,4
+295,28,Tech Talk Series,Webinar,07/30/2025,Los Pinos,879,Going,06/28/2025,07/07/2025,true,07/30/2025,App,3
+296,18,Startup Showcase,Webinar,10/11/2025,Zouma,997,Interested,09/01/2025,09/11/2025,false,,Email,
+297,43,Mentorship Kickoff,Career Fair,10/03/2024,Bajiao,704,Going,08/25/2024,08/30/2024,true,10/03/2024,Social Media,5
+298,13,Homecoming Mixer,Social,07/23/2024,Brody,496,Going,06/27/2024,06/30/2024,true,07/23/2024,Email,3
+299,18,Career Fair,Workshop,08/12/2024,Tijucas,844,No Response,07/10/2024,,false,,App,
+300,45,Young Alumni Social,Networking,06/20/2024,Lárdos,897,Going,05/26/2024,06/08/2024,true,06/20/2024,Email,4
+301,17,Young Alumni Social,Networking,09/01/2024,Moutsamoudou,943,Going,07/31/2024,08/04/2024,true,09/01/2024,Email,4
+302,3,Fundraising Gala,Social,04/02/2025,Kalianyar Selatan,498,Interested,02/18/2025,02/24/2025,true,04/02/2025,App,3
+303,11,Webinar: AI in Careers,Workshop,06/07/2024,Vairão,31,Interested,05/04/2024,05/14/2024,false,,Social Media,
+304,50,Career Fair,Networking,02/11/2025,Sacramento,505,Interested,01/22/2025,02/03/2025,true,02/11/2025,Email,5
+305,43,Mentorship Kickoff,Networking,12/31/2024,Anuchino,221,No Response,12/15/2024,,false,,SMS,
+306,48,Regional Alumni Meetup,Fundraiser,12/16/2024,Nesovice,584,Interested,11/19/2024,12/03/2024,true,12/16/2024,SMS,4
+307,19,Young Alumni Social,Fundraiser,11/23/2024,Lyon,14,Declined,11/04/2024,,false,,SMS,
+308,36,Alumni Networking Night,Webinar,06/07/2025,Cawayan,533,Going,05/04/2025,05/14/2025,true,06/07/2025,Phone,4
+309,11,Startup Showcase,Fundraiser,01/29/2025,Cihurip Satu,848,Declined,12/20/2024,,false,,Social Media,
+310,29,Homecoming Mixer,Workshop,10/10/2024,Gamay,548,Declined,09/20/2024,,false,,Email,
+311,3,Career Fair,Workshop,09/20/2024,Vanino,331,Going,08/21/2024,08/26/2024,true,09/20/2024,SMS,5
+312,1,Regional Alumni Meetup,Workshop,01/04/2024,Dalarik,906,Interested,12/10/2023,12/21/2023,true,01/04/2024,Email,5
+313,19,Startup Showcase,Networking,09/26/2025,Vicente Guerrero,901,Going,09/05/2025,09/07/2025,false,,Phone,
+314,2,Career Fair,Webinar,10/06/2024,Oxelösund,222,Going,09/21/2024,10/06/2024,true,10/06/2024,Email,4
+315,37,Career Fair,Workshop,05/14/2025,Krajan,72,Going,04/19/2025,04/25/2025,true,05/14/2025,Phone,4
+316,43,Fundraising Gala,Social,10/20/2025,Ergong,802,Interested,09/10/2025,09/22/2025,false,,Email,
+317,19,Webinar: AI in Careers,Career Fair,01/02/2024,Borodinskiy,735,Interested,11/20/2023,11/29/2023,false,,Phone,
+318,31,Webinar: AI in Careers,Career Fair,12/02/2025,Heby,790,Interested,11/08/2025,11/15/2025,false,,Social Media,
+319,12,Tech Talk Series,Fundraiser,11/28/2025,Darband,184,Going,11/01/2025,11/13/2025,true,11/28/2025,App,5
+320,23,Fundraising Gala,Fundraiser,05/06/2025,Uva,859,Going,03/29/2025,04/06/2025,true,05/06/2025,SMS,5
+321,45,Young Alumni Social,Networking,11/23/2024,Karangturi,272,Going,10/13/2024,10/17/2024,true,11/23/2024,Social Media,4
+322,25,Young Alumni Social,Webinar,06/12/2025,Tarragona,230,Interested,05/07/2025,05/20/2025,true,06/12/2025,SMS,3
+323,15,Webinar: AI in Careers,Fundraiser,07/01/2025,Shuangbaiyang,105,Going,05/20/2025,05/23/2025,true,07/01/2025,Email,3
+324,24,Mentorship Kickoff,Social,09/07/2024,Golub-Dobrzyń,805,Declined,07/30/2024,,false,,Phone,
+325,43,Homecoming Mixer,Networking,04/06/2024,Valtelheiro,758,Going,02/27/2024,03/02/2024,false,,Social Media,
+326,17,Fundraising Gala,Networking,03/13/2024,Yixi,77,Declined,02/18/2024,,false,,Social Media,
+327,34,Startup Showcase,Social,03/05/2024,Sangiyn Dalay,687,Going,01/25/2024,02/05/2024,true,03/05/2024,SMS,4
+328,21,Young Alumni Social,Career Fair,12/23/2024,Cambridge,937,Interested,11/14/2024,11/20/2024,true,12/23/2024,Phone,4
+329,29,Homecoming Mixer,Networking,04/12/2025,Pouso Alegre,579,Going,03/01/2025,03/06/2025,true,04/12/2025,Social Media,5
+330,16,Young Alumni Social,Social,07/02/2024,Condega,363,Going,05/30/2024,06/08/2024,true,07/02/2024,Phone,5
+331,14,Fundraising Gala,Social,03/23/2024,Pyshchug,333,Interested,02/29/2024,03/15/2024,true,03/23/2024,SMS,3
+332,2,Webinar: AI in Careers,Networking,08/27/2024,Buenavista,79,Going,07/15/2024,07/27/2024,true,08/27/2024,App,5
+333,2,Webinar: AI in Careers,Career Fair,02/24/2025,Bang Racham,885,Interested,01/30/2025,02/06/2025,true,02/24/2025,Email,5
+334,41,Fundraising Gala,Fundraiser,05/09/2025,Pachīr wa Āgām,227,Interested,04/07/2025,04/13/2025,false,,Phone,
+335,42,Mentorship Kickoff,Webinar,09/12/2024,Mersa Matruh,159,Going,08/15/2024,08/21/2024,true,09/12/2024,Email,4
+336,26,Career Fair,Workshop,05/01/2024,Chiantla,826,Going,03/24/2024,03/27/2024,false,,SMS,
+337,47,Startup Showcase,Webinar,12/22/2024,Licupis,722,Going,12/03/2024,12/14/2024,true,12/22/2024,App,4
+338,22,Career Fair,Workshop,12/01/2025,Yolöten,753,Declined,10/29/2025,,false,,Social Media,
+339,12,Young Alumni Social,Workshop,08/07/2024,Shetan,825,Going,06/28/2024,07/10/2024,true,08/07/2024,Phone,3
+340,14,Tech Talk Series,Webinar,01/09/2025,Sơn Hà,536,Declined,12/02/2024,,false,,App,
+341,42,Tech Talk Series,Fundraiser,10/06/2024,Tríkeri,692,Interested,09/09/2024,09/18/2024,true,10/06/2024,Email,5
+342,19,Mentorship Kickoff,Social,02/20/2024,Fauske,64,Going,01/28/2024,01/30/2024,true,02/20/2024,App,3
+343,29,Startup Showcase,Webinar,02/21/2025,Slavyanovo,2,Interested,02/02/2025,02/11/2025,true,02/21/2025,Social Media,5
+344,47,Career Fair,Webinar,08/01/2024,Ussuriysk,772,No Response,06/19/2024,,false,,Social Media,
+345,10,Tech Talk Series,Networking,01/24/2025,Göteborg,369,Going,12/25/2024,12/31/2024,true,01/24/2025,Phone,5
+346,3,Tech Talk Series,Workshop,11/04/2025,Resistencia,171,Going,09/28/2025,10/12/2025,true,11/04/2025,Social Media,4
+347,7,Webinar: AI in Careers,Fundraiser,10/22/2024,Benchu,397,Going,09/10/2024,09/16/2024,true,10/22/2024,SMS,5
+348,12,Career Fair,Networking,07/14/2024,Novokizhinginsk,459,Going,06/07/2024,06/10/2024,true,07/14/2024,Email,3
+349,21,Alumni Networking Night,Fundraiser,06/02/2025,Iguape,2,No Response,04/19/2025,,false,,SMS,
+350,9,Webinar: AI in Careers,Fundraiser,03/22/2025,Adiaké,79,No Response,02/07/2025,,false,,SMS,
+351,27,Career Fair,Social,10/05/2024,Matagbak,226,Going,09/11/2024,09/22/2024,true,10/05/2024,SMS,5
+352,50,Career Fair,Fundraiser,03/27/2025,Kota Kinabalu,647,Declined,02/17/2025,,false,,Phone,
+353,32,Mentorship Kickoff,Fundraiser,06/25/2024,Usagara,965,Interested,06/06/2024,06/16/2024,true,06/25/2024,App,5
+354,47,Tech Talk Series,Workshop,03/16/2025,Las Vegas,641,Interested,02/18/2025,03/02/2025,true,03/16/2025,App,5
+355,1,Startup Showcase,Fundraiser,11/26/2024,Vale Covo,702,Going,10/13/2024,10/27/2024,true,11/26/2024,App,3
+356,13,Webinar: AI in Careers,Webinar,04/24/2025,Silihe,650,Going,03/20/2025,03/28/2025,true,04/24/2025,SMS,4
+357,1,Alumni Networking Night,Fundraiser,05/17/2024,Puck,161,No Response,04/14/2024,,false,,Social Media,
+358,6,Tech Talk Series,Career Fair,07/28/2024,Hengtanggang,623,Declined,07/02/2024,,false,,Social Media,
+359,14,Regional Alumni Meetup,Webinar,03/09/2025,Gus’-Zheleznyy,342,Going,02/18/2025,03/03/2025,true,03/09/2025,Email,5
+360,49,Webinar: AI in Careers,Webinar,10/30/2025,Dole,910,Going,10/15/2025,10/28/2025,true,10/30/2025,SMS,5
+361,2,Startup Showcase,Social,10/15/2025,Kluczbork,710,Interested,09/09/2025,09/13/2025,true,10/15/2025,SMS,3
+362,8,Homecoming Mixer,Workshop,12/17/2025,Mgandu,830,Interested,11/28/2025,12/12/2025,true,12/17/2025,Social Media,5
+363,22,Homecoming Mixer,Fundraiser,09/01/2025,Aozou,416,No Response,08/05/2025,,false,,SMS,
+364,25,Startup Showcase,Webinar,06/18/2024,Sayama,587,Going,06/01/2024,06/13/2024,true,06/18/2024,SMS,4
+365,35,Mentorship Kickoff,Social,07/31/2024,Aryiropoúlion,439,No Response,07/04/2024,,false,,App,
+366,17,Young Alumni Social,Networking,10/23/2025,Talagante,85,Declined,09/12/2025,,false,,Email,
+367,22,Regional Alumni Meetup,Social,05/26/2025,Kilcullen,389,Going,04/26/2025,05/10/2025,true,05/26/2025,Email,3
+368,13,Career Fair,Workshop,07/23/2025,Granja,686,Interested,06/13/2025,06/19/2025,true,07/23/2025,Social Media,3
+369,49,Regional Alumni Meetup,Webinar,07/01/2025,Huaqiao,793,Going,06/11/2025,06/16/2025,false,,App,
+370,5,Webinar: AI in Careers,Workshop,11/10/2024,Alor Setar,668,Going,10/12/2024,10/14/2024,true,11/10/2024,Phone,4
+371,16,Young Alumni Social,Networking,09/04/2025,Vyšší Brod,479,Going,07/31/2025,08/10/2025,true,09/04/2025,Social Media,3
+372,42,Homecoming Mixer,Career Fair,06/20/2025,Laxiong,772,Interested,05/10/2025,05/14/2025,true,06/20/2025,Email,5
+373,21,Startup Showcase,Social,12/21/2024,Mudanjiang,242,Going,11/17/2024,12/01/2024,true,12/21/2024,SMS,4
+374,10,Alumni Networking Night,Networking,02/18/2024,Jianshe,839,Interested,01/06/2024,01/20/2024,true,02/18/2024,SMS,3
+375,33,Mentorship Kickoff,Webinar,08/08/2025,Kohtla-Järve,834,Interested,07/12/2025,07/23/2025,false,,Email,
+376,13,Young Alumni Social,Webinar,07/26/2024,Wangqingtuo,31,Declined,07/10/2024,,false,,Social Media,
+377,7,Webinar: AI in Careers,Career Fair,03/09/2024,Tariji,652,No Response,02/03/2024,,false,,Phone,
+378,21,Mentorship Kickoff,Fundraiser,09/13/2024,Lukulu,582,Going,08/01/2024,08/05/2024,true,09/13/2024,Email,5
+379,5,Alumni Networking Night,Fundraiser,12/15/2025,Puyang,888,Going,11/21/2025,12/06/2025,false,,SMS,
+380,32,Tech Talk Series,Career Fair,10/23/2024,Beja,862,Going,09/17/2024,09/26/2024,true,10/23/2024,App,5
+381,9,Webinar: AI in Careers,Social,08/17/2025,Shiqiao,36,Declined,07/17/2025,,false,,App,
+382,33,Young Alumni Social,Networking,04/26/2025,Mora,818,Going,04/11/2025,04/14/2025,true,04/26/2025,Phone,4
+383,31,Young Alumni Social,Networking,08/19/2024,Hajeom,705,Declined,07/29/2024,,false,,Social Media,
+384,6,Homecoming Mixer,Workshop,03/19/2024,Fresno,653,Going,02/29/2024,03/15/2024,false,,Social Media,
+385,9,Webinar: AI in Careers,Workshop,03/18/2025,Tojal,644,No Response,02/01/2025,,false,,App,
+386,40,Webinar: AI in Careers,Workshop,10/13/2024,Cái Nhum,917,Going,09/28/2024,10/04/2024,true,10/13/2024,Email,3
+387,16,Fundraising Gala,Social,05/14/2024,Rio Claro,631,Declined,04/27/2024,,false,,Social Media,
+388,36,Career Fair,Workshop,05/18/2025,Piquillín,175,Going,04/04/2025,04/06/2025,false,,Social Media,
+389,8,Alumni Networking Night,Social,12/29/2025,Petrovskoye,932,Interested,11/14/2025,11/17/2025,true,12/29/2025,Social Media,4
+390,28,Mentorship Kickoff,Webinar,05/09/2025,Landerneau,719,Interested,04/07/2025,04/13/2025,true,05/09/2025,App,5
+391,30,Alumni Networking Night,Fundraiser,08/18/2025,Santo Adrião Vizela,508,Declined,07/17/2025,,false,,Phone,
+392,34,Career Fair,Social,01/06/2024,La Esperanza,310,No Response,11/22/2023,,false,,App,
+393,7,Mentorship Kickoff,Networking,10/12/2025,Novyy Svit,596,Interested,09/14/2025,09/20/2025,false,,SMS,
+394,1,Career Fair,Workshop,08/11/2025,Qimantage,215,Going,07/17/2025,07/29/2025,true,08/11/2025,App,4
+395,6,Alumni Networking Night,Fundraiser,08/09/2025,Tojeira,777,Going,06/29/2025,07/04/2025,true,08/09/2025,Email,5
+396,32,Young Alumni Social,Social,06/23/2025,Matviyivka,896,Interested,05/22/2025,06/05/2025,true,06/23/2025,Social Media,4
+397,28,Alumni Networking Night,Career Fair,03/19/2024,Taiyang,537,Going,02/13/2024,02/28/2024,true,03/19/2024,Social Media,4
+398,46,Tech Talk Series,Social,10/09/2024,Si Racha,350,Going,09/17/2024,09/27/2024,true,10/09/2024,Email,4
+399,1,Regional Alumni Meetup,Fundraiser,08/10/2025,Minle,496,Going,07/09/2025,07/19/2025,true,08/10/2025,Email,4
+400,11,Career Fair,Networking,10/15/2024,Panggungsari,815,Going,09/13/2024,09/18/2024,true,10/15/2024,Social Media,3
+401,17,Young Alumni Social,Webinar,11/29/2025,Peukanbada,249,Declined,10/28/2025,,false,,SMS,
+402,39,Career Fair,Social,10/24/2025,Huichang,469,Interested,09/19/2025,10/02/2025,true,10/24/2025,App,5
+403,42,Regional Alumni Meetup,Career Fair,10/02/2024,Shangyanzhuang,276,Interested,09/06/2024,09/12/2024,false,,SMS,
+404,3,Regional Alumni Meetup,Social,12/10/2024,Béthune,700,Going,11/20/2024,11/24/2024,true,12/10/2024,App,5
+405,49,Homecoming Mixer,Workshop,08/12/2024,Xinxing,223,Declined,07/08/2024,,false,,Email,
+406,50,Startup Showcase,Social,04/17/2024,Dualing,626,No Response,03/16/2024,,false,,Phone,
+407,23,Career Fair,Social,09/23/2024,Povarovo,44,Going,09/06/2024,09/15/2024,false,,App,
+408,28,Alumni Networking Night,Webinar,12/05/2025,As Sab‘ Biyār,563,Interested,10/24/2025,11/03/2025,false,,SMS,
+409,38,Startup Showcase,Webinar,02/20/2024,Ufa,203,Declined,01/26/2024,,false,,SMS,
+410,36,Regional Alumni Meetup,Social,03/10/2025,Bhātpāra Abhaynagar,352,Interested,02/09/2025,02/14/2025,true,03/10/2025,Email,5
+411,31,Young Alumni Social,Career Fair,11/07/2025,Naga,491,Declined,10/15/2025,,false,,App,
+412,44,Alumni Networking Night,Networking,01/30/2025,Edsbyn,630,Interested,12/18/2024,12/27/2024,false,,Email,
+413,47,Webinar: AI in Careers,Networking,06/16/2024,Brondong,806,Going,05/26/2024,06/02/2024,true,06/16/2024,App,3
+414,9,Young Alumni Social,Career Fair,01/27/2024,Burgaltay,657,Declined,01/06/2024,,false,,Phone,
+415,26,Mentorship Kickoff,Webinar,05/30/2025,Nice,221,Going,05/12/2025,05/27/2025,true,05/30/2025,App,5
+416,13,Homecoming Mixer,Workshop,07/02/2025,Camp Thorel,717,Interested,05/26/2025,05/28/2025,false,,Social Media,
+417,36,Startup Showcase,Webinar,12/12/2025,Jiubao,49,Interested,11/13/2025,11/16/2025,false,,App,
+418,6,Startup Showcase,Workshop,02/22/2024,Timurjaya,478,No Response,02/04/2024,,false,,Email,
+419,44,Fundraising Gala,Career Fair,02/08/2024,Cruz das Almas,182,No Response,01/12/2024,,false,,Email,
+420,49,Alumni Networking Night,Fundraiser,12/21/2025,Kansas City,235,Declined,11/10/2025,,false,,Phone,
+421,2,Young Alumni Social,Career Fair,07/10/2024,Sanhui,136,Going,06/20/2024,06/26/2024,true,07/10/2024,Email,4
+422,19,Homecoming Mixer,Networking,09/13/2024,Kelīshād va Sūdarjān,888,No Response,08/07/2024,,false,,Email,
+423,47,Tech Talk Series,Workshop,11/18/2024,Kinatakutan,88,Declined,10/31/2024,,false,,Phone,
+424,32,Alumni Networking Night,Networking,07/10/2024,Heerlen,263,Going,06/03/2024,06/07/2024,true,07/10/2024,SMS,3
+425,42,Webinar: AI in Careers,Workshop,02/22/2025,Pitogo,538,Going,01/09/2025,01/22/2025,false,,Phone,
+426,48,Young Alumni Social,Workshop,07/24/2025,Los Algarrobos,390,Going,06/16/2025,06/21/2025,false,,App,
+427,48,Webinar: AI in Careers,Networking,06/20/2025,Pasirhuni,699,No Response,05/24/2025,,false,,Email,
+428,19,Regional Alumni Meetup,Workshop,03/19/2024,Beit Horon,11,No Response,02/27/2024,,false,,Email,
+429,25,Tech Talk Series,Career Fair,09/16/2025,Stockholm,892,Going,08/12/2025,08/27/2025,true,09/16/2025,App,3
+430,3,Young Alumni Social,Career Fair,09/24/2025,Koktal,226,Interested,08/16/2025,08/29/2025,true,09/24/2025,Email,4
+431,36,Homecoming Mixer,Social,02/28/2024,La Rochelle,842,Interested,01/15/2024,01/26/2024,false,,App,
+432,36,Career Fair,Webinar,06/05/2025,Bom Despacho,403,Going,05/20/2025,05/27/2025,true,06/05/2025,Email,4
+433,6,Mentorship Kickoff,Webinar,09/05/2025,Iperó,924,Going,07/27/2025,08/01/2025,true,09/05/2025,Social Media,4
+434,10,Mentorship Kickoff,Webinar,07/17/2025,Shuitianhe,812,Declined,06/13/2025,,false,,Email,
+435,46,Regional Alumni Meetup,Workshop,12/10/2024,Shenavan,299,No Response,10/26/2024,,false,,SMS,
+436,1,Alumni Networking Night,Fundraiser,11/06/2025,Zhenhai,200,Interested,10/16/2025,10/26/2025,true,11/06/2025,Email,5
+437,39,Mentorship Kickoff,Career Fair,01/15/2025,Tongzi,310,Interested,12/30/2024,01/01/2025,false,,SMS,
+438,33,Webinar: AI in Careers,Fundraiser,06/13/2024,Colonia Nicolich,191,Interested,05/14/2024,05/16/2024,false,,App,
+439,13,Mentorship Kickoff,Fundraiser,06/25/2025,Spas-Klepiki,786,Interested,05/14/2025,05/27/2025,false,,SMS,
+440,16,Fundraising Gala,Workshop,08/26/2024,Trinidad,615,Declined,07/12/2024,,false,,Phone,
+441,21,Regional Alumni Meetup,Workshop,01/23/2025,Svenljunga,269,Going,12/20/2024,12/29/2024,true,01/23/2025,SMS,5
+442,44,Startup Showcase,Networking,07/16/2024,Szydłowo,732,Going,06/17/2024,06/30/2024,true,07/16/2024,SMS,3
+443,15,Career Fair,Networking,06/03/2025,Gangkou,657,Declined,04/25/2025,,false,,Social Media,
+444,9,Homecoming Mixer,Workshop,11/28/2024,Bacong,597,Declined,11/06/2024,,false,,Phone,
+445,10,Tech Talk Series,Networking,02/16/2025,Oujiangcha,555,Interested,01/18/2025,01/29/2025,true,02/16/2025,App,3
+446,13,Mentorship Kickoff,Networking,03/15/2024,Krasnokamensk,305,Going,02/02/2024,02/11/2024,true,03/15/2024,App,4
+447,2,Webinar: AI in Careers,Networking,11/24/2024,Nailung,353,Going,10/20/2024,10/24/2024,true,11/24/2024,App,5
+448,38,Young Alumni Social,Career Fair,11/05/2025,Navatat,507,No Response,10/18/2025,,false,,App,
+449,32,Career Fair,Fundraiser,06/22/2024,Pecka,791,Going,05/12/2024,05/14/2024,true,06/22/2024,Phone,5
+450,50,Alumni Networking Night,Webinar,05/03/2024,Hakui,135,Going,04/04/2024,04/15/2024,true,05/03/2024,Email,5
+451,21,Career Fair,Career Fair,04/27/2025,Latowicz,183,Going,04/05/2025,04/17/2025,true,04/27/2025,App,5
+452,43,Regional Alumni Meetup,Social,01/11/2024,Yanmen,111,Going,12/11/2023,12/25/2023,true,01/11/2024,SMS,3
+453,22,Career Fair,Networking,10/06/2024,Puolanka,970,Interested,09/20/2024,10/03/2024,true,10/06/2024,SMS,3
+454,25,Tech Talk Series,Workshop,10/02/2025,Shuangtian,429,Interested,08/21/2025,08/26/2025,false,,Phone,
+455,14,Startup Showcase,Webinar,05/14/2025,Teluksantong,802,Going,04/26/2025,05/10/2025,true,05/14/2025,Social Media,3
+456,19,Regional Alumni Meetup,Webinar,10/11/2025,Kendaruan,264,Declined,09/06/2025,,false,,App,
+457,44,Startup Showcase,Fundraiser,03/18/2025,Banjeru,615,Going,02/27/2025,03/10/2025,true,03/18/2025,Email,5
+458,40,Tech Talk Series,Networking,02/03/2025,Huillapima,6,Interested,12/27/2024,01/03/2025,false,,App,
+459,35,Startup Showcase,Social,06/20/2024,Pewel Wielka,492,Declined,05/17/2024,,false,,App,
+460,49,Webinar: AI in Careers,Social,12/27/2025,Kolsko,743,Going,11/19/2025,11/27/2025,true,12/27/2025,Phone,4
+461,18,Mentorship Kickoff,Fundraiser,01/04/2024,La Guama,430,Going,12/10/2023,12/16/2023,true,01/04/2024,SMS,4
+462,36,Fundraising Gala,Webinar,06/17/2025,Shanhou,627,Going,05/25/2025,06/08/2025,true,06/17/2025,App,5
+463,9,Startup Showcase,Social,07/14/2024,Pamotan,690,Declined,06/06/2024,,false,,Email,
+464,34,Homecoming Mixer,Workshop,12/25/2024,Chichigalpa,357,Declined,11/27/2024,,false,,Phone,
+465,5,Regional Alumni Meetup,Fundraiser,04/23/2024,Riosucio,238,Interested,04/08/2024,04/14/2024,true,04/23/2024,Email,4
+466,41,Startup Showcase,Career Fair,11/20/2024,Las Higueras,366,Going,10/18/2024,10/26/2024,true,11/20/2024,Phone,4
+467,4,Startup Showcase,Career Fair,11/28/2024,Bojonglarang,454,No Response,11/04/2024,,false,,SMS,
+468,10,Homecoming Mixer,Career Fair,08/26/2025,Gościeradów,546,Declined,07/15/2025,,false,,Social Media,
+469,1,Regional Alumni Meetup,Career Fair,10/04/2024,Rennes,540,Declined,09/12/2024,,false,,Social Media,
+470,34,Fundraising Gala,Workshop,07/08/2025,Wenfu,608,Going,06/23/2025,07/03/2025,true,07/08/2025,SMS,3
+471,48,Homecoming Mixer,Social,07/09/2025,Shuitou,645,Going,06/06/2025,06/11/2025,true,07/09/2025,Email,3
+472,9,Homecoming Mixer,Workshop,11/12/2025,Kanada,388,Going,10/25/2025,10/29/2025,false,,App,
+473,20,Fundraising Gala,Workshop,11/29/2024,Guantian,972,Declined,10/29/2024,,false,,Email,
+474,23,Homecoming Mixer,Career Fair,09/16/2024,Biliri,859,Going,08/20/2024,09/02/2024,true,09/16/2024,App,4
+475,34,Career Fair,Webinar,03/05/2024,Saribudolok,257,Going,02/07/2024,02/17/2024,true,03/05/2024,SMS,5
+476,26,Webinar: AI in Careers,Networking,02/11/2024,Żywiec,581,Going,01/26/2024,02/10/2024,true,02/11/2024,Social Media,4
+477,36,Homecoming Mixer,Career Fair,04/12/2025,Aguas del Padre,338,Going,03/12/2025,03/26/2025,true,04/12/2025,SMS,5
+478,12,Homecoming Mixer,Webinar,01/30/2025,Cololaca,746,Going,01/09/2025,01/21/2025,true,01/30/2025,Phone,3
+479,44,Webinar: AI in Careers,Career Fair,02/18/2024,Luntai,533,Declined,01/16/2024,,false,,SMS,
+480,27,Homecoming Mixer,Webinar,04/30/2025,Al Ḩarāk,993,Going,03/23/2025,04/03/2025,true,04/30/2025,SMS,3
+481,1,Alumni Networking Night,Workshop,05/03/2024,Dąbrowa,991,Interested,03/25/2024,03/27/2024,false,,App,
+482,32,Homecoming Mixer,Webinar,03/06/2024,Francisco Morato,912,Going,02/03/2024,02/09/2024,true,03/06/2024,App,5
+483,18,Regional Alumni Meetup,Career Fair,06/22/2024,Babice,722,Going,05/21/2024,05/24/2024,true,06/22/2024,App,3
+484,39,Homecoming Mixer,Fundraiser,03/16/2024,Offenbach,409,Declined,02/14/2024,,false,,SMS,
+485,41,Homecoming Mixer,Social,12/25/2024,Karangtengah,487,Going,12/10/2024,12/18/2024,true,12/25/2024,Phone,4
+486,39,Fundraising Gala,Social,12/27/2025,Sarangmeduro,956,Interested,12/03/2025,12/07/2025,true,12/27/2025,Email,5
+487,44,Fundraising Gala,Workshop,10/16/2024,Zaplavnoye,965,Interested,09/18/2024,09/30/2024,false,,App,
+488,1,Homecoming Mixer,Networking,07/12/2025,Nor Gyugh,486,Interested,06/10/2025,06/13/2025,false,,App,
+489,17,Young Alumni Social,Social,10/16/2024,Ōbu,827,Going,09/19/2024,10/04/2024,true,10/16/2024,Phone,3
+490,19,Startup Showcase,Workshop,12/24/2024,Al Başrah,124,Interested,11/12/2024,11/19/2024,false,,Social Media,
+491,16,Career Fair,Webinar,05/18/2024,Ivry-sur-Seine,290,Going,04/11/2024,04/24/2024,true,05/18/2024,Social Media,5
+492,22,Tech Talk Series,Webinar,08/16/2024,Kabar Utara,428,Declined,07/24/2024,,false,,SMS,
+493,36,Homecoming Mixer,Webinar,04/23/2024,Kushk,166,Interested,03/17/2024,03/19/2024,true,04/23/2024,Social Media,3
+494,35,Homecoming Mixer,Career Fair,02/26/2025,Larangan,566,Interested,01/28/2025,02/10/2025,true,02/26/2025,Email,4
+495,9,Fundraising Gala,Webinar,09/01/2025,Aiximan,293,No Response,07/21/2025,,false,,App,
+496,12,Webinar: AI in Careers,Networking,07/05/2024,Qarshi,170,No Response,06/20/2024,,false,,SMS,
+497,43,Fundraising Gala,Workshop,03/14/2025,Runsonglaozhai,821,Going,02/20/2025,03/02/2025,false,,SMS,
+498,21,Fundraising Gala,Workshop,06/19/2025,Seattle,666,Going,05/14/2025,05/25/2025,true,06/19/2025,Phone,4
+499,1,Alumni Networking Night,Fundraiser,02/03/2024,Padangbatung,14,Interested,12/26/2023,01/02/2024,true,02/03/2024,SMS,3
+500,14,Career Fair,Fundraiser,06/18/2024,Kalungu,796,Going,05/30/2024,06/14/2024,true,06/18/2024,Email,3
+501,28,Young Alumni Social,Career Fair,05/11/2025,Yalkhoy-Mokhk,278,Interested,04/13/2025,04/23/2025,true,05/11/2025,SMS,4
+502,34,Alumni Networking Night,Workshop,03/14/2024,Wasquehal,218,Going,02/09/2024,02/24/2024,true,03/14/2024,Email,4
+503,46,Mentorship Kickoff,Fundraiser,05/02/2025,Mbinga,886,Declined,04/17/2025,,false,,SMS,
+504,21,Young Alumni Social,Career Fair,01/25/2024,Smedjebacken,734,Interested,01/06/2024,01/18/2024,true,01/25/2024,Phone,3
+505,28,Regional Alumni Meetup,Fundraiser,10/08/2024,Catujal,249,Going,09/15/2024,09/19/2024,true,10/08/2024,Email,3
+506,9,Career Fair,Career Fair,04/08/2025,Yubileyny,653,Interested,02/26/2025,03/07/2025,false,,App,
+507,31,Webinar: AI in Careers,Networking,02/05/2025,Chengbei,848,Declined,01/02/2025,,false,,App,
+508,20,Alumni Networking Night,Career Fair,11/28/2024,Tân Việt,703,Going,10/21/2024,10/31/2024,false,,SMS,
+509,28,Mentorship Kickoff,Webinar,01/19/2025,Višnjićevo,990,Going,01/02/2025,01/13/2025,true,01/19/2025,Phone,5
+510,26,Startup Showcase,Fundraiser,12/30/2024,Dykan’ka,380,Declined,12/12/2024,,false,,Social Media,
+511,22,Webinar: AI in Careers,Career Fair,12/18/2024,Jangas,319,No Response,11/10/2024,,false,,Phone,
+512,36,Alumni Networking Night,Fundraiser,04/11/2025,Runka,140,Interested,03/04/2025,03/16/2025,false,,App,
+513,5,Career Fair,Social,04/12/2025,Krajan Gajahmati,421,Declined,03/17/2025,,false,,SMS,
+514,28,Regional Alumni Meetup,Social,12/26/2025,Huangshanguan,513,Going,12/06/2025,12/16/2025,true,12/26/2025,SMS,4
+515,14,Regional Alumni Meetup,Career Fair,08/09/2024,Pechenga,525,Declined,06/30/2024,,false,,App,
+516,34,Webinar: AI in Careers,Webinar,05/15/2024,Fu’an,350,Interested,04/06/2024,04/10/2024,true,05/15/2024,Email,3
+517,34,Alumni Networking Night,Workshop,07/14/2025,Palaiomonástiron,847,Declined,06/02/2025,,false,,App,
+518,38,Webinar: AI in Careers,Networking,04/14/2025,Venezuela,424,Going,03/01/2025,03/14/2025,true,04/14/2025,Email,4
+519,16,Fundraising Gala,Fundraiser,04/01/2025,Shuguang,908,Going,02/25/2025,03/07/2025,true,04/01/2025,App,5
+520,30,Regional Alumni Meetup,Workshop,12/02/2024,Ar Rawḑah,116,Interested,10/18/2024,10/30/2024,false,,App,
+521,26,Career Fair,Workshop,05/05/2024,Chatan,926,Interested,04/09/2024,04/22/2024,true,05/05/2024,SMS,5
+522,35,Mentorship Kickoff,Workshop,11/29/2025,Portão,594,Going,11/10/2025,11/21/2025,true,11/29/2025,Email,5
+523,38,Career Fair,Webinar,01/09/2025,Eiguliai,773,Going,12/17/2024,12/31/2024,true,01/09/2025,Phone,5
+524,5,Regional Alumni Meetup,Webinar,05/11/2024,Cali,349,Going,04/14/2024,04/27/2024,true,05/11/2024,Phone,4
+525,35,Startup Showcase,Social,08/16/2025,Ongjin,49,Going,07/23/2025,07/30/2025,true,08/16/2025,Email,4
+526,49,Young Alumni Social,Workshop,12/14/2025,Borik,806,Interested,11/24/2025,11/27/2025,false,,SMS,
+527,39,Tech Talk Series,Webinar,01/26/2024,Magway,231,Going,01/05/2024,01/18/2024,true,01/26/2024,App,5
+528,6,Webinar: AI in Careers,Social,08/10/2024,Oviedo,547,Interested,07/17/2024,07/24/2024,true,08/10/2024,SMS,5
+529,15,Regional Alumni Meetup,Webinar,04/15/2025,Garmeh,856,Going,03/04/2025,03/07/2025,true,04/15/2025,Social Media,5
+530,10,Regional Alumni Meetup,Networking,10/17/2025,Sallins,525,Going,09/29/2025,10/11/2025,true,10/17/2025,Email,4
+531,40,Career Fair,Networking,09/10/2025,Paris 08,674,Interested,08/17/2025,08/22/2025,false,,Email,
+532,4,Startup Showcase,Career Fair,04/11/2025,Suwaru,476,Going,03/13/2025,03/23/2025,true,04/11/2025,Social Media,3
+533,27,Career Fair,Fundraiser,04/15/2024,Naguilian,943,Going,03/28/2024,04/04/2024,true,04/15/2024,Email,3
+534,15,Tech Talk Series,Workshop,04/18/2025,Guder Lao,302,Interested,04/03/2025,04/16/2025,true,04/18/2025,Social Media,4
+535,14,Tech Talk Series,Networking,12/21/2024,Łysomice,474,No Response,11/12/2024,,false,,Email,
+536,4,Tech Talk Series,Social,12/02/2025,Saharna,810,Declined,10/28/2025,,false,,Phone,
+537,21,Fundraising Gala,Workshop,08/09/2025,Dhanot,776,Going,07/12/2025,07/17/2025,true,08/09/2025,Phone,4
+538,42,Mentorship Kickoff,Career Fair,12/25/2025,Pavino,2,Going,11/22/2025,12/01/2025,true,12/25/2025,Social Media,3
+539,8,Mentorship Kickoff,Fundraiser,03/28/2025,Ribeirão da Ilha,244,Interested,02/24/2025,03/02/2025,false,,App,
+540,5,Startup Showcase,Social,12/25/2025,Midrand,256,Interested,12/02/2025,12/05/2025,true,12/25/2025,Phone,4
+541,49,Fundraising Gala,Networking,10/30/2025,Tanuma,990,Going,10/01/2025,10/12/2025,true,10/30/2025,Phone,3
+542,27,Startup Showcase,Workshop,07/05/2024,Odiongan,550,Going,05/21/2024,05/26/2024,false,,App,
+543,28,Regional Alumni Meetup,Social,12/10/2025,Bungoma,602,Going,10/26/2025,10/30/2025,true,12/10/2025,Email,3
+544,46,Career Fair,Networking,10/12/2024,Šibenik,959,Declined,09/07/2024,,false,,Social Media,
+545,3,Tech Talk Series,Fundraiser,12/12/2025,Toshloq,206,Interested,11/22/2025,11/26/2025,false,,Social Media,
+546,38,Mentorship Kickoff,Webinar,09/27/2025,Ciklapa,507,Declined,08/28/2025,,false,,Social Media,
+547,48,Regional Alumni Meetup,Webinar,02/26/2025,Pasadena,760,Going,01/14/2025,01/21/2025,true,02/26/2025,Email,5
+548,22,Homecoming Mixer,Workshop,03/31/2024,Brie-Comte-Robert,897,No Response,02/16/2024,,false,,Phone,
+549,46,Alumni Networking Night,Networking,05/03/2024,Moneghetti,198,Interested,04/14/2024,04/26/2024,false,,Phone,
+550,32,Career Fair,Fundraiser,12/20/2024,Raminho,72,Declined,11/07/2024,,false,,Social Media,
+551,29,Regional Alumni Meetup,Webinar,02/13/2025,Charleston,313,Interested,01/14/2025,01/16/2025,true,02/13/2025,Social Media,4
+552,13,Startup Showcase,Career Fair,07/03/2025,Beiwucha,638,No Response,06/03/2025,,false,,Social Media,
+553,16,Alumni Networking Night,Fundraiser,04/07/2024,Melbourne,628,Interested,03/02/2024,03/12/2024,false,,App,
+554,32,Mentorship Kickoff,Networking,03/19/2024,Colorado Springs,601,Declined,02/28/2024,,false,,Phone,
+555,6,Young Alumni Social,Career Fair,02/23/2025,Punsu,300,Going,01/21/2025,01/29/2025,true,02/23/2025,App,3
+556,19,Webinar: AI in Careers,Career Fair,05/16/2025,San Francisco,68,Going,04/04/2025,04/14/2025,true,05/16/2025,Social Media,3
+557,36,Fundraising Gala,Career Fair,03/30/2024,Kalandagan,415,Declined,02/22/2024,,false,,Phone,
+558,28,Tech Talk Series,Career Fair,09/16/2024,Vespasiano,648,Declined,08/06/2024,,false,,App,
+559,26,Young Alumni Social,Fundraiser,03/12/2024,Ugra,446,Going,02/10/2024,02/22/2024,true,03/12/2024,Phone,5
+560,13,Career Fair,Workshop,07/06/2025,Biljača,907,Declined,05/24/2025,,false,,Social Media,
+561,23,Webinar: AI in Careers,Fundraiser,07/02/2025,Yizhang Chengguanzhen,884,Going,06/08/2025,06/22/2025,true,07/02/2025,SMS,5
+562,46,Tech Talk Series,Webinar,05/08/2024,Braga,77,Going,04/22/2024,04/27/2024,false,,SMS,
+563,46,Career Fair,Workshop,02/23/2025,Ciudad Ojeda,561,Going,01/31/2025,02/05/2025,true,02/23/2025,Phone,5
+564,20,Startup Showcase,Webinar,07/30/2024,Ágio Pnévma,514,Declined,07/14/2024,,false,,Email,
+565,13,Fundraising Gala,Social,01/17/2024,Motuo,628,Going,12/12/2023,12/27/2023,true,01/17/2024,SMS,4
+566,6,Fundraising Gala,Social,01/31/2024,Trzcińsko Zdrój,459,Going,01/05/2024,01/07/2024,true,01/31/2024,SMS,3
+567,29,Regional Alumni Meetup,Social,04/05/2024,Ushi,172,No Response,03/16/2024,,false,,Email,
+568,19,Alumni Networking Night,Workshop,07/13/2024,Phak Hai,583,Declined,06/01/2024,,false,,Email,
+569,14,Fundraising Gala,Fundraiser,06/07/2025,Chenārān,589,Interested,04/28/2025,05/11/2025,false,,Email,
+570,37,Startup Showcase,Career Fair,09/06/2025,Pangushan,123,Interested,08/19/2025,08/27/2025,false,,Phone,
+571,14,Young Alumni Social,Career Fair,08/13/2024,Paris 04,848,Declined,07/16/2024,,false,,Phone,
+572,26,Startup Showcase,Social,12/24/2025,Windusakti Hilir,569,Going,11/21/2025,12/05/2025,true,12/24/2025,App,3
+573,24,Startup Showcase,Networking,08/07/2025,Umuquena,100,Interested,07/11/2025,07/21/2025,true,08/07/2025,Phone,5
+574,35,Alumni Networking Night,Webinar,12/20/2025,Antas,89,Interested,11/24/2025,12/08/2025,false,,Phone,
+575,47,Homecoming Mixer,Networking,05/01/2025,Staten Island,313,Declined,03/22/2025,,false,,Email,
+576,48,Homecoming Mixer,Networking,04/03/2025,San Francisco,387,Interested,02/20/2025,03/06/2025,false,,SMS,
+577,5,Mentorship Kickoff,Workshop,11/03/2025,Mātli,312,Interested,10/14/2025,10/17/2025,true,11/03/2025,Email,4
+578,48,Fundraising Gala,Workshop,04/03/2025,Černá Hora,669,Interested,03/17/2025,03/25/2025,false,,Phone,
+579,50,Alumni Networking Night,Networking,12/25/2025,Nizhniye Achaluki,430,Going,12/04/2025,12/06/2025,false,,SMS,
+580,32,Startup Showcase,Social,01/05/2025,Huangqi,300,Going,11/21/2024,12/03/2024,true,01/05/2025,Phone,5
+581,20,Young Alumni Social,Fundraiser,12/09/2024,Lirung,81,Going,10/31/2024,11/06/2024,true,12/09/2024,SMS,4
+582,11,Alumni Networking Night,Webinar,08/18/2025,Oslo,256,Interested,07/04/2025,07/14/2025,false,,Social Media,
+583,20,Startup Showcase,Fundraiser,04/25/2025,Sịa,751,No Response,03/18/2025,,false,,Social Media,
+584,42,Career Fair,Social,06/15/2024,Perth,956,Going,05/03/2024,05/12/2024,false,,SMS,
+585,4,Career Fair,Fundraiser,04/16/2024,Porto Feliz,582,Interested,03/14/2024,03/21/2024,true,04/16/2024,Phone,4
+586,29,Regional Alumni Meetup,Social,03/02/2024,Sidaurip,608,Going,02/09/2024,02/17/2024,true,03/02/2024,Social Media,5
+587,42,Webinar: AI in Careers,Workshop,01/02/2025,Opatówek,20,Going,12/14/2024,12/18/2024,true,01/02/2025,Social Media,4
+588,8,Career Fair,Social,09/14/2025,Plérin,259,Going,08/02/2025,08/17/2025,true,09/14/2025,App,3
+589,22,Webinar: AI in Careers,Career Fair,07/11/2024,Chrást,718,Declined,06/06/2024,,false,,Phone,
+590,33,Career Fair,Networking,06/08/2025,Staryy Oskol,498,Going,05/14/2025,05/16/2025,true,06/08/2025,Phone,3
+591,45,Young Alumni Social,Career Fair,06/15/2025,Железный порт,769,Declined,05/09/2025,,false,,Email,
+592,43,Regional Alumni Meetup,Networking,08/28/2024,Jiuheyuan,64,Interested,07/14/2024,07/26/2024,false,,SMS,
+593,37,Mentorship Kickoff,Social,03/13/2025,Staroderevyankovskaya,415,Going,02/04/2025,02/13/2025,true,03/13/2025,Social Media,5
+594,1,Tech Talk Series,Social,11/25/2024,Klana,745,Declined,10/22/2024,,false,,SMS,
+595,37,Tech Talk Series,Career Fair,04/17/2025,Muara Dua,197,Interested,03/12/2025,03/26/2025,true,04/17/2025,App,5
+596,47,Fundraising Gala,Fundraiser,12/04/2024,Baytā al Fawqā,747,Going,10/26/2024,11/03/2024,true,12/04/2024,Email,4
+597,30,Homecoming Mixer,Social,05/14/2024,Lemende,455,No Response,04/12/2024,,false,,SMS,
+598,44,Fundraising Gala,Career Fair,03/26/2024,Igreja,584,Going,02/12/2024,02/23/2024,true,03/26/2024,App,5
+599,37,Fundraising Gala,Webinar,06/25/2025,Saarbrücken,804,Going,05/24/2025,06/01/2025,true,06/25/2025,SMS,4
+600,36,Homecoming Mixer,Workshop,01/28/2024,Đông Thành,840,Going,12/26/2023,01/08/2024,true,01/28/2024,SMS,3
+601,14,Young Alumni Social,Webinar,05/23/2025,Tanjung,617,No Response,04/24/2025,,false,,Social Media,
+602,14,Mentorship Kickoff,Fundraiser,09/08/2024,Al Manşūrah,699,Interested,08/19/2024,08/28/2024,false,,SMS,
+603,26,Homecoming Mixer,Social,08/26/2024,Qŭshkŭpir,606,Declined,07/19/2024,,false,,Email,
+604,40,Tech Talk Series,Career Fair,10/08/2024,Vermoim,116,Going,09/19/2024,09/22/2024,true,10/08/2024,Email,3
+605,38,Tech Talk Series,Webinar,08/09/2025,Nu’erbage,699,Declined,07/16/2025,,false,,Phone,
+606,18,Tech Talk Series,Career Fair,12/01/2024,Rancharia,26,Interested,11/05/2024,11/19/2024,true,12/01/2024,Email,5
+607,28,Startup Showcase,Networking,12/10/2025,Casal dos Bernardos,639,Interested,10/26/2025,11/01/2025,true,12/10/2025,Social Media,4
+608,46,Career Fair,Workshop,03/29/2025,Waihi Beach,181,Going,03/07/2025,03/14/2025,true,03/29/2025,Email,4
+609,32,Alumni Networking Night,Webinar,10/03/2024,Wonorejo,820,Declined,09/03/2024,,false,,Phone,
+610,32,Alumni Networking Night,Workshop,12/12/2024,Leigongjian,591,Going,11/15/2024,11/30/2024,true,12/12/2024,Phone,4
+611,33,Tech Talk Series,Networking,11/13/2025,Zdíkov,398,Going,10/06/2025,10/15/2025,true,11/13/2025,App,3
+612,12,Career Fair,Career Fair,11/01/2025,Caridade,440,Declined,10/07/2025,,false,,SMS,
+613,7,Startup Showcase,Career Fair,04/27/2024,Tantu,347,Going,03/25/2024,03/31/2024,true,04/27/2024,Social Media,4
+614,27,Homecoming Mixer,Fundraiser,12/04/2025,Fajões,927,Going,11/01/2025,11/15/2025,false,,Email,
+615,5,Fundraising Gala,Workshop,06/01/2024,Mazār-e Sharīf,99,No Response,04/24/2024,,false,,SMS,
+616,49,Regional Alumni Meetup,Social,07/29/2025,Tulay,719,Interested,06/21/2025,06/24/2025,false,,SMS,
+617,28,Tech Talk Series,Fundraiser,07/22/2024,Astorga,1,Interested,06/26/2024,07/07/2024,true,07/22/2024,SMS,3
+618,19,Young Alumni Social,Social,10/21/2024,Pyhäselkä,739,Declined,09/11/2024,,false,,Social Media,
+619,13,Mentorship Kickoff,Career Fair,03/07/2024,Sokoto,366,No Response,02/18/2024,,false,,Phone,
+620,43,Webinar: AI in Careers,Career Fair,01/26/2024,Engure,501,Going,01/05/2024,01/08/2024,false,,Phone,
+621,14,Mentorship Kickoff,Workshop,09/30/2024,Al Wajh,171,Going,08/22/2024,08/24/2024,true,09/30/2024,Email,3
+622,12,Alumni Networking Night,Workshop,06/13/2024,Glafirovka,371,Declined,05/05/2024,,false,,Social Media,
+623,42,Homecoming Mixer,Webinar,10/25/2025,Yarabamba,735,No Response,10/03/2025,,false,,Email,
+624,36,Regional Alumni Meetup,Networking,03/21/2025,Gradići,309,Declined,02/26/2025,,false,,Email,
+625,29,Young Alumni Social,Networking,12/16/2024,Seara,857,No Response,11/11/2024,,false,,Social Media,
+626,19,Career Fair,Fundraiser,11/29/2024,Arenas,70,Interested,10/19/2024,10/25/2024,false,,Email,
+627,26,Career Fair,Fundraiser,06/18/2025,Banjar Timbrah,941,Going,05/16/2025,05/22/2025,true,06/18/2025,Email,3
+628,43,Alumni Networking Night,Fundraiser,03/02/2025,Tairua,530,Interested,02/01/2025,02/06/2025,true,03/02/2025,Social Media,4
+629,30,Career Fair,Webinar,07/20/2024,Jargalant,37,Interested,06/17/2024,06/19/2024,true,07/20/2024,Social Media,5
+630,30,Young Alumni Social,Networking,12/25/2024,Lesnyye Polyany,428,Going,11/28/2024,12/13/2024,true,12/25/2024,Phone,5
+631,37,Startup Showcase,Career Fair,10/30/2024,Mhango,401,Declined,10/07/2024,,false,,SMS,
+632,43,Alumni Networking Night,Career Fair,09/26/2025,Tebon,51,Going,08/28/2025,08/30/2025,true,09/26/2025,App,5
+633,45,Startup Showcase,Social,03/20/2025,Gaohe,412,Interested,02/23/2025,03/09/2025,false,,Phone,
+634,28,Startup Showcase,Workshop,03/13/2024,Sąspów,538,No Response,02/15/2024,,false,,Phone,
+635,42,Regional Alumni Meetup,Career Fair,03/17/2024,Ait Ali,986,Declined,02/08/2024,,false,,Email,
+636,35,Webinar: AI in Careers,Webinar,12/06/2024,Vol’sk,655,Interested,11/01/2024,11/07/2024,true,12/06/2024,Email,5
+637,2,Young Alumni Social,Career Fair,11/13/2024,Santa Clara,744,Going,10/07/2024,10/15/2024,true,11/13/2024,App,3
+638,1,Webinar: AI in Careers,Fundraiser,01/17/2024,Zhaitou,544,No Response,12/15/2023,,false,,Phone,
+639,4,Career Fair,Workshop,09/09/2024,Heshe,312,Going,08/25/2024,08/29/2024,true,09/09/2024,Phone,5
+640,4,Young Alumni Social,Social,07/02/2025,Voskhod,592,Declined,05/19/2025,,false,,Social Media,
+641,29,Startup Showcase,Career Fair,03/10/2024,Rio Grande,674,Interested,02/21/2024,02/25/2024,true,03/10/2024,SMS,5
+642,24,Webinar: AI in Careers,Fundraiser,06/06/2024,Methven,956,No Response,05/12/2024,,false,,Social Media,
+643,17,Startup Showcase,Workshop,07/20/2025,Maogou,557,Declined,06/14/2025,,false,,Social Media,
+644,35,Regional Alumni Meetup,Networking,10/17/2024,Idanre,390,Interested,09/06/2024,09/13/2024,true,10/17/2024,Email,5
+645,23,Alumni Networking Night,Fundraiser,02/14/2025,Santa Bárbara,198,Interested,01/24/2025,01/30/2025,true,02/14/2025,Email,5
+646,22,Webinar: AI in Careers,Fundraiser,09/26/2025,Sloboda,373,Going,08/25/2025,09/02/2025,true,09/26/2025,Social Media,3
+647,42,Tech Talk Series,Webinar,03/25/2025,Huillapima,100,Going,02/12/2025,02/14/2025,true,03/25/2025,Social Media,4
+648,14,Homecoming Mixer,Career Fair,07/31/2025,Hujirt,915,Going,06/29/2025,07/08/2025,false,,App,
+649,40,Startup Showcase,Fundraiser,10/28/2024,Lankaran,149,Declined,09/20/2024,,false,,Social Media,
+650,3,Regional Alumni Meetup,Social,02/23/2024,Sekirnik,233,Going,01/26/2024,02/08/2024,true,02/23/2024,App,4
+651,37,Mentorship Kickoff,Webinar,10/08/2025,San Miguel,459,Interested,08/31/2025,09/04/2025,false,,Social Media,
+652,8,Young Alumni Social,Workshop,07/12/2024,Qiaonan,279,Going,05/28/2024,05/31/2024,true,07/12/2024,Email,3
+653,45,Fundraising Gala,Social,11/01/2024,Qızılhacılı,13,Going,10/06/2024,10/19/2024,true,11/01/2024,Social Media,5
+654,36,Alumni Networking Night,Fundraiser,12/11/2025,Dolna Banya,538,Going,11/09/2025,11/14/2025,true,12/11/2025,Social Media,5
+655,10,Startup Showcase,Webinar,09/16/2025,Arras,4,No Response,09/01/2025,,false,,Email,
+656,18,Regional Alumni Meetup,Fundraiser,12/23/2025,Chambray-lès-Tours,648,Declined,11/23/2025,,false,,SMS,
+657,28,Webinar: AI in Careers,Career Fair,10/02/2024,Tutong,728,No Response,09/09/2024,,false,,Social Media,
+658,19,Fundraising Gala,Networking,07/06/2024,Jorf,985,No Response,05/26/2024,,false,,SMS,
+659,18,Mentorship Kickoff,Career Fair,11/05/2024,Skhodnya,832,Going,10/06/2024,10/08/2024,false,,App,
+660,14,Regional Alumni Meetup,Social,07/04/2024,Birātnagar,619,Going,06/02/2024,06/11/2024,true,07/04/2024,Social Media,4
+661,25,Homecoming Mixer,Webinar,09/29/2024,Daqiao,654,Going,09/04/2024,09/07/2024,true,09/29/2024,Social Media,3
+662,12,Young Alumni Social,Career Fair,06/14/2025,Tianyi,826,Declined,05/06/2025,,false,,SMS,
+663,11,Regional Alumni Meetup,Webinar,04/02/2025,Miguelópolis,134,Going,02/23/2025,02/25/2025,true,04/02/2025,Email,4
+664,1,Homecoming Mixer,Webinar,03/27/2024,Redondos,540,Interested,02/28/2024,03/12/2024,false,,Social Media,
+665,42,Webinar: AI in Careers,Fundraiser,08/14/2025,Bystra,822,Declined,07/10/2025,,false,,Social Media,
+666,19,Young Alumni Social,Networking,05/07/2025,Ogawa,739,Going,04/18/2025,04/27/2025,true,05/07/2025,Email,3
+667,47,Alumni Networking Night,Fundraiser,05/11/2024,Pasirtundun,978,Going,04/21/2024,05/04/2024,true,05/11/2024,Email,4
+668,36,Regional Alumni Meetup,Social,11/30/2024,Pombos,468,Going,10/18/2024,10/31/2024,true,11/30/2024,Social Media,4
+669,22,Young Alumni Social,Networking,03/12/2025,Liji,791,No Response,02/12/2025,,false,,Email,
+670,13,Homecoming Mixer,Fundraiser,06/25/2025,Magutian,196,Interested,06/01/2025,06/15/2025,false,,SMS,
+671,4,Alumni Networking Night,Social,04/22/2024,Sihe,137,Going,03/31/2024,04/09/2024,true,04/22/2024,Email,5
+672,13,Alumni Networking Night,Fundraiser,09/15/2025,Oitui,988,Interested,08/19/2025,08/24/2025,true,09/15/2025,Email,3
+673,26,Startup Showcase,Webinar,12/11/2024,Guantou,436,Going,11/14/2024,11/18/2024,true,12/11/2024,Phone,3
+674,29,Young Alumni Social,Fundraiser,05/26/2025,Cape Coast,293,Declined,05/05/2025,,false,,Email,
+675,47,Startup Showcase,Fundraiser,02/05/2024,Wenci,274,No Response,01/08/2024,,false,,App,
+676,48,Tech Talk Series,Fundraiser,05/17/2024,Punta de Piedra,49,Going,04/12/2024,04/22/2024,true,05/17/2024,SMS,3
+677,50,Homecoming Mixer,Fundraiser,05/15/2024,Riachão do Jacuípe,442,No Response,04/26/2024,,false,,Social Media,
+678,10,Young Alumni Social,Career Fair,03/02/2025,Roma,972,Interested,01/28/2025,02/12/2025,false,,Social Media,
+679,30,Mentorship Kickoff,Social,08/05/2024,Ar Ramthā,789,No Response,07/04/2024,,false,,SMS,
+680,42,Young Alumni Social,Career Fair,05/10/2024,Goussainville,518,Interested,04/23/2024,04/30/2024,true,05/10/2024,Email,4
+681,50,Alumni Networking Night,Workshop,07/04/2025,Camasca,295,Declined,06/14/2025,,false,,SMS,
+682,10,Regional Alumni Meetup,Career Fair,10/17/2025,Koesan,323,No Response,09/28/2025,,false,,Phone,
+683,47,Tech Talk Series,Webinar,12/07/2025,Ribeirão,123,Interested,10/28/2025,11/02/2025,true,12/07/2025,Phone,5
+684,41,Mentorship Kickoff,Social,10/10/2024,Tayirove,895,Going,09/05/2024,09/12/2024,true,10/10/2024,App,4
+685,6,Tech Talk Series,Networking,08/31/2024,Hällefors,942,Declined,08/05/2024,,false,,SMS,
+686,27,Fundraising Gala,Career Fair,12/18/2024,Ribeiro,368,Declined,12/01/2024,,false,,App,
+687,26,Fundraising Gala,Networking,01/17/2025,Belomorsk,251,No Response,12/31/2024,,false,,App,
+688,33,Career Fair,Social,06/17/2024,Borgustanskaya,937,Going,05/04/2024,05/08/2024,true,06/17/2024,Email,3
+689,3,Young Alumni Social,Workshop,07/08/2025,Pokrovskoye,404,Going,06/07/2025,06/11/2025,true,07/08/2025,SMS,5
+690,26,Homecoming Mixer,Networking,09/21/2025,Socos,99,Interested,08/12/2025,08/17/2025,true,09/21/2025,Email,4
+691,27,Alumni Networking Night,Social,04/14/2024,Cuntan,763,Going,03/08/2024,03/10/2024,true,04/14/2024,SMS,3
+692,42,Webinar: AI in Careers,Networking,11/23/2024,Necochea,59,Going,10/14/2024,10/16/2024,true,11/23/2024,Social Media,3
+693,27,Alumni Networking Night,Networking,12/12/2025,Yangjiang,684,Going,11/04/2025,11/19/2025,true,12/12/2025,App,4
+694,15,Homecoming Mixer,Webinar,06/24/2024,Anyar,644,Going,05/28/2024,06/10/2024,true,06/24/2024,SMS,5
+695,28,Regional Alumni Meetup,Networking,04/03/2024,Pirojpur,292,Going,03/06/2024,03/09/2024,false,,Social Media,
+696,22,Young Alumni Social,Social,10/15/2025,Pasar Kulon,542,Declined,09/20/2025,,false,,SMS,
+697,2,Startup Showcase,Career Fair,08/30/2025,Stalbe,792,Interested,08/15/2025,08/23/2025,false,,Phone,
+698,47,Tech Talk Series,Career Fair,02/27/2024,Novokuz’minki,924,Going,01/13/2024,01/26/2024,true,02/27/2024,Email,3
+699,50,Tech Talk Series,Workshop,04/29/2024,El Vigía,550,Interested,04/08/2024,04/12/2024,true,04/29/2024,Social Media,3
+700,14,Young Alumni Social,Social,11/17/2025,Ban Na,361,Declined,10/03/2025,,false,,App,
+701,44,Regional Alumni Meetup,Networking,06/23/2025,Ferdinandovac,95,Interested,05/26/2025,06/03/2025,true,06/23/2025,Email,4
+702,20,Startup Showcase,Career Fair,01/21/2025,Daming,378,No Response,12/10/2024,,false,,Email,
+703,48,Mentorship Kickoff,Workshop,06/28/2024,Negotino,284,Going,06/03/2024,06/13/2024,true,06/28/2024,Email,4
+704,23,Mentorship Kickoff,Social,05/19/2024,Lachowice,643,Interested,04/25/2024,05/09/2024,true,05/19/2024,App,4
+705,18,Regional Alumni Meetup,Social,12/09/2025,Ueno,554,Interested,11/15/2025,11/28/2025,false,,SMS,
+706,27,Career Fair,Networking,02/20/2025,Santo Domingo,855,Interested,02/05/2025,02/11/2025,true,02/20/2025,SMS,5
+707,36,Webinar: AI in Careers,Social,05/29/2025,Balabac,45,Interested,05/07/2025,05/19/2025,false,,SMS,
+708,25,Alumni Networking Night,Webinar,04/17/2025,Monroe,571,Going,03/19/2025,03/24/2025,true,04/17/2025,SMS,5
+709,37,Fundraising Gala,Workshop,04/12/2025,San Andres,281,Interested,03/12/2025,03/19/2025,false,,Email,
+710,35,Webinar: AI in Careers,Workshop,04/26/2024,Baipu,886,Going,03/12/2024,03/22/2024,true,04/26/2024,Email,3
+711,38,Alumni Networking Night,Webinar,04/07/2024,Nowy Staw,305,Declined,03/23/2024,,false,,Social Media,
+712,3,Fundraising Gala,Networking,01/26/2024,Diez de Octubre,825,Declined,01/04/2024,,false,,Phone,
+713,10,Mentorship Kickoff,Fundraiser,03/24/2024,Tëplaya Gora,427,Going,02/11/2024,02/14/2024,true,03/24/2024,App,3
+714,22,Alumni Networking Night,Webinar,09/14/2025,San Pedro One,534,Going,08/27/2025,09/09/2025,true,09/14/2025,SMS,4
+715,26,Tech Talk Series,Social,10/05/2024,Ukhta,268,Interested,08/27/2024,09/06/2024,true,10/05/2024,SMS,5
+716,45,Webinar: AI in Careers,Networking,09/12/2024,Cai Doi Vam,149,Going,08/16/2024,08/22/2024,true,09/12/2024,App,4
+717,37,Young Alumni Social,Fundraiser,03/29/2024,Little Baguio,969,Declined,03/07/2024,,false,,Phone,
+718,48,Regional Alumni Meetup,Social,07/09/2024,Embu Guaçu,393,Going,05/28/2024,05/30/2024,true,07/09/2024,SMS,5
+719,32,Fundraising Gala,Workshop,09/06/2024,Duifang,930,Going,08/03/2024,08/08/2024,true,09/06/2024,App,5
+720,10,Alumni Networking Night,Webinar,03/24/2025,Santa Cristina Couto,284,Going,02/07/2025,02/14/2025,true,03/24/2025,SMS,5
+721,23,Regional Alumni Meetup,Networking,05/22/2025,Fargo,989,Going,04/08/2025,04/21/2025,true,05/22/2025,SMS,5
+722,38,Mentorship Kickoff,Fundraiser,02/06/2024,Ibarra,694,Going,01/22/2024,02/05/2024,true,02/06/2024,Social Media,3
+723,11,Alumni Networking Night,Career Fair,12/04/2024,Millau,336,Interested,10/22/2024,10/26/2024,false,,SMS,
+724,21,Alumni Networking Night,Networking,05/19/2024,Sakaraha,507,Interested,04/24/2024,05/09/2024,true,05/19/2024,SMS,4
+725,45,Tech Talk Series,Networking,10/27/2025,Lagoa Santa,173,Going,09/18/2025,09/25/2025,true,10/27/2025,App,5
+726,31,Fundraising Gala,Career Fair,05/17/2024,Oranmore,629,Going,04/18/2024,04/27/2024,true,05/17/2024,Email,5
+727,24,Fundraising Gala,Social,08/28/2024,Kohtla-Järve,624,Going,07/29/2024,08/05/2024,true,08/28/2024,Phone,3
+728,20,Mentorship Kickoff,Fundraiser,01/30/2025,Las Trojes,961,Going,01/10/2025,01/18/2025,true,01/30/2025,Email,4
+729,29,Alumni Networking Night,Networking,09/07/2024,Shinyanga,647,Declined,08/01/2024,,false,,Phone,
+730,36,Tech Talk Series,Networking,12/11/2024,Alpūrai,791,Going,10/30/2024,11/05/2024,true,12/11/2024,Phone,5
+731,9,Tech Talk Series,Workshop,10/13/2025,Hyrynsalmi,422,Going,09/06/2025,09/11/2025,true,10/13/2025,Social Media,3
+732,48,Fundraising Gala,Networking,03/01/2024,Zengguang,473,Interested,02/07/2024,02/21/2024,false,,Social Media,
+733,43,Alumni Networking Night,Webinar,04/04/2025,Menghe,857,Declined,02/27/2025,,false,,Social Media,
+734,16,Webinar: AI in Careers,Fundraiser,10/30/2024,Xinmin,392,Declined,09/21/2024,,false,,Email,
+735,45,Regional Alumni Meetup,Workshop,02/15/2024,London,912,Interested,01/28/2024,02/11/2024,false,,App,
+736,35,Startup Showcase,Networking,10/23/2025,Krian,89,Going,10/03/2025,10/05/2025,true,10/23/2025,App,5
+737,8,Young Alumni Social,Fundraiser,02/19/2024,Nagutskoye,108,Declined,01/15/2024,,false,,Email,
+738,33,Webinar: AI in Careers,Webinar,06/20/2024,Nanjiao,561,Going,05/29/2024,06/09/2024,true,06/20/2024,Phone,3
+739,40,Regional Alumni Meetup,Networking,11/06/2024,Kez,43,Interested,10/09/2024,10/21/2024,true,11/06/2024,Social Media,3
+740,45,Young Alumni Social,Workshop,05/24/2024,Zhuping,356,Interested,04/20/2024,04/22/2024,true,05/24/2024,SMS,3
+741,32,Homecoming Mixer,Career Fair,01/27/2025,Smečno,865,Interested,12/23/2024,01/01/2025,true,01/27/2025,Phone,4
+742,7,Alumni Networking Night,Networking,10/19/2025,Sedati,223,Going,09/13/2025,09/23/2025,true,10/19/2025,Phone,4
+743,30,Career Fair,Workshop,05/22/2024,Tsubame,91,Going,04/16/2024,04/30/2024,true,05/22/2024,Email,4
+744,3,Career Fair,Networking,06/15/2024,Duofudu,936,No Response,05/26/2024,,false,,Phone,
+745,13,Startup Showcase,Webinar,11/08/2024,Zhigalovo,122,Going,09/24/2024,10/05/2024,true,11/08/2024,Email,5
+746,39,Startup Showcase,Social,10/06/2024,Machala,72,Declined,09/08/2024,,false,,Phone,
+747,33,Startup Showcase,Webinar,01/09/2025,Ljungby,75,Declined,12/15/2024,,false,,SMS,
+748,7,Regional Alumni Meetup,Career Fair,05/28/2024,Cabañas,956,Interested,04/18/2024,04/21/2024,false,,Email,
+749,13,Tech Talk Series,Webinar,03/15/2024,Seixo de Manhoses,293,No Response,02/27/2024,,false,,SMS,
+750,3,Regional Alumni Meetup,Social,01/21/2024,Bodø,535,Declined,12/24/2023,,false,,Social Media,
+751,35,Homecoming Mixer,Career Fair,12/29/2025,Minh Long,770,Interested,11/30/2025,12/06/2025,true,12/29/2025,Phone,5
+752,46,Career Fair,Career Fair,06/25/2025,Chmielno,291,Going,05/23/2025,06/01/2025,true,06/25/2025,Social Media,5
+753,4,Startup Showcase,Fundraiser,11/07/2025,Phuthaditjhaba,25,Going,10/23/2025,10/27/2025,true,11/07/2025,SMS,4
+754,14,Tech Talk Series,Fundraiser,08/17/2024,Dunyāpur,577,No Response,07/24/2024,,false,,App,
+755,20,Homecoming Mixer,Webinar,04/12/2024,Danja,107,Declined,03/13/2024,,false,,Phone,
+756,7,Tech Talk Series,Social,09/23/2024,Minneapolis,442,Interested,08/22/2024,08/30/2024,false,,Email,
+757,18,Webinar: AI in Careers,Networking,06/27/2024,El Benque,799,Declined,05/29/2024,,false,,Social Media,
+758,6,Fundraising Gala,Webinar,10/27/2024,Pau,552,No Response,09/24/2024,,false,,Email,
+759,41,Mentorship Kickoff,Workshop,04/21/2025,Ja Ela,50,Interested,04/04/2025,04/16/2025,true,04/21/2025,SMS,5
+760,16,Webinar: AI in Careers,Fundraiser,02/02/2025,Volary,282,Going,12/22/2024,12/25/2024,false,,Social Media,
+761,25,Tech Talk Series,Fundraiser,01/24/2025,Songbai,914,Interested,12/23/2024,01/07/2025,true,01/24/2025,Phone,4
+762,14,Mentorship Kickoff,Networking,11/02/2025,Shanglu,977,Declined,10/04/2025,,false,,Phone,
+763,48,Alumni Networking Night,Fundraiser,12/22/2025,Hetoudian,294,Interested,12/05/2025,12/09/2025,false,,Phone,
+764,40,Homecoming Mixer,Fundraiser,09/04/2024,Cikalaces,270,Going,07/26/2024,08/06/2024,true,09/04/2024,SMS,5
+765,18,Webinar: AI in Careers,Fundraiser,09/06/2024,Pulangbato,282,Going,07/26/2024,08/05/2024,true,09/06/2024,Phone,3
+766,14,Tech Talk Series,Networking,02/07/2025,Pajaten,944,Interested,12/24/2024,01/06/2025,false,,Social Media,
+767,26,Young Alumni Social,Social,05/07/2025,Wurno,452,Going,04/17/2025,04/27/2025,true,05/07/2025,App,5
+768,42,Alumni Networking Night,Workshop,02/11/2025,Tabouda,904,Interested,12/28/2024,01/12/2025,false,,Email,
+769,21,Homecoming Mixer,Networking,02/01/2025,Santo Niño,464,Going,01/11/2025,01/20/2025,true,02/01/2025,Social Media,3
+770,25,Tech Talk Series,Fundraiser,07/21/2025,Xiancun,757,Going,07/02/2025,07/09/2025,true,07/21/2025,Social Media,3
+771,42,Mentorship Kickoff,Career Fair,06/29/2025,Eloy Alfaro,641,Going,06/07/2025,06/12/2025,true,06/29/2025,App,5
+772,48,Fundraising Gala,Networking,03/26/2025,Qiaolin,986,No Response,02/13/2025,,false,,SMS,
+773,44,Fundraising Gala,Social,02/04/2025,Taibai,942,Going,01/18/2025,01/24/2025,true,02/04/2025,Email,5
+774,46,Startup Showcase,Webinar,07/29/2024,Fengyuan,286,Interested,06/24/2024,06/28/2024,true,07/29/2024,Phone,5
+775,19,Webinar: AI in Careers,Networking,11/03/2024,Liqiao,307,Declined,10/08/2024,,false,,SMS,
+776,22,Young Alumni Social,Workshop,06/17/2024,Ciwaru,615,Declined,05/13/2024,,false,,Email,
+777,13,Webinar: AI in Careers,Career Fair,07/09/2025,Tanabi,290,Interested,06/05/2025,06/09/2025,false,,Social Media,
+778,23,Tech Talk Series,Workshop,02/11/2024,Liski,676,Interested,01/17/2024,01/30/2024,true,02/11/2024,Email,4
+779,48,Webinar: AI in Careers,Webinar,09/05/2024,Macapo,773,Interested,07/28/2024,08/07/2024,true,09/05/2024,Phone,3
+780,40,Young Alumni Social,Fundraiser,05/13/2025,Tamnag,841,Declined,04/08/2025,,false,,Social Media,
+781,20,Tech Talk Series,Workshop,09/30/2024,Nový Bor,942,Going,09/08/2024,09/12/2024,true,09/30/2024,Phone,5
+782,22,Webinar: AI in Careers,Workshop,10/13/2025,Knyaze-Volkonskoye,117,Declined,09/13/2025,,false,,Email,
+783,39,Mentorship Kickoff,Career Fair,04/11/2025,Cankova,320,Interested,03/12/2025,03/25/2025,true,04/11/2025,SMS,5
+784,47,Regional Alumni Meetup,Webinar,12/05/2024,Limoges,281,Interested,11/07/2024,11/15/2024,true,12/05/2024,App,3
+785,12,Alumni Networking Night,Networking,04/04/2024,São Francisco do Conde,929,Interested,03/19/2024,04/03/2024,false,,SMS,
+786,41,Mentorship Kickoff,Social,11/10/2024,Saint-André-Avellin,843,No Response,10/19/2024,,false,,Email,
+787,25,Regional Alumni Meetup,Webinar,03/11/2025,Al Jamīmah,909,Declined,01/29/2025,,false,,Phone,
+788,50,Startup Showcase,Networking,01/12/2025,Bamnet Narong,125,Interested,12/02/2024,12/13/2024,true,01/12/2025,Phone,4
+789,21,Homecoming Mixer,Career Fair,02/23/2024,Comandante Fontana,143,Going,01/16/2024,01/24/2024,false,,Email,
+790,42,Young Alumni Social,Fundraiser,10/07/2024,Wako,419,No Response,09/13/2024,,false,,App,
+791,1,Webinar: AI in Careers,Social,10/08/2024,Coromandel,640,Declined,09/03/2024,,false,,App,
+792,44,Mentorship Kickoff,Workshop,03/22/2025,Barakani,481,Going,02/27/2025,03/13/2025,true,03/22/2025,Email,3
+793,17,Tech Talk Series,Networking,07/08/2025,Zduńska Wola,367,Interested,06/09/2025,06/23/2025,false,,Phone,
+794,28,Mentorship Kickoff,Workshop,12/23/2024,Dumbéa,265,Declined,11/15/2024,,false,,Email,
+795,11,Career Fair,Fundraiser,06/03/2025,Panguruan,557,Declined,05/05/2025,,false,,SMS,
+796,12,Mentorship Kickoff,Networking,05/19/2025,Phu Kradueng,866,No Response,04/07/2025,,false,,Email,
+797,17,Homecoming Mixer,Fundraiser,10/10/2025,Whittlesea,473,Interested,09/25/2025,09/29/2025,true,10/10/2025,App,5
+798,38,Startup Showcase,Career Fair,04/06/2025,Cangshan,317,Going,02/27/2025,03/08/2025,true,04/06/2025,App,5
+799,25,Young Alumni Social,Fundraiser,01/18/2024,Serra,319,Interested,12/14/2023,12/25/2023,false,,App,
+800,10,Mentorship Kickoff,Social,07/24/2024,Merrifield,546,Interested,06/30/2024,07/05/2024,true,07/24/2024,SMS,4
+801,14,Fundraising Gala,Networking,11/21/2024,Xiangfu,823,Interested,11/03/2024,11/11/2024,false,,App,
+802,38,Mentorship Kickoff,Career Fair,09/10/2025,Farsta,500,Interested,08/11/2025,08/14/2025,true,09/10/2025,App,4
+803,30,Mentorship Kickoff,Workshop,03/01/2024,Mahong,936,No Response,01/28/2024,,false,,Phone,
+804,6,Young Alumni Social,Social,11/02/2025,Manika,804,Interested,09/21/2025,09/25/2025,true,11/02/2025,SMS,5
+805,26,Homecoming Mixer,Social,02/06/2024,Aulnay-sous-Bois,876,Interested,01/19/2024,01/22/2024,true,02/06/2024,Email,4
+806,47,Career Fair,Workshop,08/12/2024,Puncaksari,426,Going,07/08/2024,07/20/2024,true,08/12/2024,Phone,5
+807,7,Career Fair,Fundraiser,01/12/2024,Chaloem Phra Kiat,762,Declined,12/02/2023,,false,,Phone,
+808,50,Alumni Networking Night,Social,07/03/2024,Prince Rupert,894,Interested,06/09/2024,06/17/2024,false,,Phone,
+809,2,Alumni Networking Night,Social,11/08/2024,Sutysky,481,No Response,10/17/2024,,false,,Phone,
+810,33,Alumni Networking Night,Fundraiser,01/17/2024,Depapre,143,Declined,12/23/2023,,false,,Email,
+811,2,Startup Showcase,Career Fair,01/29/2025,Qunsheng,35,Interested,01/07/2025,01/17/2025,true,01/29/2025,Email,5
+812,46,Fundraising Gala,Workshop,06/20/2025,Wadung,970,Interested,05/22/2025,05/26/2025,true,06/20/2025,Email,3
+813,18,Young Alumni Social,Fundraiser,12/08/2025,Maricá,623,Going,10/28/2025,11/03/2025,true,12/08/2025,App,4
+814,31,Startup Showcase,Workshop,09/01/2024,Villa Bustos,43,Interested,08/07/2024,08/16/2024,true,09/01/2024,Phone,5
+815,20,Fundraising Gala,Career Fair,03/14/2024,Ngã Bảy,798,Declined,02/23/2024,,false,,Email,
+816,38,Young Alumni Social,Social,02/21/2025,Manggu,528,Going,01/13/2025,01/25/2025,true,02/21/2025,Email,5
+817,26,Tech Talk Series,Workshop,06/18/2025,Tuanalepe,708,Declined,05/25/2025,,false,,SMS,
+818,1,Regional Alumni Meetup,Networking,12/19/2025,Telheira,560,Declined,11/05/2025,,false,,SMS,
+819,8,Alumni Networking Night,Social,09/22/2024,Sherwood Park,234,Going,08/19/2024,08/22/2024,true,09/22/2024,Phone,5
+820,4,Tech Talk Series,Webinar,11/08/2025,Libog,872,Going,10/21/2025,10/26/2025,true,11/08/2025,SMS,3
+821,23,Homecoming Mixer,Fundraiser,04/08/2025,El Lolo,668,Declined,02/26/2025,,false,,App,
+822,9,Mentorship Kickoff,Networking,08/27/2025,Kuivaniemi,664,Going,07/24/2025,07/28/2025,false,,Social Media,
+823,15,Homecoming Mixer,Social,02/29/2024,Temayang,810,Interested,01/21/2024,01/31/2024,true,02/29/2024,App,3
+824,9,Homecoming Mixer,Webinar,02/24/2025,Dłutów,763,Going,01/14/2025,01/16/2025,true,02/24/2025,Social Media,5
+825,40,Mentorship Kickoff,Networking,08/24/2024,Hilversum,194,Going,07/10/2024,07/24/2024,true,08/24/2024,Email,3
+826,50,Career Fair,Networking,07/05/2025,Queluz,242,Going,05/30/2025,06/03/2025,true,07/05/2025,Email,5
+827,23,Tech Talk Series,Social,06/16/2025,Yanmen,859,Interested,05/29/2025,06/06/2025,true,06/16/2025,Social Media,3
+828,23,Mentorship Kickoff,Social,02/19/2025,Bafoussam,14,Interested,01/07/2025,01/17/2025,false,,SMS,
+829,6,Tech Talk Series,Social,02/08/2025,Espírito Santo do Pinhal,795,Going,12/28/2024,01/05/2025,true,02/08/2025,Email,5
+830,46,Startup Showcase,Career Fair,05/22/2024,Przesmyki,778,Going,04/08/2024,04/12/2024,true,05/22/2024,Social Media,3
+831,37,Career Fair,Social,01/03/2024,Polomolok,963,Interested,11/30/2023,12/04/2023,true,01/03/2024,App,3
+832,15,Webinar: AI in Careers,Career Fair,09/03/2024,Cilangla,484,Going,08/15/2024,08/30/2024,true,09/03/2024,App,5
+833,29,Mentorship Kickoff,Social,12/12/2024,Barishāl,9,Going,11/07/2024,11/12/2024,true,12/12/2024,App,5
+834,45,Webinar: AI in Careers,Social,09/01/2024,Troitskiy,561,Going,08/06/2024,08/17/2024,true,09/01/2024,App,4
+835,40,Webinar: AI in Careers,Webinar,11/18/2024,Kesabpur,208,Interested,10/13/2024,10/21/2024,true,11/18/2024,App,5
+836,30,Webinar: AI in Careers,Networking,10/03/2025,Carvalhal Redondo,674,Interested,09/09/2025,09/11/2025,true,10/03/2025,Email,4
+837,7,Mentorship Kickoff,Networking,06/01/2025,Rudy,493,Interested,04/21/2025,05/03/2025,false,,Social Media,
+838,46,Career Fair,Fundraiser,09/27/2025,Dunlewy,370,Going,09/03/2025,09/10/2025,true,09/27/2025,Phone,3
+839,10,Career Fair,Webinar,03/18/2024,Khelyulya,559,Going,02/27/2024,03/01/2024,true,03/18/2024,Phone,5
+840,23,Mentorship Kickoff,Fundraiser,12/19/2025,Dalianhe,948,Going,11/09/2025,11/17/2025,true,12/19/2025,Social Media,4
+841,11,Startup Showcase,Fundraiser,07/18/2025,Kui Buri,384,No Response,06/23/2025,,false,,Phone,
+842,34,Mentorship Kickoff,Webinar,10/01/2024,Chemodanovka,582,Declined,09/14/2024,,false,,Phone,
+843,44,Tech Talk Series,Career Fair,03/04/2025,Kaliasin,776,Declined,02/12/2025,,false,,App,
+844,40,Fundraising Gala,Networking,04/26/2025,Mevo horon,58,Interested,03/24/2025,04/03/2025,false,,Phone,
+845,45,Tech Talk Series,Career Fair,10/21/2024,Thika,872,Going,10/05/2024,10/17/2024,true,10/21/2024,App,5
+846,18,Startup Showcase,Social,05/31/2025,Bethlehem,129,Interested,05/14/2025,05/18/2025,false,,Phone,
+847,25,Alumni Networking Night,Career Fair,08/14/2024,Taoyuan,147,Interested,07/02/2024,07/07/2024,false,,Phone,
+848,23,Regional Alumni Meetup,Workshop,05/25/2025,Dzüyl,423,Declined,04/27/2025,,false,,Email,
+849,19,Career Fair,Fundraiser,04/03/2024,Požarevac,277,Going,02/21/2024,03/06/2024,true,04/03/2024,Phone,3
+850,46,Mentorship Kickoff,Workshop,08/13/2024,Sheshan,13,Going,07/14/2024,07/18/2024,true,08/13/2024,App,3
+851,28,Mentorship Kickoff,Fundraiser,01/05/2025,Colombes,636,Going,12/03/2024,12/14/2024,true,01/05/2025,Email,5
+852,16,Mentorship Kickoff,Workshop,02/06/2025,Oslo,966,No Response,01/06/2025,,false,,SMS,
+853,37,Young Alumni Social,Workshop,04/24/2024,Toledo,176,Declined,04/09/2024,,false,,Social Media,
+854,19,Startup Showcase,Career Fair,10/01/2025,Xingguo,869,Interested,09/02/2025,09/11/2025,true,10/01/2025,SMS,3
+855,8,Career Fair,Fundraiser,09/30/2025,Ciudad Choluteca,198,Going,09/08/2025,09/22/2025,true,09/30/2025,App,4
+856,14,Homecoming Mixer,Career Fair,03/07/2024,Tagog,967,Declined,02/11/2024,,false,,App,
+857,40,Startup Showcase,Webinar,11/01/2024,Bajomulyo,163,Going,09/19/2024,09/22/2024,true,11/01/2024,Phone,4
+858,21,Career Fair,Fundraiser,06/05/2024,Sumbergayam,485,Going,05/08/2024,05/14/2024,true,06/05/2024,SMS,4
+859,11,Fundraising Gala,Webinar,01/28/2024,Shediac,264,Going,12/22/2023,12/25/2023,true,01/28/2024,App,5
+860,26,Young Alumni Social,Career Fair,11/05/2024,Łękawica,328,Interested,09/24/2024,10/09/2024,false,,Phone,
+861,42,Fundraising Gala,Webinar,05/09/2025,Dajie,249,Going,04/11/2025,04/22/2025,true,05/09/2025,Email,3
+862,36,Webinar: AI in Careers,Networking,01/22/2025,Savitaipale,180,No Response,12/28/2024,,false,,Email,
+863,7,Startup Showcase,Social,12/10/2025,Opaka,443,Declined,11/05/2025,,false,,Email,
+864,12,Webinar: AI in Careers,Networking,10/29/2025,Cibunar,781,Declined,09/28/2025,,false,,Social Media,
+865,42,Fundraising Gala,Social,02/15/2025,Delta del Tigre,139,Going,01/11/2025,01/15/2025,true,02/15/2025,SMS,4
+866,22,Alumni Networking Night,Networking,05/06/2024,Nogent-sur-Marne,513,Declined,03/30/2024,,false,,Social Media,
+867,14,Regional Alumni Meetup,Webinar,03/13/2024,Yeni Suraxanı,157,Declined,02/10/2024,,false,,Email,
+868,15,Tech Talk Series,Career Fair,08/11/2025,Dayou,473,Interested,07/06/2025,07/16/2025,false,,App,
+869,49,Homecoming Mixer,Career Fair,01/08/2025,Zoushi,987,Declined,12/22/2024,,false,,App,
+870,45,Homecoming Mixer,Fundraiser,04/01/2025,Kitale,14,Declined,03/13/2025,,false,,Phone,
+871,1,Tech Talk Series,Career Fair,02/27/2025,Fenais da Luz,515,Going,02/06/2025,02/12/2025,false,,App,
+872,30,Startup Showcase,Workshop,11/02/2025,Kudanding,84,Declined,10/15/2025,,false,,Email,
+873,11,Startup Showcase,Webinar,05/16/2024,Kamyshin,296,Declined,04/20/2024,,false,,Email,
+874,24,Homecoming Mixer,Webinar,02/06/2024,Gornyak,343,Going,12/25/2023,01/07/2024,true,02/06/2024,App,5
+875,2,Homecoming Mixer,Fundraiser,05/01/2024,Umeå,84,Declined,04/08/2024,,false,,Email,
+876,48,Alumni Networking Night,Networking,03/26/2025,Kumagunnam,807,Interested,02/24/2025,03/11/2025,true,03/26/2025,Phone,4
+877,38,Young Alumni Social,Career Fair,04/11/2025,Anambongan,672,Going,03/16/2025,03/24/2025,true,04/11/2025,Email,5
+878,31,Tech Talk Series,Workshop,10/06/2024,Sal’sk,405,Going,09/07/2024,09/17/2024,true,10/06/2024,Phone,4
+879,28,Tech Talk Series,Career Fair,10/08/2025,Yongfeng,47,No Response,08/30/2025,,false,,App,
+880,17,Young Alumni Social,Career Fair,10/06/2025,Junín,369,Declined,08/27/2025,,false,,Social Media,
+881,33,Homecoming Mixer,Webinar,12/13/2024,Jīwani,726,No Response,11/24/2024,,false,,Phone,
+882,31,Tech Talk Series,Social,08/25/2025,Ondores,701,Going,08/07/2025,08/12/2025,true,08/25/2025,SMS,3
+883,33,Career Fair,Career Fair,12/17/2025,Mianduhe,159,Declined,11/10/2025,,false,,Phone,
+884,40,Young Alumni Social,Networking,01/22/2024,Badāmā,159,Interested,12/14/2023,12/17/2023,true,01/22/2024,SMS,4
+885,36,Tech Talk Series,Webinar,11/29/2025,Kranggan,467,Interested,10/25/2025,11/05/2025,false,,App,
+886,10,Career Fair,Webinar,10/26/2025,Vareiá,465,Declined,09/13/2025,,false,,App,
+887,40,Webinar: AI in Careers,Networking,12/07/2024,Gununglajang,569,Interested,11/18/2024,11/30/2024,true,12/07/2024,SMS,5
+888,48,Homecoming Mixer,Networking,01/25/2024,Liloan,281,Going,12/26/2023,01/09/2024,true,01/25/2024,SMS,5
+889,17,Fundraising Gala,Networking,11/06/2025,Paraipaba,15,Declined,10/10/2025,,false,,Email,
+890,41,Regional Alumni Meetup,Social,10/19/2025,Guixi,916,Declined,09/22/2025,,false,,App,
+891,14,Young Alumni Social,Webinar,03/15/2025,Cavadas,37,No Response,02/18/2025,,false,,Social Media,
+892,30,Young Alumni Social,Networking,03/30/2025,Odawara,17,Going,02/28/2025,03/05/2025,true,03/30/2025,Phone,4
+893,20,Fundraising Gala,Fundraiser,07/29/2024,Nārang,124,Going,07/13/2024,07/28/2024,true,07/29/2024,SMS,3
+894,5,Homecoming Mixer,Career Fair,09/06/2024,Sumurnanjung,238,No Response,08/01/2024,,false,,Phone,
+895,31,Startup Showcase,Fundraiser,05/16/2024,Dukla,602,Going,04/15/2024,04/28/2024,true,05/16/2024,App,3
+896,36,Startup Showcase,Webinar,03/29/2024,Krasyliv,419,Going,03/11/2024,03/14/2024,true,03/29/2024,Social Media,4
+897,11,Webinar: AI in Careers,Career Fair,07/24/2024,San Roque,316,Going,06/22/2024,06/24/2024,true,07/24/2024,SMS,3
+898,39,Alumni Networking Night,Webinar,03/15/2024,Gampingan,994,Declined,02/08/2024,,false,,Email,
+899,30,Young Alumni Social,Webinar,07/12/2024,Tibakisa,274,Going,06/10/2024,06/15/2024,true,07/12/2024,Phone,3
+900,44,Homecoming Mixer,Webinar,04/10/2025,Bobai,592,Going,03/18/2025,03/30/2025,true,04/10/2025,Phone,5
+901,34,Career Fair,Networking,02/26/2024,Belfort,742,Declined,01/28/2024,,false,,SMS,
+902,36,Webinar: AI in Careers,Career Fair,08/21/2024,Nizhnedevitsk,865,Going,07/17/2024,07/22/2024,true,08/21/2024,Email,4
+903,18,Homecoming Mixer,Networking,03/08/2025,Modderfontein,423,Going,02/07/2025,02/09/2025,true,03/08/2025,Phone,3
+904,50,Regional Alumni Meetup,Fundraiser,12/21/2025,Flandes,688,Going,12/01/2025,12/11/2025,true,12/21/2025,Email,3
+905,12,Regional Alumni Meetup,Career Fair,03/09/2024,Shaxi,772,Interested,01/31/2024,02/05/2024,true,03/09/2024,App,3
+906,27,Alumni Networking Night,Webinar,05/26/2025,Huité,293,Going,04/29/2025,05/08/2025,true,05/26/2025,SMS,3
+907,7,Alumni Networking Night,Networking,08/09/2025,Shibi,908,Going,07/20/2025,07/30/2025,true,08/09/2025,App,3
+908,15,Regional Alumni Meetup,Networking,04/14/2024,Beit Horon,138,Interested,03/13/2024,03/27/2024,true,04/14/2024,Phone,4
+909,41,Webinar: AI in Careers,Webinar,02/19/2024,Tongren,873,Interested,01/23/2024,02/04/2024,false,,Email,
+910,19,Mentorship Kickoff,Networking,05/16/2024,Hanna,639,Declined,04/25/2024,,false,,Social Media,
+911,17,Mentorship Kickoff,Career Fair,10/13/2024,Dayangqi,734,Going,09/28/2024,09/30/2024,true,10/13/2024,App,3
+912,18,Mentorship Kickoff,Webinar,04/13/2025,Telsiai,631,Going,03/12/2025,03/17/2025,true,04/13/2025,App,3
+913,12,Regional Alumni Meetup,Workshop,09/19/2025,Matlang,927,Declined,08/30/2025,,false,,Phone,
+914,42,Regional Alumni Meetup,Career Fair,09/26/2025,Zoumaping,481,Going,08/24/2025,09/07/2025,true,09/26/2025,App,5
+915,26,Startup Showcase,Webinar,08/14/2025,Székesfehérvár,274,Declined,07/04/2025,,false,,Email,
+916,31,Mentorship Kickoff,Workshop,05/18/2025,Kitāf,712,Interested,05/03/2025,05/16/2025,true,05/18/2025,Social Media,3
+917,50,Homecoming Mixer,Career Fair,08/03/2025,Xucheng,20,Going,07/01/2025,07/16/2025,false,,Social Media,
+918,29,Tech Talk Series,Webinar,11/09/2024,Nässjö,384,Interested,10/01/2024,10/05/2024,true,11/09/2024,SMS,3
+919,48,Alumni Networking Night,Webinar,04/29/2024,Potikosin,225,No Response,03/16/2024,,false,,Email,
+920,27,Young Alumni Social,Webinar,12/24/2024,Pjanići,114,Interested,11/27/2024,12/07/2024,true,12/24/2024,SMS,3
+921,8,Young Alumni Social,Career Fair,09/01/2025,Pyšely,980,No Response,07/29/2025,,false,,Email,
+922,19,Startup Showcase,Fundraiser,06/22/2025,Yasothon,844,Interested,06/07/2025,06/09/2025,true,06/22/2025,SMS,3
+923,2,Tech Talk Series,Career Fair,07/08/2024,Höganäs,708,Interested,06/04/2024,06/15/2024,false,,Social Media,
+924,38,Young Alumni Social,Networking,12/03/2025,Takamatsu-shi,738,Declined,10/21/2025,,false,,SMS,
+925,5,Startup Showcase,Networking,07/25/2025,Västerås,48,Interested,07/04/2025,07/07/2025,false,,Email,
+926,31,Mentorship Kickoff,Social,09/20/2025,Rifu,371,Declined,08/19/2025,,false,,App,
+927,11,Fundraising Gala,Webinar,06/27/2024,Xiaheqing,1,Going,05/19/2024,05/26/2024,true,06/27/2024,Social Media,5
+928,31,Career Fair,Webinar,03/08/2024,Jingyu,673,Going,02/17/2024,02/20/2024,true,03/08/2024,Social Media,3
+929,8,Regional Alumni Meetup,Career Fair,10/25/2025,Wan Yai,361,Interested,10/05/2025,10/09/2025,false,,SMS,
+930,36,Career Fair,Webinar,03/21/2024,La Paz Centro,832,Going,02/18/2024,02/26/2024,true,03/21/2024,Phone,4
+931,14,Tech Talk Series,Webinar,07/17/2025,Shijiao,557,Interested,06/15/2025,06/26/2025,false,,App,
+932,6,Fundraising Gala,Fundraiser,01/31/2025,Qiaobian,213,Declined,01/07/2025,,false,,Phone,
+933,23,Tech Talk Series,Career Fair,08/11/2024,Dzüyl,945,Declined,07/14/2024,,false,,Email,
+934,18,Alumni Networking Night,Workshop,06/07/2024,Chã,47,Interested,05/08/2024,05/20/2024,false,,Email,
+935,24,Webinar: AI in Careers,Fundraiser,05/10/2024,Baardheere,794,No Response,04/19/2024,,false,,SMS,
+936,10,Mentorship Kickoff,Social,07/19/2024,Cendagah,167,No Response,07/03/2024,,false,,Email,
+937,20,Fundraising Gala,Social,07/24/2024,Genova,927,Interested,06/16/2024,06/20/2024,true,07/24/2024,Email,4
+938,14,Young Alumni Social,Webinar,11/03/2024,Sobrosa,227,Going,10/04/2024,10/06/2024,true,11/03/2024,App,4
+939,21,Homecoming Mixer,Career Fair,02/19/2025,Bellavista,610,Going,01/27/2025,02/06/2025,true,02/19/2025,Phone,4
+940,41,Alumni Networking Night,Social,04/10/2024,Lubień Kujawski,512,Going,03/26/2024,04/04/2024,false,,SMS,
+941,1,Fundraising Gala,Workshop,09/29/2025,Dogondoutchi,99,Declined,08/18/2025,,false,,SMS,
+942,50,Tech Talk Series,Networking,06/24/2025,Hisor,925,Declined,06/06/2025,,false,,Phone,
+943,1,Tech Talk Series,Career Fair,10/22/2025,Banyuresmi,802,No Response,09/20/2025,,false,,Social Media,
+944,15,Young Alumni Social,Career Fair,07/28/2024,Jiangcun,863,Interested,06/18/2024,07/01/2024,true,07/28/2024,App,5
+945,23,Homecoming Mixer,Networking,10/22/2025,Floriana,321,Declined,10/05/2025,,false,,Email,
+946,18,Career Fair,Social,03/30/2024,Savé,142,Interested,02/24/2024,03/08/2024,true,03/30/2024,App,5
+947,15,Career Fair,Career Fair,08/09/2024,Czchów,895,Going,07/24/2024,08/06/2024,true,08/09/2024,App,5
+948,2,Career Fair,Networking,09/30/2025,Ketitang Wetan,252,Going,08/23/2025,09/03/2025,true,09/30/2025,App,5
+949,14,Webinar: AI in Careers,Career Fair,08/21/2024,Lavia,762,Going,08/01/2024,08/08/2024,true,08/21/2024,Social Media,5
+950,45,Tech Talk Series,Social,11/29/2025,Venlo,397,Interested,10/28/2025,11/07/2025,true,11/29/2025,SMS,4
+951,45,Fundraising Gala,Fundraiser,10/11/2025,Klevan’,443,Going,09/21/2025,10/06/2025,false,,App,
+952,6,Webinar: AI in Careers,Networking,06/01/2025,Chimichagua,395,Declined,04/22/2025,,false,,Social Media,
+953,43,Mentorship Kickoff,Career Fair,02/29/2024,Boulsa,472,No Response,01/23/2024,,false,,SMS,
+954,33,Startup Showcase,Workshop,03/15/2025,Zhulebino,36,Going,02/19/2025,03/04/2025,false,,App,
+955,37,Career Fair,Webinar,08/07/2025,Yiyang,898,Interested,07/20/2025,08/04/2025,true,08/07/2025,Social Media,4
+956,44,Homecoming Mixer,Networking,04/01/2024,Asempapak,95,Interested,02/24/2024,03/08/2024,true,04/01/2024,Social Media,4
+957,14,Career Fair,Networking,05/30/2025,Barra do Corda,233,Interested,05/10/2025,05/16/2025,false,,Social Media,
+958,28,Mentorship Kickoff,Workshop,10/02/2024,Lümeng,847,Going,09/06/2024,09/14/2024,true,10/02/2024,Social Media,4
+959,1,Career Fair,Fundraiser,12/03/2025,Rada Tilly,837,Going,10/24/2025,10/26/2025,true,12/03/2025,App,4
+960,40,Alumni Networking Night,Workshop,08/12/2025,Baru,718,Going,07/04/2025,07/06/2025,true,08/12/2025,App,3
+961,6,Startup Showcase,Webinar,11/26/2025,Mucuri,64,Interested,11/09/2025,11/22/2025,true,11/26/2025,Phone,5
+962,39,Young Alumni Social,Fundraiser,03/13/2025,Marolambo,224,Declined,02/20/2025,,false,,Phone,
+963,38,Career Fair,Workshop,11/09/2024,Caracol,221,Declined,10/21/2024,,false,,SMS,
+964,2,Career Fair,Networking,04/30/2025,Brangsi,477,Declined,04/02/2025,,false,,Email,
+965,4,Tech Talk Series,Social,09/11/2025,Río Sereno,828,Interested,08/25/2025,09/02/2025,true,09/11/2025,App,3
+966,6,Mentorship Kickoff,Career Fair,08/25/2025,Khao Khitchakut,994,No Response,07/27/2025,,false,,Social Media,
+967,1,Webinar: AI in Careers,Fundraiser,09/06/2024,Verkhneye Kazanishche,246,Declined,08/10/2024,,false,,Social Media,
+968,38,Young Alumni Social,Career Fair,10/11/2024,Semiluki,172,Interested,09/21/2024,10/03/2024,false,,SMS,
+969,39,Fundraising Gala,Social,06/04/2025,Boroon,581,Going,05/19/2025,05/29/2025,false,,Phone,
+970,24,Career Fair,Webinar,02/19/2025,Sakété,741,Going,02/01/2025,02/12/2025,false,,Email,
+971,49,Homecoming Mixer,Career Fair,05/27/2024,Dvůr Králové nad Labem,746,Declined,04/24/2024,,false,,Phone,
+972,13,Alumni Networking Night,Career Fair,01/12/2024,Jargalant,200,Interested,12/18/2023,12/30/2023,false,,Email,
+973,6,Fundraising Gala,Career Fair,04/04/2024,Berkovitsa,680,No Response,03/11/2024,,false,,Social Media,
+974,48,Young Alumni Social,Social,01/17/2024,Conceição da Feira,473,Interested,12/10/2023,12/24/2023,true,01/17/2024,App,3
+975,17,Alumni Networking Night,Social,03/18/2024,Bayawan,223,Declined,02/20/2024,,false,,App,
+976,29,Mentorship Kickoff,Webinar,03/05/2025,Drawsko Pomorskie,438,Going,02/10/2025,02/19/2025,true,03/05/2025,SMS,3
+977,35,Alumni Networking Night,Social,05/11/2024,Tangba,921,Going,04/24/2024,04/29/2024,true,05/11/2024,SMS,4
+978,50,Regional Alumni Meetup,Workshop,03/02/2025,Ordóñez,930,No Response,02/01/2025,,false,,Social Media,
+979,14,Young Alumni Social,Networking,04/25/2025,Chocianów,515,Declined,03/22/2025,,false,,App,
+980,40,Mentorship Kickoff,Webinar,09/17/2025,Jrashen,18,No Response,08/08/2025,,false,,Social Media,
+981,25,Young Alumni Social,Networking,04/24/2025,Hule,842,Interested,03/12/2025,03/25/2025,false,,Phone,
+982,14,Homecoming Mixer,Workshop,03/26/2024,Bangjun,686,Declined,02/28/2024,,false,,Phone,
+983,16,Career Fair,Networking,05/01/2025,Vancouver,905,Going,03/17/2025,03/19/2025,true,05/01/2025,Social Media,5
+984,28,Webinar: AI in Careers,Career Fair,08/05/2024,Aglalana,436,Interested,06/30/2024,07/02/2024,false,,App,
+985,45,Young Alumni Social,Networking,01/28/2025,Inashiki,81,Going,12/23/2024,01/01/2025,true,01/28/2025,Social Media,4
+986,18,Homecoming Mixer,Fundraiser,08/21/2025,Karangmangu,480,Interested,07/26/2025,08/05/2025,false,,Social Media,
+987,24,Fundraising Gala,Fundraiser,01/19/2025,Bombon,813,Declined,12/09/2024,,false,,Email,
+988,21,Mentorship Kickoff,Workshop,10/17/2024,Lapuyan,853,Going,09/23/2024,10/04/2024,false,,App,
+989,9,Alumni Networking Night,Career Fair,12/30/2025,Danchang,502,Going,12/03/2025,12/16/2025,true,12/30/2025,App,5
+990,32,Alumni Networking Night,Career Fair,06/27/2024,Yangkou,561,No Response,06/01/2024,,false,,Social Media,
+991,46,Young Alumni Social,Networking,05/12/2025,Aracataca,48,Interested,04/13/2025,04/25/2025,true,05/12/2025,Social Media,3
+992,30,Mentorship Kickoff,Networking,05/24/2024,Tacoma,695,Interested,04/30/2024,05/07/2024,false,,Email,
+993,12,Young Alumni Social,Career Fair,03/05/2025,Pyhäjoki,123,Declined,01/26/2025,,false,,Email,
+994,46,Tech Talk Series,Networking,11/13/2024,Krosno,919,Declined,10/21/2024,,false,,Email,
+995,26,Regional Alumni Meetup,Networking,12/06/2025,Atlanta,784,No Response,10/31/2025,,false,,Email,
+996,46,Mentorship Kickoff,Networking,05/02/2025,Stockholm,906,Declined,04/15/2025,,false,,App,
+997,23,Webinar: AI in Careers,Social,01/20/2025,Varazqān,217,Going,12/25/2024,12/27/2024,false,,Phone,
+998,47,Fundraising Gala,Networking,11/13/2024,Tianhe,330,Going,10/19/2024,10/23/2024,true,11/13/2024,SMS,3
+999,12,Homecoming Mixer,Networking,08/17/2025,Волочаевское,284,Going,07/10/2025,07/25/2025,true,08/17/2025,SMS,4
+1000,25,Homecoming Mixer,Fundraiser,05/06/2025,Altan-Ovoo,125,No Response,04/18/2025,,false,,Email,

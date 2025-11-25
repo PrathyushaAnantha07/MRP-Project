@@ -1,0 +1,2002 @@
+skill_id,alumni_id,skill,proficiency_level
+1,216,Project Management,Advanced
+2,522,Networking,Advanced
+3,441,Project Management,Advanced
+4,783,SQL,Intermediate
+5,457,Business Analysis,Intermediate
+6,769,Data Visualization,Intermediate
+7,368,Cloud Computing,Intermediate
+8,682,Marketing,Intermediate
+9,410,Cloud Computing,Intermediate
+10,48,Machine Learning,Advanced
+11,398,Machine Learning,Beginner
+12,438,Data Visualization,Advanced
+13,102,Business Analysis,Intermediate
+14,285,SQL,Advanced
+15,18,Networking,Advanced
+16,350,Cloud Computing,Beginner
+17,533,Python,Intermediate
+18,313,Business Analysis,Advanced
+19,603,Python,Advanced
+20,23,Business Analysis,Intermediate
+21,986,Education Technology,Intermediate
+22,670,Python,Intermediate
+23,501,Machine Learning,Intermediate
+24,41,SQL,Beginner
+25,381,Finance,Advanced
+26,569,Python,Intermediate
+27,696,Project Management,Intermediate
+28,350,Marketing,Intermediate
+29,274,Python,Beginner
+30,699,Python,Intermediate
+31,573,Cloud Computing,Beginner
+32,828,Marketing,Advanced
+33,104,Cloud Computing,Beginner
+34,145,Cloud Computing,Intermediate
+35,931,Finance,Beginner
+36,113,Cloud Computing,Intermediate
+37,344,Cloud Computing,Beginner
+38,491,Python,Intermediate
+39,887,SQL,Intermediate
+40,642,SQL,Advanced
+41,566,Nursing Care,Intermediate
+42,560,SQL,Intermediate
+43,360,Data Visualization,Beginner
+44,159,Cloud Computing,Beginner
+45,807,Data Visualization,Beginner
+46,866,Machine Learning,Intermediate
+47,519,Python,Beginner
+48,104,Data Visualization,Intermediate
+49,967,Cloud Computing,Beginner
+50,937,SQL,Intermediate
+51,719,Business Analysis,Advanced
+52,6,Project Management,Advanced
+53,350,Marketing,Intermediate
+54,22,Python,Advanced
+55,5,SQL,Beginner
+56,155,Python,Advanced
+57,879,Python,Advanced
+58,1000,SQL,Beginner
+59,396,SQL,Intermediate
+60,950,Cloud Computing,Advanced
+61,304,Business Analysis,Intermediate
+62,773,Data Visualization,Intermediate
+63,454,Marketing,Intermediate
+64,827,Python,Intermediate
+65,441,Education Technology,Intermediate
+66,91,Cloud Computing,Advanced
+67,226,Finance,Beginner
+68,972,Data Visualization,Intermediate
+69,454,Machine Learning,Beginner
+70,398,Finance,Advanced
+71,823,SQL,Advanced
+72,115,Cloud Computing,Advanced
+73,649,Project Management,Advanced
+74,112,SQL,Intermediate
+75,871,Cloud Computing,Advanced
+76,49,Networking,Beginner
+77,48,Python,Beginner
+78,631,Machine Learning,Advanced
+79,237,Finance,Intermediate
+80,422,Cloud Computing,Beginner
+81,153,Python,Beginner
+82,442,Python,Intermediate
+83,474,Python,Advanced
+84,630,Python,Intermediate
+85,4,Data Visualization,Intermediate
+86,529,SQL,Intermediate
+87,94,Project Management,Intermediate
+88,998,Networking,Intermediate
+89,646,SQL,Advanced
+90,981,Machine Learning,Intermediate
+91,900,SQL,Advanced
+92,107,Project Management,Intermediate
+93,658,Networking,Advanced
+94,815,Machine Learning,Advanced
+95,226,Python,Advanced
+96,951,Networking,Intermediate
+97,635,Business Analysis,Intermediate
+98,611,Finance,Advanced
+99,983,Python,Intermediate
+100,254,Data Visualization,Beginner
+101,747,Business Analysis,Intermediate
+102,513,Data Visualization,Intermediate
+103,350,Marketing,Beginner
+104,658,Finance,Intermediate
+105,937,Data Visualization,Intermediate
+106,295,Business Analysis,Advanced
+107,38,Machine Learning,Intermediate
+108,970,Education Technology,Intermediate
+109,514,Finance,Advanced
+110,796,Finance,Advanced
+111,324,Machine Learning,Intermediate
+112,996,Networking,Advanced
+113,823,Networking,Intermediate
+114,211,Cloud Computing,Intermediate
+115,854,Education Technology,Advanced
+116,400,Business Analysis,Intermediate
+117,757,Cloud Computing,Advanced
+118,540,SQL,Intermediate
+119,978,Python,Advanced
+120,196,Python,Intermediate
+121,569,Networking,Intermediate
+122,54,Python,Advanced
+123,169,Business Analysis,Advanced
+124,598,Python,Intermediate
+125,213,Marketing,Beginner
+126,44,Machine Learning,Advanced
+127,50,Business Analysis,Intermediate
+128,835,Python,Intermediate
+129,810,Cloud Computing,Intermediate
+130,43,Data Visualization,Intermediate
+131,680,Project Management,Intermediate
+132,209,Python,Advanced
+133,635,Data Visualization,Beginner
+134,643,Business Analysis,Intermediate
+135,101,Python,Intermediate
+136,404,Marketing,Advanced
+137,632,Machine Learning,Advanced
+138,40,Cloud Computing,Advanced
+139,69,Finance,Advanced
+140,766,Networking,Intermediate
+141,82,Data Visualization,Beginner
+142,472,Business Analysis,Beginner
+143,454,Cloud Computing,Advanced
+144,240,Finance,Beginner
+145,325,SQL,Intermediate
+146,76,Business Analysis,Advanced
+147,845,Machine Learning,Beginner
+148,860,Machine Learning,Intermediate
+149,882,Data Visualization,Intermediate
+150,786,Business Analysis,Beginner
+151,513,Networking,Intermediate
+152,570,SQL,Intermediate
+153,643,Cloud Computing,Intermediate
+154,339,Machine Learning,Advanced
+155,101,SQL,Intermediate
+156,368,Cloud Computing,Advanced
+157,495,SQL,Intermediate
+158,180,Education Technology,Intermediate
+159,571,Finance,Advanced
+160,899,SQL,Intermediate
+161,932,Project Management,Beginner
+162,87,Business Analysis,Intermediate
+163,419,SQL,Intermediate
+164,414,Machine Learning,Beginner
+165,172,Marketing,Beginner
+166,116,Marketing,Beginner
+167,403,Business Analysis,Intermediate
+168,118,Project Management,Intermediate
+169,365,Marketing,Intermediate
+170,45,Project Management,Intermediate
+171,900,Data Visualization,Beginner
+172,277,Marketing,Advanced
+173,452,Networking,Advanced
+174,998,Finance,Intermediate
+175,289,Data Visualization,Advanced
+176,975,SQL,Intermediate
+177,10,Data Visualization,Intermediate
+178,503,SQL,Beginner
+179,508,Data Visualization,Advanced
+180,149,Networking,Intermediate
+181,508,Cloud Computing,Intermediate
+182,263,Project Management,Intermediate
+183,851,SQL,Beginner
+184,911,Finance,Advanced
+185,981,Finance,Intermediate
+186,485,Python,Intermediate
+187,466,SQL,Intermediate
+188,253,Machine Learning,Advanced
+189,139,Data Visualization,Beginner
+190,804,Cloud Computing,Advanced
+191,213,SQL,Beginner
+192,85,Marketing,Intermediate
+193,837,Machine Learning,Intermediate
+194,427,Data Visualization,Intermediate
+195,379,Python,Advanced
+196,645,Machine Learning,Advanced
+197,953,Education Technology,Advanced
+198,148,Nursing Care,Beginner
+199,634,Python,Intermediate
+200,466,Machine Learning,Beginner
+201,58,Networking,Intermediate
+202,533,Finance,Intermediate
+203,416,Business Analysis,Intermediate
+204,282,Business Analysis,Advanced
+205,411,Python,Intermediate
+206,776,Data Visualization,Advanced
+207,19,Networking,Advanced
+208,707,Project Management,Intermediate
+209,140,Python,Beginner
+210,905,Nursing Care,Advanced
+211,428,Cloud Computing,Intermediate
+212,312,Project Management,Advanced
+213,825,Networking,Intermediate
+214,110,Networking,Intermediate
+215,263,Python,Advanced
+216,492,Networking,Advanced
+217,117,Finance,Advanced
+218,290,Marketing,Advanced
+219,999,SQL,Beginner
+220,700,SQL,Advanced
+221,27,Marketing,Beginner
+222,123,SQL,Intermediate
+223,22,Python,Beginner
+224,619,Finance,Beginner
+225,243,Nursing Care,Intermediate
+226,148,Education Technology,Intermediate
+227,425,Machine Learning,Advanced
+228,298,Python,Advanced
+229,238,SQL,Intermediate
+230,849,SQL,Advanced
+231,868,Nursing Care,Intermediate
+232,208,Data Visualization,Advanced
+233,887,Project Management,Intermediate
+234,984,Marketing,Advanced
+235,977,Cloud Computing,Intermediate
+236,480,Education Technology,Advanced
+237,814,Python,Intermediate
+238,356,SQL,Intermediate
+239,667,Python,Intermediate
+240,456,Cloud Computing,Advanced
+241,100,Project Management,Beginner
+242,252,Python,Beginner
+243,547,Finance,Intermediate
+244,76,Cloud Computing,Advanced
+245,313,Business Analysis,Intermediate
+246,291,Nursing Care,Beginner
+247,936,Finance,Beginner
+248,780,Business Analysis,Advanced
+249,777,SQL,Beginner
+250,575,Marketing,Advanced
+251,749,Nursing Care,Advanced
+252,305,Cloud Computing,Advanced
+253,931,Python,Intermediate
+254,151,Machine Learning,Beginner
+255,729,Finance,Intermediate
+256,337,Marketing,Advanced
+257,105,Project Management,Intermediate
+258,13,Python,Intermediate
+259,430,Networking,Intermediate
+260,635,Data Visualization,Advanced
+261,676,Project Management,Advanced
+262,276,Networking,Beginner
+263,725,Python,Advanced
+264,185,Python,Intermediate
+265,234,Python,Advanced
+266,853,Cloud Computing,Intermediate
+267,324,Cloud Computing,Advanced
+268,222,Project Management,Intermediate
+269,401,SQL,Intermediate
+270,126,Finance,Intermediate
+271,263,SQL,Intermediate
+272,77,SQL,Intermediate
+273,897,Python,Intermediate
+274,367,SQL,Advanced
+275,644,Machine Learning,Advanced
+276,103,Nursing Care,Intermediate
+277,359,Project Management,Intermediate
+278,340,Networking,Intermediate
+279,216,Python,Advanced
+280,762,Project Management,Beginner
+281,897,Finance,Intermediate
+282,738,SQL,Advanced
+283,463,Nursing Care,Advanced
+284,501,Project Management,Advanced
+285,368,Machine Learning,Beginner
+286,79,Project Management,Advanced
+287,821,Cloud Computing,Intermediate
+288,47,SQL,Advanced
+289,668,Machine Learning,Beginner
+290,407,Project Management,Advanced
+291,213,SQL,Advanced
+292,282,Python,Intermediate
+293,749,Networking,Intermediate
+294,1000,Data Visualization,Intermediate
+295,748,Data Visualization,Intermediate
+296,990,Education Technology,Intermediate
+297,350,Data Visualization,Advanced
+298,152,Project Management,Advanced
+299,438,Data Visualization,Intermediate
+300,690,Networking,Intermediate
+301,263,Machine Learning,Advanced
+302,550,Business Analysis,Intermediate
+303,398,Project Management,Beginner
+304,938,Python,Intermediate
+305,98,Cloud Computing,Intermediate
+306,581,Business Analysis,Intermediate
+307,432,SQL,Intermediate
+308,627,SQL,Beginner
+309,69,Project Management,Advanced
+310,921,Python,Beginner
+311,506,Finance,Advanced
+312,468,Nursing Care,Beginner
+313,440,Python,Advanced
+314,317,Marketing,Intermediate
+315,523,Cloud Computing,Beginner
+316,292,Cloud Computing,Beginner
+317,394,Project Management,Advanced
+318,416,SQL,Intermediate
+319,716,Python,Intermediate
+320,699,Machine Learning,Intermediate
+321,218,Business Analysis,Intermediate
+322,113,Cloud Computing,Beginner
+323,62,Nursing Care,Intermediate
+324,750,Business Analysis,Advanced
+325,991,Python,Intermediate
+326,538,Education Technology,Advanced
+327,895,SQL,Beginner
+328,593,Machine Learning,Intermediate
+329,54,SQL,Advanced
+330,997,Networking,Beginner
+331,337,Finance,Intermediate
+332,624,Business Analysis,Intermediate
+333,180,Business Analysis,Beginner
+334,586,Project Management,Advanced
+335,399,Data Visualization,Intermediate
+336,881,Education Technology,Advanced
+337,879,Python,Intermediate
+338,31,SQL,Intermediate
+339,857,Marketing,Intermediate
+340,759,Networking,Beginner
+341,561,Networking,Intermediate
+342,331,Business Analysis,Beginner
+343,57,Finance,Intermediate
+344,807,Project Management,Advanced
+345,455,Nursing Care,Beginner
+346,669,Finance,Advanced
+347,944,Networking,Intermediate
+348,887,SQL,Advanced
+349,304,Python,Intermediate
+350,593,Finance,Intermediate
+351,253,Machine Learning,Beginner
+352,553,Python,Advanced
+353,404,Data Visualization,Advanced
+354,349,Cloud Computing,Intermediate
+355,11,Python,Intermediate
+356,809,Python,Intermediate
+357,718,Cloud Computing,Beginner
+358,297,Cloud Computing,Intermediate
+359,775,Python,Intermediate
+360,527,Python,Advanced
+361,639,Project Management,Intermediate
+362,254,Project Management,Beginner
+363,695,Business Analysis,Advanced
+364,892,Cloud Computing,Intermediate
+365,431,Data Visualization,Intermediate
+366,783,Finance,Beginner
+367,64,Python,Intermediate
+368,979,Machine Learning,Beginner
+369,365,Nursing Care,Advanced
+370,817,Python,Intermediate
+371,267,Machine Learning,Intermediate
+372,390,Python,Beginner
+373,267,Finance,Beginner
+374,800,Nursing Care,Advanced
+375,532,Python,Intermediate
+376,383,Business Analysis,Beginner
+377,934,Cloud Computing,Beginner
+378,26,Nursing Care,Intermediate
+379,960,Python,Intermediate
+380,413,SQL,Beginner
+381,611,Business Analysis,Advanced
+382,154,Business Analysis,Advanced
+383,80,Finance,Advanced
+384,144,Finance,Beginner
+385,748,Project Management,Advanced
+386,150,Networking,Intermediate
+387,107,Nursing Care,Beginner
+388,92,Data Visualization,Intermediate
+389,704,Project Management,Intermediate
+390,911,Education Technology,Intermediate
+391,665,Python,Intermediate
+392,15,Data Visualization,Beginner
+393,719,SQL,Advanced
+394,134,Education Technology,Beginner
+395,720,Cloud Computing,Intermediate
+396,959,Networking,Intermediate
+397,421,Cloud Computing,Advanced
+398,333,Machine Learning,Intermediate
+399,977,Finance,Intermediate
+400,719,Data Visualization,Beginner
+401,952,Finance,Intermediate
+402,864,Python,Intermediate
+403,541,Business Analysis,Intermediate
+404,925,Cloud Computing,Intermediate
+405,683,Python,Beginner
+406,556,Nursing Care,Advanced
+407,284,SQL,Intermediate
+408,195,Finance,Advanced
+409,517,Python,Intermediate
+410,317,SQL,Intermediate
+411,67,Education Technology,Advanced
+412,802,Marketing,Intermediate
+413,17,Data Visualization,Intermediate
+414,975,Nursing Care,Intermediate
+415,425,Machine Learning,Intermediate
+416,254,Python,Intermediate
+417,667,Python,Beginner
+418,962,Project Management,Intermediate
+419,906,Nursing Care,Intermediate
+420,425,SQL,Intermediate
+421,597,Business Analysis,Beginner
+422,31,Business Analysis,Advanced
+423,344,SQL,Advanced
+424,151,Data Visualization,Beginner
+425,112,SQL,Advanced
+426,963,SQL,Advanced
+427,205,Data Visualization,Intermediate
+428,351,Python,Intermediate
+429,700,Project Management,Beginner
+430,184,Nursing Care,Intermediate
+431,942,SQL,Intermediate
+432,414,Project Management,Intermediate
+433,412,Cloud Computing,Intermediate
+434,9,SQL,Advanced
+435,157,Business Analysis,Intermediate
+436,825,Marketing,Intermediate
+437,424,Networking,Beginner
+438,553,Nursing Care,Advanced
+439,342,SQL,Advanced
+440,847,Finance,Beginner
+441,602,Data Visualization,Advanced
+442,874,Data Visualization,Intermediate
+443,137,Finance,Beginner
+444,499,Education Technology,Intermediate
+445,701,Python,Intermediate
+446,437,Education Technology,Advanced
+447,421,Nursing Care,Intermediate
+448,21,Business Analysis,Beginner
+449,601,Project Management,Beginner
+450,826,Project Management,Beginner
+451,456,Python,Intermediate
+452,552,Python,Advanced
+453,292,Project Management,Intermediate
+454,83,Marketing,Advanced
+455,848,Cloud Computing,Advanced
+456,41,Python,Advanced
+457,587,Cloud Computing,Intermediate
+458,905,Cloud Computing,Intermediate
+459,238,Machine Learning,Advanced
+460,173,Networking,Intermediate
+461,487,Machine Learning,Intermediate
+462,707,Machine Learning,Intermediate
+463,195,SQL,Intermediate
+464,838,Education Technology,Intermediate
+465,989,Cloud Computing,Intermediate
+466,878,Data Visualization,Intermediate
+467,124,SQL,Beginner
+468,50,Networking,Advanced
+469,990,SQL,Beginner
+470,197,Python,Advanced
+471,343,Marketing,Beginner
+472,119,Marketing,Intermediate
+473,203,Business Analysis,Beginner
+474,767,Cloud Computing,Beginner
+475,561,Marketing,Advanced
+476,651,Nursing Care,Intermediate
+477,768,SQL,Beginner
+478,708,Business Analysis,Beginner
+479,189,Business Analysis,Beginner
+480,143,Machine Learning,Advanced
+481,213,Machine Learning,Intermediate
+482,782,Business Analysis,Advanced
+483,263,Nursing Care,Intermediate
+484,65,Networking,Advanced
+485,164,Machine Learning,Beginner
+486,729,Nursing Care,Intermediate
+487,807,Machine Learning,Beginner
+488,863,Nursing Care,Advanced
+489,436,Project Management,Intermediate
+490,224,Finance,Intermediate
+491,3,Python,Intermediate
+492,920,Education Technology,Intermediate
+493,676,Machine Learning,Beginner
+494,576,Project Management,Beginner
+495,970,Machine Learning,Intermediate
+496,568,Python,Intermediate
+497,951,Data Visualization,Intermediate
+498,774,Python,Intermediate
+499,887,Python,Intermediate
+500,745,Python,Intermediate
+501,268,Project Management,Intermediate
+502,90,Marketing,Intermediate
+503,571,Business Analysis,Intermediate
+504,933,Machine Learning,Advanced
+505,862,SQL,Beginner
+506,569,Project Management,Intermediate
+507,751,Cloud Computing,Beginner
+508,904,SQL,Intermediate
+509,300,Finance,Beginner
+510,52,Education Technology,Beginner
+511,124,Machine Learning,Advanced
+512,666,Python,Beginner
+513,849,Machine Learning,Intermediate
+514,483,Nursing Care,Advanced
+515,196,Education Technology,Intermediate
+516,106,SQL,Advanced
+517,148,SQL,Advanced
+518,304,Python,Advanced
+519,444,Networking,Intermediate
+520,118,Python,Intermediate
+521,264,Cloud Computing,Intermediate
+522,355,Machine Learning,Intermediate
+523,862,Python,Advanced
+524,782,Business Analysis,Beginner
+525,208,Data Visualization,Beginner
+526,336,Business Analysis,Intermediate
+527,865,Data Visualization,Intermediate
+528,436,Python,Beginner
+529,982,Networking,Advanced
+530,506,SQL,Beginner
+531,385,Nursing Care,Intermediate
+532,133,Cloud Computing,Beginner
+533,636,Education Technology,Advanced
+534,422,Project Management,Advanced
+535,567,Data Visualization,Intermediate
+536,2,Cloud Computing,Intermediate
+537,592,Machine Learning,Advanced
+538,31,Data Visualization,Beginner
+539,175,Data Visualization,Intermediate
+540,357,Marketing,Intermediate
+541,909,Cloud Computing,Intermediate
+542,96,Networking,Intermediate
+543,164,Cloud Computing,Intermediate
+544,467,Python,Intermediate
+545,281,Cloud Computing,Advanced
+546,164,SQL,Intermediate
+547,101,Python,Intermediate
+548,840,SQL,Intermediate
+549,976,Project Management,Intermediate
+550,332,SQL,Intermediate
+551,554,Networking,Intermediate
+552,141,Marketing,Intermediate
+553,682,Business Analysis,Intermediate
+554,703,SQL,Advanced
+555,97,SQL,Intermediate
+556,416,Machine Learning,Advanced
+557,257,Marketing,Advanced
+558,307,Cloud Computing,Intermediate
+559,608,SQL,Advanced
+560,165,Data Visualization,Intermediate
+561,407,Data Visualization,Intermediate
+562,140,Networking,Intermediate
+563,95,Data Visualization,Advanced
+564,418,Python,Intermediate
+565,252,Networking,Intermediate
+566,431,Business Analysis,Beginner
+567,313,SQL,Beginner
+568,26,Python,Intermediate
+569,184,Data Visualization,Intermediate
+570,456,Python,Intermediate
+571,542,Data Visualization,Beginner
+572,648,Marketing,Intermediate
+573,38,Cloud Computing,Intermediate
+574,248,Networking,Intermediate
+575,657,Networking,Beginner
+576,440,Machine Learning,Advanced
+577,567,Data Visualization,Beginner
+578,818,Business Analysis,Beginner
+579,844,SQL,Intermediate
+580,366,Python,Intermediate
+581,760,Project Management,Beginner
+582,500,Machine Learning,Intermediate
+583,359,Education Technology,Intermediate
+584,710,Cloud Computing,Intermediate
+585,130,Machine Learning,Intermediate
+586,778,Networking,Intermediate
+587,159,Project Management,Beginner
+588,214,SQL,Intermediate
+589,250,SQL,Intermediate
+590,346,Data Visualization,Intermediate
+591,747,Data Visualization,Advanced
+592,575,Business Analysis,Beginner
+593,775,Cloud Computing,Intermediate
+594,461,Business Analysis,Beginner
+595,603,Python,Intermediate
+596,53,SQL,Intermediate
+597,827,SQL,Advanced
+598,581,Finance,Intermediate
+599,822,Marketing,Intermediate
+600,735,Marketing,Intermediate
+601,695,Marketing,Intermediate
+602,741,Networking,Beginner
+603,352,Education Technology,Intermediate
+604,683,Python,Beginner
+605,406,Python,Advanced
+606,376,Machine Learning,Intermediate
+607,534,Machine Learning,Beginner
+608,610,Project Management,Intermediate
+609,997,Finance,Intermediate
+610,559,Data Visualization,Beginner
+611,66,Machine Learning,Advanced
+612,899,Nursing Care,Intermediate
+613,636,Education Technology,Advanced
+614,361,Data Visualization,Intermediate
+615,89,Python,Beginner
+616,637,Networking,Beginner
+617,267,SQL,Advanced
+618,51,SQL,Intermediate
+619,631,Marketing,Advanced
+620,215,Machine Learning,Intermediate
+621,19,Project Management,Beginner
+622,668,Cloud Computing,Beginner
+623,653,Networking,Intermediate
+624,272,Finance,Beginner
+625,642,Project Management,Intermediate
+626,476,Python,Advanced
+627,470,Business Analysis,Advanced
+628,518,Business Analysis,Beginner
+629,996,Marketing,Advanced
+630,764,Cloud Computing,Advanced
+631,304,Machine Learning,Intermediate
+632,141,Education Technology,Intermediate
+633,12,Cloud Computing,Intermediate
+634,14,Python,Advanced
+635,352,Python,Intermediate
+636,20,Finance,Intermediate
+637,533,Machine Learning,Intermediate
+638,854,Project Management,Beginner
+639,243,Finance,Advanced
+640,907,Business Analysis,Intermediate
+641,394,Project Management,Intermediate
+642,385,Nursing Care,Advanced
+643,572,Python,Intermediate
+644,493,Networking,Intermediate
+645,3,Business Analysis,Intermediate
+646,657,SQL,Intermediate
+647,246,SQL,Advanced
+648,251,Education Technology,Beginner
+649,833,Data Visualization,Intermediate
+650,179,Business Analysis,Advanced
+651,999,Project Management,Intermediate
+652,660,SQL,Intermediate
+653,71,Project Management,Beginner
+654,203,SQL,Beginner
+655,645,Business Analysis,Intermediate
+656,278,SQL,Advanced
+657,814,Business Analysis,Intermediate
+658,663,Data Visualization,Intermediate
+659,570,SQL,Intermediate
+660,757,SQL,Beginner
+661,804,Project Management,Beginner
+662,616,Data Visualization,Intermediate
+663,714,Python,Intermediate
+664,63,Business Analysis,Advanced
+665,895,Data Visualization,Beginner
+666,789,Networking,Intermediate
+667,978,Project Management,Advanced
+668,242,Cloud Computing,Advanced
+669,534,Cloud Computing,Advanced
+670,984,Project Management,Intermediate
+671,777,Python,Beginner
+672,288,Python,Advanced
+673,838,SQL,Intermediate
+674,103,Python,Intermediate
+675,794,Networking,Intermediate
+676,335,Data Visualization,Intermediate
+677,751,Marketing,Intermediate
+678,75,SQL,Intermediate
+679,122,Data Visualization,Advanced
+680,746,Nursing Care,Intermediate
+681,537,Machine Learning,Beginner
+682,789,SQL,Advanced
+683,505,Cloud Computing,Beginner
+684,938,Marketing,Intermediate
+685,927,Finance,Advanced
+686,363,Python,Intermediate
+687,235,Cloud Computing,Intermediate
+688,868,Data Visualization,Beginner
+689,488,Cloud Computing,Advanced
+690,381,Python,Beginner
+691,795,SQL,Intermediate
+692,551,SQL,Advanced
+693,463,Nursing Care,Intermediate
+694,804,Machine Learning,Advanced
+695,584,Python,Beginner
+696,446,SQL,Beginner
+697,287,SQL,Intermediate
+698,380,Networking,Intermediate
+699,987,Project Management,Intermediate
+700,844,Python,Intermediate
+701,779,Networking,Intermediate
+702,574,Business Analysis,Intermediate
+703,804,SQL,Beginner
+704,354,Machine Learning,Beginner
+705,968,Project Management,Intermediate
+706,619,SQL,Intermediate
+707,704,Networking,Intermediate
+708,141,Python,Intermediate
+709,718,Education Technology,Intermediate
+710,54,Nursing Care,Intermediate
+711,590,SQL,Advanced
+712,330,Networking,Intermediate
+713,340,Marketing,Beginner
+714,911,Python,Advanced
+715,419,Python,Advanced
+716,637,Project Management,Beginner
+717,272,Cloud Computing,Advanced
+718,775,Networking,Intermediate
+719,702,SQL,Intermediate
+720,798,Cloud Computing,Advanced
+721,605,Marketing,Intermediate
+722,753,Machine Learning,Advanced
+723,141,SQL,Beginner
+724,20,SQL,Advanced
+725,831,Data Visualization,Intermediate
+726,401,SQL,Intermediate
+727,10,Networking,Beginner
+728,929,Finance,Beginner
+729,324,Cloud Computing,Intermediate
+730,620,Business Analysis,Advanced
+731,944,Cloud Computing,Advanced
+732,427,Marketing,Intermediate
+733,1000,Cloud Computing,Beginner
+734,169,Machine Learning,Intermediate
+735,589,Machine Learning,Intermediate
+736,58,Cloud Computing,Intermediate
+737,179,SQL,Advanced
+738,606,Python,Intermediate
+739,471,SQL,Intermediate
+740,899,Data Visualization,Advanced
+741,479,Data Visualization,Beginner
+742,204,Python,Intermediate
+743,584,Nursing Care,Beginner
+744,623,Cloud Computing,Intermediate
+745,62,SQL,Advanced
+746,426,Project Management,Intermediate
+747,296,SQL,Intermediate
+748,108,Data Visualization,Advanced
+749,334,Data Visualization,Advanced
+750,387,Python,Advanced
+751,930,Nursing Care,Advanced
+752,213,Machine Learning,Intermediate
+753,246,Python,Intermediate
+754,508,SQL,Intermediate
+755,141,Networking,Advanced
+756,491,Cloud Computing,Advanced
+757,834,Machine Learning,Beginner
+758,866,Networking,Intermediate
+759,489,SQL,Advanced
+760,389,Project Management,Intermediate
+761,219,Nursing Care,Beginner
+762,339,Networking,Beginner
+763,271,Cloud Computing,Intermediate
+764,836,Data Visualization,Intermediate
+765,957,Business Analysis,Intermediate
+766,380,Python,Beginner
+767,904,Project Management,Advanced
+768,510,Finance,Beginner
+769,211,Marketing,Intermediate
+770,102,Business Analysis,Intermediate
+771,701,Business Analysis,Intermediate
+772,444,Python,Intermediate
+773,552,Marketing,Advanced
+774,855,Project Management,Intermediate
+775,364,Project Management,Beginner
+776,851,Business Analysis,Beginner
+777,432,Python,Intermediate
+778,605,SQL,Intermediate
+779,132,Python,Beginner
+780,589,Networking,Intermediate
+781,921,Data Visualization,Advanced
+782,471,Python,Advanced
+783,129,Python,Advanced
+784,688,Business Analysis,Beginner
+785,282,Networking,Intermediate
+786,560,SQL,Intermediate
+787,120,Python,Intermediate
+788,378,Nursing Care,Advanced
+789,61,Machine Learning,Beginner
+790,186,Marketing,Intermediate
+791,284,Cloud Computing,Advanced
+792,153,SQL,Intermediate
+793,141,Project Management,Advanced
+794,224,Project Management,Intermediate
+795,238,Marketing,Intermediate
+796,101,SQL,Beginner
+797,812,Data Visualization,Intermediate
+798,808,Python,Advanced
+799,796,Python,Intermediate
+800,96,SQL,Beginner
+801,681,SQL,Advanced
+802,893,Data Visualization,Intermediate
+803,298,SQL,Intermediate
+804,285,Cloud Computing,Intermediate
+805,977,Project Management,Intermediate
+806,767,Python,Advanced
+807,186,Cloud Computing,Intermediate
+808,976,Business Analysis,Advanced
+809,710,Machine Learning,Advanced
+810,309,Finance,Intermediate
+811,860,Cloud Computing,Advanced
+812,289,Python,Beginner
+813,983,Python,Beginner
+814,109,Finance,Intermediate
+815,730,Python,Advanced
+816,532,SQL,Intermediate
+817,831,Python,Intermediate
+818,497,Project Management,Intermediate
+819,19,Cloud Computing,Beginner
+820,660,Cloud Computing,Intermediate
+821,604,Education Technology,Advanced
+822,83,Project Management,Advanced
+823,431,Education Technology,Intermediate
+824,571,Machine Learning,Intermediate
+825,73,Cloud Computing,Advanced
+826,914,Data Visualization,Intermediate
+827,731,SQL,Advanced
+828,750,Education Technology,Advanced
+829,606,Machine Learning,Advanced
+830,774,Nursing Care,Advanced
+831,576,Data Visualization,Intermediate
+832,774,Python,Intermediate
+833,426,Cloud Computing,Beginner
+834,362,Finance,Intermediate
+835,499,Marketing,Intermediate
+836,91,Project Management,Intermediate
+837,954,Machine Learning,Intermediate
+838,19,SQL,Advanced
+839,424,Nursing Care,Intermediate
+840,367,Nursing Care,Advanced
+841,686,Machine Learning,Beginner
+842,660,Data Visualization,Beginner
+843,746,Cloud Computing,Beginner
+844,321,Networking,Advanced
+845,781,Cloud Computing,Beginner
+846,306,Business Analysis,Beginner
+847,431,Machine Learning,Advanced
+848,751,Business Analysis,Intermediate
+849,121,Networking,Advanced
+850,54,Networking,Intermediate
+851,39,Project Management,Intermediate
+852,17,Python,Intermediate
+853,571,Education Technology,Intermediate
+854,947,Business Analysis,Advanced
+855,698,SQL,Intermediate
+856,159,Cloud Computing,Intermediate
+857,504,Python,Advanced
+858,379,Data Visualization,Intermediate
+859,396,Cloud Computing,Intermediate
+860,324,Marketing,Advanced
+861,73,Project Management,Beginner
+862,685,Python,Intermediate
+863,237,Nursing Care,Intermediate
+864,387,Data Visualization,Intermediate
+865,970,Networking,Intermediate
+866,330,Education Technology,Intermediate
+867,977,Marketing,Intermediate
+868,698,Python,Advanced
+869,708,Nursing Care,Advanced
+870,858,SQL,Beginner
+871,485,Business Analysis,Beginner
+872,130,Education Technology,Advanced
+873,50,Networking,Intermediate
+874,646,SQL,Intermediate
+875,357,Cloud Computing,Intermediate
+876,173,Machine Learning,Intermediate
+877,440,SQL,Intermediate
+878,426,Data Visualization,Intermediate
+879,817,Python,Intermediate
+880,49,SQL,Advanced
+881,610,Data Visualization,Advanced
+882,367,Python,Beginner
+883,374,Marketing,Intermediate
+884,86,Data Visualization,Advanced
+885,870,Finance,Advanced
+886,913,Project Management,Intermediate
+887,917,Networking,Advanced
+888,591,Business Analysis,Intermediate
+889,811,Python,Advanced
+890,340,Python,Beginner
+891,96,Data Visualization,Beginner
+892,704,SQL,Beginner
+893,603,Data Visualization,Beginner
+894,839,Finance,Intermediate
+895,993,SQL,Intermediate
+896,125,SQL,Intermediate
+897,556,Machine Learning,Beginner
+898,995,Business Analysis,Beginner
+899,904,Networking,Intermediate
+900,616,Finance,Advanced
+901,941,Marketing,Beginner
+902,83,Python,Intermediate
+903,858,Nursing Care,Intermediate
+904,213,Nursing Care,Advanced
+905,660,Education Technology,Beginner
+906,805,Python,Intermediate
+907,825,Nursing Care,Intermediate
+908,51,Machine Learning,Beginner
+909,507,SQL,Beginner
+910,99,Education Technology,Intermediate
+911,308,Data Visualization,Intermediate
+912,618,Machine Learning,Advanced
+913,7,Machine Learning,Intermediate
+914,75,Cloud Computing,Advanced
+915,754,Nursing Care,Intermediate
+916,438,Education Technology,Intermediate
+917,428,Finance,Beginner
+918,893,Networking,Intermediate
+919,899,Machine Learning,Intermediate
+920,431,Nursing Care,Intermediate
+921,105,Business Analysis,Intermediate
+922,996,Marketing,Advanced
+923,385,SQL,Intermediate
+924,1000,Data Visualization,Advanced
+925,101,Python,Beginner
+926,958,Cloud Computing,Advanced
+927,896,Networking,Intermediate
+928,613,Python,Intermediate
+929,231,Python,Advanced
+930,917,Python,Intermediate
+931,119,Data Visualization,Intermediate
+932,997,Education Technology,Intermediate
+933,165,Python,Intermediate
+934,949,Python,Intermediate
+935,69,Python,Beginner
+936,270,Cloud Computing,Beginner
+937,661,Project Management,Intermediate
+938,760,Business Analysis,Intermediate
+939,794,Education Technology,Intermediate
+940,82,SQL,Beginner
+941,749,Project Management,Beginner
+942,896,Data Visualization,Intermediate
+943,28,Project Management,Beginner
+944,808,Machine Learning,Intermediate
+945,124,Data Visualization,Intermediate
+946,576,Business Analysis,Advanced
+947,139,Marketing,Intermediate
+948,850,Cloud Computing,Advanced
+949,7,Project Management,Intermediate
+950,50,Cloud Computing,Advanced
+951,720,Machine Learning,Beginner
+952,182,Cloud Computing,Intermediate
+953,808,Python,Beginner
+954,416,Education Technology,Advanced
+955,867,Marketing,Advanced
+956,234,Business Analysis,Intermediate
+957,711,Python,Intermediate
+958,59,Machine Learning,Intermediate
+959,364,Networking,Beginner
+960,934,Nursing Care,Advanced
+961,788,Data Visualization,Advanced
+962,679,Networking,Intermediate
+963,831,Finance,Intermediate
+964,627,Nursing Care,Intermediate
+965,951,SQL,Beginner
+966,179,Data Visualization,Intermediate
+967,688,Project Management,Advanced
+968,547,Cloud Computing,Advanced
+969,618,Data Visualization,Advanced
+970,995,Business Analysis,Intermediate
+971,516,Education Technology,Intermediate
+972,836,Cloud Computing,Beginner
+973,820,Networking,Advanced
+974,184,Project Management,Beginner
+975,283,Cloud Computing,Beginner
+976,304,Finance,Intermediate
+977,9,Business Analysis,Advanced
+978,92,Data Visualization,Advanced
+979,691,Nursing Care,Advanced
+980,796,SQL,Advanced
+981,60,Python,Intermediate
+982,782,Data Visualization,Advanced
+983,60,SQL,Intermediate
+984,345,SQL,Advanced
+985,301,Python,Intermediate
+986,195,Business Analysis,Advanced
+987,741,Networking,Intermediate
+988,81,SQL,Advanced
+989,313,SQL,Intermediate
+990,969,Data Visualization,Beginner
+991,946,Marketing,Beginner
+992,409,Networking,Intermediate
+993,780,SQL,Intermediate
+994,374,Cloud Computing,Beginner
+995,372,Python,Intermediate
+996,62,Machine Learning,Intermediate
+997,873,Python,Advanced
+998,393,Nursing Care,Intermediate
+999,774,Python,Advanced
+1000,940,Machine Learning,Beginner
+1001,14,Data Visualization,Advanced
+1002,470,Networking,Beginner
+1003,232,Project Management,Advanced
+1004,910,Project Management,Advanced
+1005,677,Python,Beginner
+1006,643,Machine Learning,Beginner
+1007,136,Nursing Care,Beginner
+1008,635,Python,Intermediate
+1009,811,SQL,Beginner
+1010,22,SQL,Intermediate
+1011,168,SQL,Advanced
+1012,404,Data Visualization,Intermediate
+1013,874,Machine Learning,Intermediate
+1014,807,SQL,Intermediate
+1015,528,Data Visualization,Intermediate
+1016,215,Business Analysis,Advanced
+1017,624,Marketing,Beginner
+1018,398,Project Management,Beginner
+1019,733,Networking,Advanced
+1020,907,Education Technology,Beginner
+1021,5,Machine Learning,Intermediate
+1022,251,SQL,Beginner
+1023,972,Data Visualization,Intermediate
+1024,542,SQL,Intermediate
+1025,516,SQL,Beginner
+1026,318,Data Visualization,Intermediate
+1027,737,Project Management,Intermediate
+1028,947,Python,Intermediate
+1029,482,Nursing Care,Intermediate
+1030,348,Project Management,Advanced
+1031,689,SQL,Intermediate
+1032,568,Business Analysis,Intermediate
+1033,31,Finance,Beginner
+1034,905,Data Visualization,Intermediate
+1035,909,Project Management,Intermediate
+1036,199,Python,Intermediate
+1037,536,Python,Intermediate
+1038,947,Python,Intermediate
+1039,332,SQL,Intermediate
+1040,950,Python,Intermediate
+1041,512,Business Analysis,Advanced
+1042,169,Nursing Care,Beginner
+1043,127,Python,Intermediate
+1044,75,Cloud Computing,Intermediate
+1045,267,Machine Learning,Advanced
+1046,328,SQL,Intermediate
+1047,253,Finance,Intermediate
+1048,563,SQL,Intermediate
+1049,904,Cloud Computing,Advanced
+1050,309,Finance,Advanced
+1051,281,Business Analysis,Intermediate
+1052,541,Python,Beginner
+1053,836,Business Analysis,Intermediate
+1054,947,Data Visualization,Intermediate
+1055,138,Python,Intermediate
+1056,510,Python,Advanced
+1057,939,SQL,Beginner
+1058,967,Python,Intermediate
+1059,813,Data Visualization,Beginner
+1060,407,SQL,Intermediate
+1061,499,Education Technology,Intermediate
+1062,537,Networking,Intermediate
+1063,827,SQL,Advanced
+1064,294,Data Visualization,Intermediate
+1065,415,SQL,Intermediate
+1066,87,Project Management,Beginner
+1067,775,Data Visualization,Beginner
+1068,261,Business Analysis,Beginner
+1069,660,Data Visualization,Beginner
+1070,912,Data Visualization,Intermediate
+1071,161,Finance,Advanced
+1072,456,SQL,Advanced
+1073,581,Python,Advanced
+1074,682,Data Visualization,Beginner
+1075,498,Marketing,Beginner
+1076,701,Networking,Beginner
+1077,1,Business Analysis,Advanced
+1078,821,Machine Learning,Advanced
+1079,558,SQL,Advanced
+1080,481,Business Analysis,Intermediate
+1081,831,Business Analysis,Intermediate
+1082,429,Data Visualization,Intermediate
+1083,194,Python,Intermediate
+1084,852,Cloud Computing,Advanced
+1085,779,Business Analysis,Intermediate
+1086,214,Python,Intermediate
+1087,820,Finance,Advanced
+1088,433,SQL,Advanced
+1089,170,Python,Intermediate
+1090,783,SQL,Beginner
+1091,20,Project Management,Beginner
+1092,5,SQL,Intermediate
+1093,952,Business Analysis,Intermediate
+1094,321,Cloud Computing,Beginner
+1095,925,Data Visualization,Intermediate
+1096,767,SQL,Intermediate
+1097,631,SQL,Intermediate
+1098,827,Networking,Beginner
+1099,125,Marketing,Advanced
+1100,693,Marketing,Intermediate
+1101,203,Business Analysis,Intermediate
+1102,445,Education Technology,Intermediate
+1103,649,Networking,Intermediate
+1104,45,Nursing Care,Advanced
+1105,262,Cloud Computing,Intermediate
+1106,447,Machine Learning,Intermediate
+1107,922,SQL,Intermediate
+1108,904,Python,Advanced
+1109,125,SQL,Beginner
+1110,567,Python,Advanced
+1111,508,Data Visualization,Intermediate
+1112,598,SQL,Intermediate
+1113,276,Marketing,Beginner
+1114,652,Business Analysis,Beginner
+1115,350,SQL,Beginner
+1116,972,SQL,Beginner
+1117,539,Marketing,Advanced
+1118,608,Machine Learning,Beginner
+1119,439,Education Technology,Intermediate
+1120,879,Python,Advanced
+1121,24,Education Technology,Intermediate
+1122,851,Project Management,Beginner
+1123,984,Networking,Beginner
+1124,53,Machine Learning,Advanced
+1125,315,Project Management,Beginner
+1126,906,Finance,Advanced
+1127,711,Python,Advanced
+1128,930,Machine Learning,Intermediate
+1129,646,Finance,Intermediate
+1130,955,SQL,Advanced
+1131,912,Data Visualization,Intermediate
+1132,353,Machine Learning,Beginner
+1133,272,SQL,Beginner
+1134,638,SQL,Intermediate
+1135,106,Nursing Care,Advanced
+1136,848,Networking,Beginner
+1137,179,Data Visualization,Advanced
+1138,809,Python,Advanced
+1139,988,Finance,Intermediate
+1140,853,Data Visualization,Intermediate
+1141,593,Networking,Beginner
+1142,298,Finance,Intermediate
+1143,471,SQL,Advanced
+1144,525,Data Visualization,Intermediate
+1145,109,SQL,Advanced
+1146,245,Python,Intermediate
+1147,658,Data Visualization,Advanced
+1148,111,Marketing,Beginner
+1149,79,Machine Learning,Intermediate
+1150,731,Machine Learning,Intermediate
+1151,836,Data Visualization,Intermediate
+1152,54,Data Visualization,Beginner
+1153,85,Cloud Computing,Advanced
+1154,495,Machine Learning,Intermediate
+1155,683,Python,Intermediate
+1156,423,Machine Learning,Advanced
+1157,233,Data Visualization,Beginner
+1158,544,Project Management,Advanced
+1159,426,Business Analysis,Advanced
+1160,309,Python,Intermediate
+1161,531,Networking,Intermediate
+1162,322,SQL,Beginner
+1163,28,Project Management,Beginner
+1164,662,Project Management,Intermediate
+1165,496,Data Visualization,Intermediate
+1166,551,Cloud Computing,Intermediate
+1167,846,SQL,Intermediate
+1168,830,Nursing Care,Intermediate
+1169,895,Python,Beginner
+1170,998,Networking,Intermediate
+1171,304,Data Visualization,Intermediate
+1172,270,Data Visualization,Intermediate
+1173,489,Machine Learning,Intermediate
+1174,771,SQL,Beginner
+1175,713,Networking,Advanced
+1176,26,Networking,Intermediate
+1177,733,SQL,Intermediate
+1178,593,SQL,Beginner
+1179,436,Project Management,Beginner
+1180,744,Machine Learning,Intermediate
+1181,132,Python,Intermediate
+1182,328,Project Management,Advanced
+1183,140,Business Analysis,Advanced
+1184,308,SQL,Intermediate
+1185,221,Project Management,Intermediate
+1186,224,Data Visualization,Intermediate
+1187,437,Python,Intermediate
+1188,99,Machine Learning,Intermediate
+1189,184,SQL,Advanced
+1190,457,Python,Intermediate
+1191,621,Marketing,Intermediate
+1192,419,Python,Intermediate
+1193,414,Project Management,Intermediate
+1194,661,Python,Intermediate
+1195,377,Machine Learning,Intermediate
+1196,166,Education Technology,Beginner
+1197,771,Business Analysis,Intermediate
+1198,726,SQL,Advanced
+1199,973,Marketing,Intermediate
+1200,540,Python,Advanced
+1201,840,Project Management,Intermediate
+1202,292,Python,Beginner
+1203,617,Education Technology,Advanced
+1204,260,Networking,Beginner
+1205,60,Marketing,Intermediate
+1206,282,Machine Learning,Intermediate
+1207,328,Python,Advanced
+1208,272,Python,Beginner
+1209,602,Business Analysis,Intermediate
+1210,464,Business Analysis,Intermediate
+1211,169,Education Technology,Intermediate
+1212,116,Data Visualization,Advanced
+1213,283,SQL,Advanced
+1214,697,Python,Advanced
+1215,699,Data Visualization,Intermediate
+1216,291,Python,Beginner
+1217,678,Education Technology,Advanced
+1218,643,Python,Intermediate
+1219,194,Finance,Beginner
+1220,979,Networking,Beginner
+1221,109,Nursing Care,Intermediate
+1222,931,SQL,Intermediate
+1223,748,Finance,Intermediate
+1224,3,Python,Advanced
+1225,443,Education Technology,Beginner
+1226,866,Networking,Intermediate
+1227,590,Nursing Care,Advanced
+1228,152,Cloud Computing,Intermediate
+1229,506,Cloud Computing,Intermediate
+1230,682,Project Management,Advanced
+1231,744,Python,Advanced
+1232,724,Python,Advanced
+1233,709,Data Visualization,Beginner
+1234,386,Business Analysis,Intermediate
+1235,202,Networking,Intermediate
+1236,249,SQL,Intermediate
+1237,819,Networking,Intermediate
+1238,989,SQL,Intermediate
+1239,266,SQL,Beginner
+1240,277,Marketing,Intermediate
+1241,163,Data Visualization,Advanced
+1242,123,Project Management,Beginner
+1243,994,Business Analysis,Intermediate
+1244,504,Marketing,Advanced
+1245,447,Business Analysis,Intermediate
+1246,62,Python,Advanced
+1247,183,SQL,Advanced
+1248,970,Education Technology,Intermediate
+1249,111,SQL,Intermediate
+1250,430,Cloud Computing,Intermediate
+1251,214,Networking,Advanced
+1252,194,Networking,Advanced
+1253,912,SQL,Intermediate
+1254,271,Data Visualization,Intermediate
+1255,196,Machine Learning,Intermediate
+1256,212,Nursing Care,Intermediate
+1257,206,Data Visualization,Intermediate
+1258,144,Python,Advanced
+1259,852,Project Management,Advanced
+1260,874,SQL,Intermediate
+1261,84,Marketing,Intermediate
+1262,136,Data Visualization,Advanced
+1263,668,Python,Intermediate
+1264,326,Python,Advanced
+1265,686,Machine Learning,Intermediate
+1266,762,SQL,Advanced
+1267,772,Cloud Computing,Intermediate
+1268,303,Marketing,Intermediate
+1269,571,Project Management,Advanced
+1270,891,Project Management,Beginner
+1271,270,Python,Intermediate
+1272,445,Business Analysis,Intermediate
+1273,599,Marketing,Intermediate
+1274,935,Education Technology,Advanced
+1275,767,Python,Advanced
+1276,895,Nursing Care,Beginner
+1277,257,Marketing,Advanced
+1278,421,Education Technology,Intermediate
+1279,558,SQL,Advanced
+1280,226,Nursing Care,Advanced
+1281,397,Project Management,Intermediate
+1282,771,Business Analysis,Advanced
+1283,606,Machine Learning,Advanced
+1284,344,SQL,Beginner
+1285,969,Business Analysis,Advanced
+1286,264,Data Visualization,Intermediate
+1287,96,Project Management,Advanced
+1288,143,Business Analysis,Intermediate
+1289,228,SQL,Intermediate
+1290,553,Python,Intermediate
+1291,41,SQL,Advanced
+1292,392,Cloud Computing,Intermediate
+1293,380,SQL,Advanced
+1294,936,Finance,Advanced
+1295,423,Networking,Advanced
+1296,160,SQL,Beginner
+1297,295,Finance,Beginner
+1298,959,SQL,Intermediate
+1299,772,Python,Intermediate
+1300,433,SQL,Beginner
+1301,388,Education Technology,Intermediate
+1302,396,Networking,Intermediate
+1303,941,SQL,Intermediate
+1304,159,SQL,Advanced
+1305,214,Finance,Intermediate
+1306,822,Cloud Computing,Intermediate
+1307,135,Cloud Computing,Intermediate
+1308,484,Project Management,Beginner
+1309,800,Machine Learning,Intermediate
+1310,121,SQL,Advanced
+1311,972,SQL,Intermediate
+1312,903,Project Management,Intermediate
+1313,19,Cloud Computing,Advanced
+1314,29,Business Analysis,Advanced
+1315,429,SQL,Advanced
+1316,588,Data Visualization,Intermediate
+1317,127,Marketing,Intermediate
+1318,550,Business Analysis,Beginner
+1319,387,Project Management,Intermediate
+1320,39,Data Visualization,Beginner
+1321,679,SQL,Intermediate
+1322,446,Finance,Intermediate
+1323,191,Python,Intermediate
+1324,596,Nursing Care,Beginner
+1325,57,Machine Learning,Intermediate
+1326,133,SQL,Advanced
+1327,114,Data Visualization,Advanced
+1328,655,Project Management,Intermediate
+1329,658,Python,Advanced
+1330,946,SQL,Beginner
+1331,643,Business Analysis,Advanced
+1332,1,Machine Learning,Intermediate
+1333,322,Machine Learning,Advanced
+1334,665,Education Technology,Intermediate
+1335,449,Marketing,Intermediate
+1336,247,Education Technology,Beginner
+1337,782,SQL,Advanced
+1338,378,Networking,Advanced
+1339,552,Nursing Care,Intermediate
+1340,887,SQL,Advanced
+1341,173,SQL,Intermediate
+1342,654,SQL,Advanced
+1343,839,Networking,Intermediate
+1344,411,SQL,Advanced
+1345,439,Python,Intermediate
+1346,370,Education Technology,Intermediate
+1347,97,Nursing Care,Intermediate
+1348,645,Business Analysis,Intermediate
+1349,383,Cloud Computing,Intermediate
+1350,971,Python,Advanced
+1351,977,Python,Intermediate
+1352,915,Python,Intermediate
+1353,438,Python,Advanced
+1354,334,Machine Learning,Intermediate
+1355,589,Python,Beginner
+1356,744,Python,Advanced
+1357,443,Finance,Intermediate
+1358,985,SQL,Beginner
+1359,974,SQL,Intermediate
+1360,982,Networking,Beginner
+1361,804,SQL,Advanced
+1362,671,Machine Learning,Advanced
+1363,227,Project Management,Advanced
+1364,581,Machine Learning,Intermediate
+1365,430,Project Management,Intermediate
+1366,712,Cloud Computing,Beginner
+1367,164,Networking,Advanced
+1368,355,Data Visualization,Intermediate
+1369,746,SQL,Intermediate
+1370,461,Networking,Intermediate
+1371,833,Machine Learning,Intermediate
+1372,799,SQL,Intermediate
+1373,837,Business Analysis,Intermediate
+1374,718,Marketing,Intermediate
+1375,576,Networking,Intermediate
+1376,311,Machine Learning,Intermediate
+1377,918,SQL,Beginner
+1378,184,SQL,Advanced
+1379,811,Project Management,Intermediate
+1380,353,Data Visualization,Intermediate
+1381,573,Finance,Advanced
+1382,892,Cloud Computing,Intermediate
+1383,487,Python,Advanced
+1384,339,Project Management,Advanced
+1385,818,Nursing Care,Intermediate
+1386,710,Machine Learning,Beginner
+1387,586,SQL,Advanced
+1388,608,Data Visualization,Advanced
+1389,394,Marketing,Intermediate
+1390,265,Cloud Computing,Advanced
+1391,186,SQL,Advanced
+1392,224,Business Analysis,Intermediate
+1393,443,Nursing Care,Intermediate
+1394,138,Project Management,Beginner
+1395,174,SQL,Beginner
+1396,70,Nursing Care,Advanced
+1397,359,Networking,Advanced
+1398,912,Project Management,Advanced
+1399,158,SQL,Intermediate
+1400,705,SQL,Intermediate
+1401,54,Machine Learning,Intermediate
+1402,19,Data Visualization,Intermediate
+1403,92,Data Visualization,Intermediate
+1404,903,Data Visualization,Intermediate
+1405,252,Business Analysis,Beginner
+1406,693,Data Visualization,Advanced
+1407,150,Education Technology,Advanced
+1408,42,Cloud Computing,Intermediate
+1409,765,Cloud Computing,Advanced
+1410,756,Python,Beginner
+1411,855,Project Management,Advanced
+1412,318,Python,Advanced
+1413,376,Machine Learning,Intermediate
+1414,286,Business Analysis,Advanced
+1415,302,Project Management,Intermediate
+1416,734,Python,Intermediate
+1417,514,Project Management,Advanced
+1418,368,Marketing,Advanced
+1419,186,Business Analysis,Intermediate
+1420,912,SQL,Beginner
+1421,95,Finance,Intermediate
+1422,700,Cloud Computing,Intermediate
+1423,722,Cloud Computing,Intermediate
+1424,570,Marketing,Advanced
+1425,397,Python,Advanced
+1426,825,Python,Advanced
+1427,776,Business Analysis,Advanced
+1428,297,Data Visualization,Intermediate
+1429,195,Project Management,Intermediate
+1430,99,Python,Intermediate
+1431,703,Business Analysis,Advanced
+1432,962,Finance,Intermediate
+1433,659,Machine Learning,Beginner
+1434,469,Cloud Computing,Intermediate
+1435,52,Project Management,Intermediate
+1436,563,Education Technology,Beginner
+1437,727,Project Management,Intermediate
+1438,335,Nursing Care,Intermediate
+1439,321,SQL,Intermediate
+1440,637,Data Visualization,Advanced
+1441,90,Python,Intermediate
+1442,801,Cloud Computing,Intermediate
+1443,37,Data Visualization,Beginner
+1444,243,Data Visualization,Advanced
+1445,189,Cloud Computing,Advanced
+1446,826,SQL,Advanced
+1447,255,Networking,Intermediate
+1448,411,Python,Advanced
+1449,397,Project Management,Intermediate
+1450,608,Networking,Advanced
+1451,179,Python,Intermediate
+1452,792,SQL,Intermediate
+1453,641,SQL,Intermediate
+1454,531,Python,Advanced
+1455,120,SQL,Advanced
+1456,510,Machine Learning,Beginner
+1457,583,Business Analysis,Beginner
+1458,818,Data Visualization,Advanced
+1459,627,Machine Learning,Advanced
+1460,739,Nursing Care,Advanced
+1461,376,Finance,Intermediate
+1462,967,Python,Advanced
+1463,367,SQL,Intermediate
+1464,339,Cloud Computing,Beginner
+1465,125,Networking,Intermediate
+1466,805,Data Visualization,Intermediate
+1467,691,Project Management,Advanced
+1468,271,SQL,Advanced
+1469,972,Python,Intermediate
+1470,236,Nursing Care,Advanced
+1471,825,Business Analysis,Intermediate
+1472,566,Business Analysis,Intermediate
+1473,650,Project Management,Advanced
+1474,424,Finance,Intermediate
+1475,736,Python,Intermediate
+1476,828,Data Visualization,Advanced
+1477,444,Project Management,Intermediate
+1478,525,Project Management,Advanced
+1479,435,Business Analysis,Advanced
+1480,346,Python,Advanced
+1481,236,Python,Intermediate
+1482,255,SQL,Intermediate
+1483,6,Python,Advanced
+1484,830,Marketing,Intermediate
+1485,846,Data Visualization,Beginner
+1486,82,SQL,Advanced
+1487,642,Python,Intermediate
+1488,578,Education Technology,Intermediate
+1489,930,Cloud Computing,Intermediate
+1490,579,Business Analysis,Intermediate
+1491,107,Finance,Intermediate
+1492,91,Python,Beginner
+1493,937,Project Management,Intermediate
+1494,199,SQL,Intermediate
+1495,557,Cloud Computing,Intermediate
+1496,114,Python,Intermediate
+1497,385,Education Technology,Intermediate
+1498,59,SQL,Intermediate
+1499,808,Data Visualization,Advanced
+1500,960,Networking,Advanced
+1501,393,Business Analysis,Advanced
+1502,984,Nursing Care,Advanced
+1503,990,Business Analysis,Intermediate
+1504,752,SQL,Intermediate
+1505,982,Cloud Computing,Intermediate
+1506,38,Python,Beginner
+1507,361,Python,Beginner
+1508,308,Python,Advanced
+1509,798,Marketing,Beginner
+1510,158,SQL,Advanced
+1511,595,SQL,Advanced
+1512,144,Python,Intermediate
+1513,551,SQL,Beginner
+1514,518,Marketing,Advanced
+1515,744,Finance,Intermediate
+1516,305,Python,Advanced
+1517,254,Data Visualization,Advanced
+1518,41,SQL,Beginner
+1519,186,Python,Advanced
+1520,852,SQL,Advanced
+1521,526,SQL,Intermediate
+1522,720,Data Visualization,Intermediate
+1523,794,Project Management,Intermediate
+1524,396,Python,Beginner
+1525,259,Cloud Computing,Advanced
+1526,827,SQL,Beginner
+1527,831,Python,Intermediate
+1528,793,Education Technology,Beginner
+1529,69,Business Analysis,Intermediate
+1530,917,SQL,Intermediate
+1531,552,Finance,Intermediate
+1532,728,Marketing,Advanced
+1533,89,Business Analysis,Advanced
+1534,667,Python,Intermediate
+1535,401,Marketing,Intermediate
+1536,914,Project Management,Advanced
+1537,492,Project Management,Beginner
+1538,666,Python,Advanced
+1539,174,Machine Learning,Intermediate
+1540,184,Business Analysis,Intermediate
+1541,919,Finance,Intermediate
+1542,863,Networking,Intermediate
+1543,914,Project Management,Intermediate
+1544,744,Business Analysis,Intermediate
+1545,425,SQL,Intermediate
+1546,513,Data Visualization,Intermediate
+1547,373,Python,Intermediate
+1548,590,Project Management,Intermediate
+1549,824,Finance,Intermediate
+1550,774,SQL,Beginner
+1551,283,Business Analysis,Advanced
+1552,241,Business Analysis,Intermediate
+1553,840,Education Technology,Intermediate
+1554,999,SQL,Beginner
+1555,760,Cloud Computing,Beginner
+1556,57,Business Analysis,Intermediate
+1557,264,Business Analysis,Advanced
+1558,671,Business Analysis,Advanced
+1559,84,Python,Beginner
+1560,595,Networking,Intermediate
+1561,691,SQL,Advanced
+1562,242,Nursing Care,Intermediate
+1563,147,Networking,Advanced
+1564,193,Nursing Care,Beginner
+1565,381,Finance,Advanced
+1566,318,Marketing,Beginner
+1567,442,Python,Beginner
+1568,83,Data Visualization,Intermediate
+1569,186,Marketing,Intermediate
+1570,862,Business Analysis,Intermediate
+1571,305,Cloud Computing,Advanced
+1572,635,Finance,Intermediate
+1573,952,Machine Learning,Beginner
+1574,936,Finance,Advanced
+1575,392,SQL,Advanced
+1576,632,Marketing,Beginner
+1577,343,Business Analysis,Intermediate
+1578,105,SQL,Beginner
+1579,911,Networking,Advanced
+1580,739,Business Analysis,Advanced
+1581,907,Education Technology,Intermediate
+1582,484,SQL,Advanced
+1583,916,Business Analysis,Intermediate
+1584,371,Machine Learning,Beginner
+1585,944,SQL,Intermediate
+1586,992,Nursing Care,Advanced
+1587,118,Machine Learning,Beginner
+1588,375,Finance,Advanced
+1589,129,Data Visualization,Intermediate
+1590,954,Python,Intermediate
+1591,725,Data Visualization,Advanced
+1592,346,Python,Intermediate
+1593,544,Education Technology,Intermediate
+1594,789,Cloud Computing,Intermediate
+1595,925,Business Analysis,Intermediate
+1596,326,Networking,Intermediate
+1597,435,Networking,Intermediate
+1598,980,Marketing,Intermediate
+1599,16,Business Analysis,Intermediate
+1600,244,SQL,Beginner
+1601,60,Machine Learning,Beginner
+1602,715,Cloud Computing,Beginner
+1603,861,Education Technology,Advanced
+1604,365,Cloud Computing,Beginner
+1605,826,Project Management,Advanced
+1606,825,Marketing,Advanced
+1607,911,Networking,Beginner
+1608,293,Python,Intermediate
+1609,93,Finance,Intermediate
+1610,428,SQL,Intermediate
+1611,770,Data Visualization,Intermediate
+1612,741,Cloud Computing,Beginner
+1613,695,SQL,Intermediate
+1614,335,SQL,Advanced
+1615,602,SQL,Intermediate
+1616,903,Project Management,Intermediate
+1617,451,Cloud Computing,Advanced
+1618,436,SQL,Intermediate
+1619,430,Business Analysis,Beginner
+1620,687,Business Analysis,Advanced
+1621,509,Project Management,Advanced
+1622,792,Data Visualization,Intermediate
+1623,305,Data Visualization,Beginner
+1624,978,Business Analysis,Intermediate
+1625,369,Machine Learning,Intermediate
+1626,418,SQL,Advanced
+1627,750,Python,Intermediate
+1628,825,Machine Learning,Advanced
+1629,606,Python,Intermediate
+1630,364,Data Visualization,Intermediate
+1631,942,Finance,Intermediate
+1632,529,Data Visualization,Intermediate
+1633,658,Networking,Intermediate
+1634,462,Networking,Advanced
+1635,758,Nursing Care,Intermediate
+1636,816,Cloud Computing,Intermediate
+1637,135,Business Analysis,Intermediate
+1638,918,Cloud Computing,Intermediate
+1639,487,Machine Learning,Advanced
+1640,748,Data Visualization,Advanced
+1641,514,Marketing,Intermediate
+1642,906,Machine Learning,Intermediate
+1643,374,Python,Intermediate
+1644,6,Cloud Computing,Intermediate
+1645,745,Networking,Intermediate
+1646,693,Machine Learning,Advanced
+1647,969,SQL,Intermediate
+1648,275,Machine Learning,Intermediate
+1649,860,Data Visualization,Advanced
+1650,204,Cloud Computing,Beginner
+1651,194,SQL,Intermediate
+1652,827,Machine Learning,Intermediate
+1653,618,Python,Beginner
+1654,418,Education Technology,Intermediate
+1655,292,Nursing Care,Intermediate
+1656,131,Data Visualization,Beginner
+1657,311,Python,Intermediate
+1658,485,Cloud Computing,Advanced
+1659,299,Networking,Beginner
+1660,216,Cloud Computing,Intermediate
+1661,595,Data Visualization,Advanced
+1662,681,Python,Advanced
+1663,297,Python,Advanced
+1664,92,Business Analysis,Advanced
+1665,539,Networking,Beginner
+1666,181,Marketing,Intermediate
+1667,660,Cloud Computing,Intermediate
+1668,942,Python,Intermediate
+1669,942,Machine Learning,Advanced
+1670,980,SQL,Beginner
+1671,202,Python,Intermediate
+1672,226,Networking,Advanced
+1673,321,SQL,Intermediate
+1674,248,Education Technology,Beginner
+1675,351,SQL,Advanced
+1676,147,Cloud Computing,Beginner
+1677,790,Project Management,Beginner
+1678,366,Cloud Computing,Beginner
+1679,635,Python,Advanced
+1680,146,Cloud Computing,Beginner
+1681,72,Nursing Care,Intermediate
+1682,590,Education Technology,Intermediate
+1683,386,Python,Intermediate
+1684,239,Finance,Intermediate
+1685,61,Networking,Advanced
+1686,124,Data Visualization,Advanced
+1687,251,Machine Learning,Intermediate
+1688,402,Project Management,Intermediate
+1689,125,Python,Beginner
+1690,799,Python,Advanced
+1691,303,Python,Intermediate
+1692,891,Nursing Care,Advanced
+1693,535,Python,Beginner
+1694,532,Python,Intermediate
+1695,379,Business Analysis,Intermediate
+1696,773,Data Visualization,Intermediate
+1697,637,Data Visualization,Advanced
+1698,945,Project Management,Advanced
+1699,884,Python,Intermediate
+1700,419,Marketing,Beginner
+1701,767,Networking,Intermediate
+1702,932,Marketing,Intermediate
+1703,549,Cloud Computing,Beginner
+1704,748,SQL,Intermediate
+1705,925,Data Visualization,Beginner
+1706,965,Project Management,Beginner
+1707,494,Python,Advanced
+1708,747,Python,Intermediate
+1709,379,SQL,Intermediate
+1710,136,Education Technology,Intermediate
+1711,382,Marketing,Advanced
+1712,233,SQL,Intermediate
+1713,381,Project Management,Beginner
+1714,681,Networking,Intermediate
+1715,71,Networking,Intermediate
+1716,121,Project Management,Advanced
+1717,56,Finance,Intermediate
+1718,662,SQL,Advanced
+1719,915,Nursing Care,Intermediate
+1720,639,Cloud Computing,Beginner
+1721,981,Marketing,Advanced
+1722,226,Data Visualization,Advanced
+1723,360,Python,Beginner
+1724,205,Data Visualization,Beginner
+1725,754,Education Technology,Intermediate
+1726,648,Finance,Beginner
+1727,324,Cloud Computing,Beginner
+1728,783,Networking,Intermediate
+1729,520,Data Visualization,Advanced
+1730,931,Python,Advanced
+1731,726,Nursing Care,Intermediate
+1732,326,Cloud Computing,Advanced
+1733,644,Data Visualization,Intermediate
+1734,198,Data Visualization,Intermediate
+1735,496,Data Visualization,Advanced
+1736,397,Cloud Computing,Intermediate
+1737,977,SQL,Intermediate
+1738,11,Python,Intermediate
+1739,249,Business Analysis,Advanced
+1740,919,Python,Advanced
+1741,940,SQL,Advanced
+1742,198,Project Management,Advanced
+1743,494,Finance,Beginner
+1744,497,Project Management,Beginner
+1745,339,Cloud Computing,Advanced
+1746,951,Cloud Computing,Intermediate
+1747,973,Python,Intermediate
+1748,159,Cloud Computing,Beginner
+1749,771,SQL,Beginner
+1750,858,Nursing Care,Advanced
+1751,519,Python,Intermediate
+1752,960,Data Visualization,Advanced
+1753,63,Project Management,Advanced
+1754,575,Cloud Computing,Intermediate
+1755,101,Business Analysis,Advanced
+1756,792,Networking,Advanced
+1757,376,Education Technology,Advanced
+1758,723,Business Analysis,Advanced
+1759,518,Education Technology,Intermediate
+1760,350,Business Analysis,Beginner
+1761,792,Python,Advanced
+1762,449,Networking,Advanced
+1763,726,Machine Learning,Beginner
+1764,628,Networking,Intermediate
+1765,70,Machine Learning,Intermediate
+1766,742,Education Technology,Beginner
+1767,215,Business Analysis,Advanced
+1768,522,Data Visualization,Intermediate
+1769,396,Cloud Computing,Intermediate
+1770,862,Finance,Intermediate
+1771,732,Business Analysis,Beginner
+1772,861,Machine Learning,Intermediate
+1773,567,Finance,Intermediate
+1774,950,Finance,Intermediate
+1775,640,Data Visualization,Beginner
+1776,768,Cloud Computing,Intermediate
+1777,348,SQL,Beginner
+1778,336,Education Technology,Advanced
+1779,232,Python,Advanced
+1780,586,SQL,Intermediate
+1781,763,Business Analysis,Intermediate
+1782,756,Python,Beginner
+1783,152,Project Management,Intermediate
+1784,501,Nursing Care,Intermediate
+1785,343,Marketing,Advanced
+1786,11,Cloud Computing,Beginner
+1787,140,Networking,Beginner
+1788,68,SQL,Beginner
+1789,525,Networking,Intermediate
+1790,758,Project Management,Advanced
+1791,256,Cloud Computing,Beginner
+1792,944,Education Technology,Intermediate
+1793,395,Data Visualization,Beginner
+1794,481,Python,Advanced
+1795,7,Project Management,Beginner
+1796,365,Education Technology,Advanced
+1797,676,Data Visualization,Beginner
+1798,956,Cloud Computing,Intermediate
+1799,813,Business Analysis,Advanced
+1800,663,SQL,Advanced
+1801,95,Finance,Intermediate
+1802,643,Python,Advanced
+1803,648,Python,Intermediate
+1804,528,Project Management,Advanced
+1805,803,Cloud Computing,Beginner
+1806,255,Marketing,Intermediate
+1807,779,Project Management,Advanced
+1808,919,Data Visualization,Intermediate
+1809,134,SQL,Advanced
+1810,693,SQL,Intermediate
+1811,731,Finance,Intermediate
+1812,471,SQL,Intermediate
+1813,184,SQL,Intermediate
+1814,63,Business Analysis,Intermediate
+1815,997,Education Technology,Intermediate
+1816,309,Finance,Advanced
+1817,867,Cloud Computing,Beginner
+1818,197,Python,Intermediate
+1819,965,Cloud Computing,Intermediate
+1820,690,Cloud Computing,Advanced
+1821,546,Python,Advanced
+1822,687,Cloud Computing,Intermediate
+1823,939,Project Management,Advanced
+1824,12,Marketing,Intermediate
+1825,637,Cloud Computing,Intermediate
+1826,314,Business Analysis,Intermediate
+1827,60,Project Management,Intermediate
+1828,654,Networking,Intermediate
+1829,614,Cloud Computing,Beginner
+1830,458,SQL,Beginner
+1831,503,Data Visualization,Intermediate
+1832,116,Education Technology,Beginner
+1833,537,SQL,Advanced
+1834,847,Data Visualization,Intermediate
+1835,613,Machine Learning,Advanced
+1836,575,Finance,Beginner
+1837,747,Cloud Computing,Advanced
+1838,233,Python,Intermediate
+1839,380,SQL,Intermediate
+1840,710,Business Analysis,Advanced
+1841,405,Project Management,Advanced
+1842,415,Machine Learning,Intermediate
+1843,747,Networking,Beginner
+1844,755,Cloud Computing,Advanced
+1845,868,Networking,Intermediate
+1846,875,Project Management,Beginner
+1847,588,Machine Learning,Intermediate
+1848,190,Python,Beginner
+1849,885,Nursing Care,Intermediate
+1850,438,Education Technology,Advanced
+1851,366,Education Technology,Intermediate
+1852,644,Data Visualization,Advanced
+1853,615,Networking,Advanced
+1854,62,Python,Advanced
+1855,158,Machine Learning,Intermediate
+1856,908,Data Visualization,Beginner
+1857,567,Marketing,Intermediate
+1858,116,Machine Learning,Advanced
+1859,995,Marketing,Intermediate
+1860,843,Machine Learning,Beginner
+1861,931,Nursing Care,Advanced
+1862,750,Python,Intermediate
+1863,11,Data Visualization,Intermediate
+1864,323,SQL,Advanced
+1865,944,Machine Learning,Intermediate
+1866,751,Cloud Computing,Intermediate
+1867,4,Data Visualization,Intermediate
+1868,440,Python,Advanced
+1869,410,Networking,Beginner
+1870,523,Python,Intermediate
+1871,268,SQL,Advanced
+1872,740,SQL,Advanced
+1873,763,Marketing,Intermediate
+1874,511,Marketing,Intermediate
+1875,962,Python,Intermediate
+1876,637,Python,Intermediate
+1877,507,Marketing,Intermediate
+1878,886,Marketing,Beginner
+1879,317,Python,Intermediate
+1880,110,Business Analysis,Intermediate
+1881,419,SQL,Intermediate
+1882,655,Project Management,Intermediate
+1883,964,Python,Intermediate
+1884,974,Education Technology,Intermediate
+1885,362,Business Analysis,Advanced
+1886,924,Project Management,Intermediate
+1887,256,Nursing Care,Advanced
+1888,862,SQL,Advanced
+1889,728,Data Visualization,Advanced
+1890,451,Python,Beginner
+1891,568,SQL,Advanced
+1892,393,SQL,Intermediate
+1893,728,Machine Learning,Advanced
+1894,364,Business Analysis,Advanced
+1895,871,Python,Advanced
+1896,410,Finance,Advanced
+1897,694,SQL,Intermediate
+1898,288,Business Analysis,Beginner
+1899,669,Cloud Computing,Intermediate
+1900,427,SQL,Intermediate
+1901,121,Python,Advanced
+1902,618,Data Visualization,Intermediate
+1903,528,Project Management,Intermediate
+1904,209,Cloud Computing,Beginner
+1905,254,SQL,Intermediate
+1906,971,Cloud Computing,Intermediate
+1907,791,Python,Intermediate
+1908,281,Data Visualization,Intermediate
+1909,210,Cloud Computing,Advanced
+1910,319,Finance,Intermediate
+1911,34,Education Technology,Intermediate
+1912,250,Project Management,Beginner
+1913,287,Machine Learning,Beginner
+1914,636,Networking,Advanced
+1915,385,Cloud Computing,Advanced
+1916,363,SQL,Intermediate
+1917,442,Cloud Computing,Advanced
+1918,654,Networking,Beginner
+1919,480,Business Analysis,Beginner
+1920,634,Data Visualization,Advanced
+1921,385,Data Visualization,Advanced
+1922,57,SQL,Advanced
+1923,483,Nursing Care,Intermediate
+1924,253,Finance,Advanced
+1925,342,Data Visualization,Beginner
+1926,315,Machine Learning,Beginner
+1927,326,Project Management,Advanced
+1928,833,Marketing,Advanced
+1929,838,Python,Advanced
+1930,895,Business Analysis,Intermediate
+1931,944,Project Management,Advanced
+1932,943,Networking,Beginner
+1933,547,Networking,Advanced
+1934,888,Machine Learning,Beginner
+1935,494,Data Visualization,Intermediate
+1936,611,Python,Beginner
+1937,290,Nursing Care,Intermediate
+1938,974,Python,Advanced
+1939,187,Business Analysis,Advanced
+1940,113,Python,Advanced
+1941,221,SQL,Intermediate
+1942,897,Python,Advanced
+1943,83,Finance,Intermediate
+1944,131,Python,Beginner
+1945,836,Finance,Intermediate
+1946,148,Business Analysis,Intermediate
+1947,514,Data Visualization,Beginner
+1948,477,Marketing,Intermediate
+1949,699,Python,Intermediate
+1950,931,Cloud Computing,Advanced
+1951,322,Cloud Computing,Advanced
+1952,206,Machine Learning,Intermediate
+1953,465,Python,Intermediate
+1954,36,Cloud Computing,Intermediate
+1955,698,Business Analysis,Advanced
+1956,471,Education Technology,Intermediate
+1957,866,Project Management,Intermediate
+1958,581,Data Visualization,Intermediate
+1959,759,SQL,Intermediate
+1960,828,Education Technology,Beginner
+1961,863,Machine Learning,Intermediate
+1962,820,Business Analysis,Beginner
+1963,425,SQL,Advanced
+1964,786,Python,Intermediate
+1965,962,Nursing Care,Advanced
+1966,400,Project Management,Advanced
+1967,969,SQL,Intermediate
+1968,658,Python,Intermediate
+1969,756,Education Technology,Advanced
+1970,937,SQL,Intermediate
+1971,161,Education Technology,Intermediate
+1972,68,Cloud Computing,Advanced
+1973,912,Education Technology,Intermediate
+1974,592,Project Management,Intermediate
+1975,461,SQL,Intermediate
+1976,436,Python,Intermediate
+1977,578,Nursing Care,Intermediate
+1978,774,Data Visualization,Advanced
+1979,510,SQL,Intermediate
+1980,879,Marketing,Intermediate
+1981,205,Business Analysis,Advanced
+1982,99,Data Visualization,Beginner
+1983,594,Business Analysis,Intermediate
+1984,974,Networking,Intermediate
+1985,545,Cloud Computing,Beginner
+1986,937,Data Visualization,Beginner
+1987,377,Project Management,Intermediate
+1988,864,Marketing,Beginner
+1989,956,Cloud Computing,Intermediate
+1990,707,SQL,Intermediate
+1991,764,Project Management,Advanced
+1992,8,Marketing,Intermediate
+1993,664,Education Technology,Beginner
+1994,987,SQL,Advanced
+1995,566,SQL,Intermediate
+1996,687,Machine Learning,Intermediate
+1997,140,Python,Intermediate
+1998,439,Business Analysis,Intermediate
+1999,326,Marketing,Advanced
+2000,684,Business Analysis,Advanced
+2001,1,SQL,Beginner

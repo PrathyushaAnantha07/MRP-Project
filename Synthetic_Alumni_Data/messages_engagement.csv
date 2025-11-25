@@ -1,0 +1,1001 @@
+message_id,alumni_id,channel,campaign_type,subject,sent_date,opened_date,clicked_date,responded,response_type,response_time_hrs,engagement_score,bounce_flag
+1,577,SMS,Job Opportunity,Job Opportunity – SMS,04/09/2024,04/11/2024,04/11/2024,false,No Response,,70,false
+2,483,App Notification,Event Invite,Event Invite – App Notification,03/24/2024,03/26/2024,03/26/2024,true,No Response,40,97,true
+3,399,SMS,Newsletter,Newsletter – SMS,07/06/2024,07/08/2024,07/09/2024,true,Clicked Link,8,72,false
+4,879,App Notification,Newsletter,Newsletter – App Notification,05/13/2024,05/14/2024,,false,Submitted Form,,48,false
+5,176,App Notification,Job Opportunity,Job Opportunity – App Notification,01/05/2024,01/07/2024,01/07/2024,false,RSVP Yes,,52,false
+6,502,Email,Event Invite,Event Invite – Email,10/12/2024,10/14/2024,,false,RSVP Yes,,43,false
+7,159,Social Media,Event Invite,Event Invite – Social Media,11/07/2025,11/09/2025,,false,RSVP No,,60,false
+8,233,Social Media,Event Invite,Event Invite – Social Media,10/07/2025,10/08/2025,10/08/2025,false,RSVP Yes,,56,false
+9,143,SMS,Mentorship Update,Mentorship Update – SMS,11/08/2025,11/11/2025,11/11/2025,true,RSVP No,21,73,false
+10,904,App Notification,Feedback Request,Feedback Request – App Notification,10/06/2024,,,false,RSVP Yes,,4,false
+11,805,App Notification,Job Opportunity,Job Opportunity – App Notification,06/14/2025,06/17/2025,,false,No Response,,48,false
+12,532,SMS,Event Invite,Event Invite – SMS,04/25/2025,,,false,No Response,,13,false
+13,944,Email,Event Invite,Event Invite – Email,01/01/2025,01/03/2025,01/03/2025,false,Submitted Form,,79,false
+14,411,SMS,Feedback Request,Feedback Request – SMS,09/12/2025,09/13/2025,09/13/2025,true,Submitted Form,65,88,false
+15,837,Email,Newsletter,Newsletter – Email,12/21/2025,12/21/2025,12/22/2025,true,Submitted Form,62,80,false
+16,725,App Notification,Job Opportunity,Job Opportunity – App Notification,05/04/2024,05/06/2024,05/07/2024,true,RSVP No,13,94,false
+17,640,SMS,Mentorship Update,Mentorship Update – SMS,05/06/2025,05/07/2025,,false,RSVP Yes,,43,true
+18,303,Email,Event Invite,Event Invite – Email,03/12/2025,,,false,RSVP No,,18,false
+19,894,Social Media,Newsletter,Newsletter – Social Media,11/10/2025,11/13/2025,11/13/2025,false,Clicked Link,,63,false
+20,529,Email,Feedback Request,Feedback Request – Email,05/19/2025,05/19/2025,05/20/2025,true,RSVP No,24,87,false
+21,729,Email,Event Invite,Event Invite – Email,12/20/2025,,,false,RSVP Yes,,3,false
+22,956,Social Media,Newsletter,Newsletter – Social Media,02/23/2025,02/26/2025,02/27/2025,false,No Response,,68,false
+23,481,SMS,Event Invite,Event Invite – SMS,12/06/2025,12/07/2025,12/08/2025,true,No Response,48,76,false
+24,967,Email,Job Opportunity,Job Opportunity – Email,08/21/2025,,,false,Submitted Form,,14,false
+25,167,App Notification,Event Invite,Event Invite – App Notification,08/05/2025,08/06/2025,,false,RSVP No,,38,false
+26,263,SMS,Newsletter,Newsletter – SMS,10/25/2025,10/25/2025,,false,No Response,,34,false
+27,214,Email,Newsletter,Newsletter – Email,12/21/2025,12/23/2025,12/24/2025,false,Clicked Link,,79,false
+28,177,Email,Event Invite,Event Invite – Email,06/05/2024,06/07/2024,06/07/2024,true,No Response,58,98,false
+29,707,App Notification,Job Opportunity,Job Opportunity – App Notification,07/06/2024,,,false,RSVP Yes,,12,false
+30,4,Social Media,Event Invite,Event Invite – Social Media,05/07/2024,,,false,RSVP Yes,,2,false
+31,567,Email,Job Opportunity,Job Opportunity – Email,10/12/2024,,,false,Clicked Link,,0,false
+32,956,Email,Event Invite,Event Invite – Email,07/08/2025,07/09/2025,07/09/2025,false,Clicked Link,,61,false
+33,616,App Notification,Event Invite,Event Invite – App Notification,11/01/2024,11/03/2024,11/04/2024,true,Submitted Form,22,89,false
+34,53,Social Media,Newsletter,Newsletter – Social Media,04/07/2024,,,false,RSVP Yes,,6,false
+35,878,SMS,Event Invite,Event Invite – SMS,08/04/2024,08/06/2024,08/06/2024,false,Clicked Link,,74,false
+36,927,SMS,Job Opportunity,Job Opportunity – SMS,10/17/2025,10/18/2025,10/18/2025,false,No Response,,65,false
+37,614,Email,Newsletter,Newsletter – Email,02/10/2025,,,false,Submitted Form,,13,false
+38,404,SMS,Feedback Request,Feedback Request – SMS,05/14/2025,05/17/2025,,false,Submitted Form,,49,false
+39,309,SMS,Event Invite,Event Invite – SMS,11/20/2024,,,false,RSVP Yes,,10,true
+40,404,Email,Event Invite,Event Invite – Email,04/01/2025,04/02/2025,04/03/2025,true,Clicked Link,56,80,false
+41,698,Email,Feedback Request,Feedback Request – Email,09/20/2025,,,false,RSVP Yes,,9,false
+42,606,Social Media,Event Invite,Event Invite – Social Media,05/04/2024,,,false,RSVP No,,4,false
+43,445,Email,Event Invite,Event Invite – Email,09/06/2024,09/09/2024,09/10/2024,false,Submitted Form,,65,false
+44,921,Email,Feedback Request,Feedback Request – Email,10/19/2025,10/19/2025,10/19/2025,false,RSVP Yes,,62,false
+45,467,SMS,Mentorship Update,Mentorship Update – SMS,12/24/2024,12/27/2024,12/28/2024,true,RSVP Yes,51,89,false
+46,883,Social Media,Job Opportunity,Job Opportunity – Social Media,12/11/2025,12/11/2025,,false,Clicked Link,,53,false
+47,85,App Notification,Newsletter,Newsletter – App Notification,01/09/2024,01/10/2024,01/10/2024,true,RSVP No,45,88,false
+48,73,App Notification,Event Invite,Event Invite – App Notification,12/27/2025,12/30/2025,,false,No Response,,36,false
+49,466,App Notification,Newsletter,Newsletter – App Notification,01/18/2024,,,false,Submitted Form,,20,false
+50,570,SMS,Event Invite,Event Invite – SMS,06/25/2024,06/27/2024,06/27/2024,true,Clicked Link,47,70,false
+51,911,Email,Feedback Request,Feedback Request – Email,08/08/2025,,,false,No Response,,14,false
+52,99,App Notification,Mentorship Update,Mentorship Update – App Notification,04/13/2024,,,false,Clicked Link,,6,false
+53,700,App Notification,Feedback Request,Feedback Request – App Notification,10/09/2025,10/11/2025,10/11/2025,false,RSVP No,,72,false
+54,267,SMS,Job Opportunity,Job Opportunity – SMS,07/04/2024,07/06/2024,07/07/2024,true,Clicked Link,29,96,false
+55,594,Email,Newsletter,Newsletter – Email,09/02/2024,09/05/2024,09/05/2024,true,RSVP Yes,38,88,false
+56,591,SMS,Job Opportunity,Job Opportunity – SMS,10/10/2024,,,false,Submitted Form,,4,false
+57,295,App Notification,Feedback Request,Feedback Request – App Notification,01/09/2024,,,false,Clicked Link,,6,false
+58,525,SMS,Event Invite,Event Invite – SMS,11/19/2025,11/21/2025,11/22/2025,true,RSVP Yes,33,94,false
+59,501,SMS,Newsletter,Newsletter – SMS,07/01/2025,07/03/2025,07/04/2025,false,RSVP No,,80,false
+60,363,App Notification,Event Invite,Event Invite – App Notification,04/23/2024,04/26/2024,04/26/2024,false,Submitted Form,,80,true
+61,298,SMS,Newsletter,Newsletter – SMS,06/16/2025,06/18/2025,06/19/2025,true,Submitted Form,31,70,false
+62,566,Email,Feedback Request,Feedback Request – Email,12/15/2025,12/17/2025,,false,Clicked Link,,30,false
+63,512,SMS,Job Opportunity,Job Opportunity – SMS,04/30/2024,,,false,Submitted Form,,15,false
+64,476,App Notification,Feedback Request,Feedback Request – App Notification,06/14/2025,06/17/2025,,false,No Response,,46,false
+65,750,Email,Newsletter,Newsletter – Email,01/24/2025,01/27/2025,01/27/2025,false,RSVP No,,52,false
+66,891,App Notification,Newsletter,Newsletter – App Notification,04/15/2025,04/16/2025,04/16/2025,false,RSVP No,,60,false
+67,756,App Notification,Newsletter,Newsletter – App Notification,03/25/2025,,,false,No Response,,10,false
+68,605,Email,Job Opportunity,Job Opportunity – Email,10/27/2024,10/30/2024,10/30/2024,true,Clicked Link,50,84,false
+69,448,SMS,Job Opportunity,Job Opportunity – SMS,07/28/2024,07/29/2024,07/30/2024,true,RSVP No,6,80,false
+70,558,Social Media,Mentorship Update,Mentorship Update – Social Media,06/02/2025,06/02/2025,06/02/2025,true,Clicked Link,42,72,false
+71,125,App Notification,Feedback Request,Feedback Request – App Notification,04/19/2024,04/20/2024,04/21/2024,false,No Response,,76,false
+72,152,SMS,Job Opportunity,Job Opportunity – SMS,01/30/2025,,,false,No Response,,15,false
+73,918,App Notification,Event Invite,Event Invite – App Notification,11/15/2025,,,false,No Response,,9,false
+74,553,Social Media,Event Invite,Event Invite – Social Media,12/08/2025,12/10/2025,,false,RSVP Yes,,38,false
+75,160,Email,Newsletter,Newsletter – Email,08/05/2024,08/07/2024,08/07/2024,false,No Response,,61,false
+76,664,App Notification,Event Invite,Event Invite – App Notification,03/28/2024,,,false,RSVP No,,2,false
+77,513,App Notification,Newsletter,Newsletter – App Notification,05/28/2024,05/31/2024,05/31/2024,true,Clicked Link,43,80,false
+78,213,Email,Feedback Request,Feedback Request – Email,10/26/2025,,,false,RSVP Yes,,2,false
+79,988,App Notification,Newsletter,Newsletter – App Notification,12/22/2024,12/22/2024,12/22/2024,true,Submitted Form,5,71,false
+80,260,Email,Job Opportunity,Job Opportunity – Email,12/27/2025,12/28/2025,,false,RSVP Yes,,57,false
+81,370,SMS,Newsletter,Newsletter – SMS,09/01/2024,09/01/2024,09/02/2024,true,RSVP Yes,64,100,false
+82,790,App Notification,Newsletter,Newsletter – App Notification,02/22/2024,02/22/2024,02/23/2024,false,RSVP Yes,,64,false
+83,52,Email,Feedback Request,Feedback Request – Email,03/26/2025,03/27/2025,03/28/2025,true,No Response,33,79,false
+84,588,App Notification,Job Opportunity,Job Opportunity – App Notification,11/02/2025,11/04/2025,11/05/2025,true,RSVP Yes,63,75,false
+85,872,Email,Feedback Request,Feedback Request – Email,02/08/2024,02/08/2024,02/09/2024,true,Submitted Form,18,91,false
+86,846,App Notification,Feedback Request,Feedback Request – App Notification,09/12/2025,,,false,Submitted Form,,3,false
+87,778,Email,Mentorship Update,Mentorship Update – Email,12/20/2025,12/22/2025,12/23/2025,false,RSVP No,,50,false
+88,54,App Notification,Job Opportunity,Job Opportunity – App Notification,03/12/2024,03/13/2024,03/14/2024,true,Clicked Link,37,79,false
+89,774,SMS,Feedback Request,Feedback Request – SMS,06/04/2025,06/05/2025,06/06/2025,false,RSVP Yes,,70,false
+90,716,SMS,Job Opportunity,Job Opportunity – SMS,12/05/2025,12/06/2025,,false,Submitted Form,,51,false
+91,382,App Notification,Event Invite,Event Invite – App Notification,07/13/2025,07/15/2025,07/15/2025,false,Submitted Form,,61,false
+92,204,Email,Job Opportunity,Job Opportunity – Email,01/03/2025,01/04/2025,01/04/2025,true,Submitted Form,51,80,false
+93,603,SMS,Mentorship Update,Mentorship Update – SMS,08/16/2024,08/16/2024,08/17/2024,true,Submitted Form,28,82,false
+94,578,Social Media,Job Opportunity,Job Opportunity – Social Media,05/13/2025,05/14/2025,05/15/2025,false,Submitted Form,,70,false
+95,502,Social Media,Job Opportunity,Job Opportunity – Social Media,03/13/2025,,,false,Submitted Form,,17,false
+96,571,Social Media,Event Invite,Event Invite – Social Media,01/28/2025,01/28/2025,,false,RSVP Yes,,54,false
+97,711,App Notification,Mentorship Update,Mentorship Update – App Notification,10/04/2025,,,false,No Response,,2,false
+98,850,Email,Newsletter,Newsletter – Email,12/02/2025,12/03/2025,,false,No Response,,36,false
+99,292,Social Media,Feedback Request,Feedback Request – Social Media,10/15/2025,10/18/2025,10/19/2025,true,RSVP No,66,79,false
+100,593,App Notification,Mentorship Update,Mentorship Update – App Notification,03/28/2025,03/31/2025,,false,Clicked Link,,30,false
+101,682,App Notification,Feedback Request,Feedback Request – App Notification,01/06/2025,01/07/2025,,false,No Response,,49,false
+102,591,Social Media,Event Invite,Event Invite – Social Media,02/19/2025,02/21/2025,02/22/2025,true,RSVP Yes,23,80,false
+103,872,Social Media,Job Opportunity,Job Opportunity – Social Media,09/08/2025,,,false,No Response,,8,false
+104,994,Social Media,Event Invite,Event Invite – Social Media,01/04/2025,01/04/2025,01/04/2025,false,Submitted Form,,61,false
+105,992,SMS,Feedback Request,Feedback Request – SMS,01/14/2025,,,false,Submitted Form,,2,false
+106,18,App Notification,Event Invite,Event Invite – App Notification,05/24/2025,05/26/2025,,false,Submitted Form,,58,false
+107,244,App Notification,Feedback Request,Feedback Request – App Notification,07/31/2025,08/03/2025,,false,Submitted Form,,47,false
+108,298,Social Media,Feedback Request,Feedback Request – Social Media,07/19/2025,,,false,Clicked Link,,18,false
+109,546,SMS,Mentorship Update,Mentorship Update – SMS,09/01/2024,09/03/2024,09/03/2024,false,Clicked Link,,76,true
+110,597,SMS,Job Opportunity,Job Opportunity – SMS,04/29/2024,,,false,Submitted Form,,17,false
+111,911,SMS,Mentorship Update,Mentorship Update – SMS,11/01/2025,11/02/2025,,false,No Response,,60,false
+112,691,SMS,Job Opportunity,Job Opportunity – SMS,02/21/2024,02/23/2024,02/23/2024,true,RSVP No,21,87,false
+113,816,Social Media,Event Invite,Event Invite – Social Media,01/05/2024,,,false,RSVP Yes,,1,false
+114,530,App Notification,Event Invite,Event Invite – App Notification,12/12/2025,,,false,RSVP No,,6,false
+115,319,App Notification,Newsletter,Newsletter – App Notification,12/19/2025,12/21/2025,12/21/2025,false,Clicked Link,,80,false
+116,370,Social Media,Event Invite,Event Invite – Social Media,09/27/2024,09/29/2024,09/29/2024,true,Clicked Link,66,80,false
+117,408,App Notification,Mentorship Update,Mentorship Update – App Notification,05/27/2024,05/29/2024,05/29/2024,true,RSVP Yes,31,77,false
+118,33,SMS,Job Opportunity,Job Opportunity – SMS,08/27/2024,08/28/2024,,false,RSVP Yes,,40,false
+119,5,Email,Job Opportunity,Job Opportunity – Email,09/29/2024,,,false,RSVP Yes,,6,false
+120,754,Social Media,Mentorship Update,Mentorship Update – Social Media,05/08/2025,05/09/2025,,false,Clicked Link,,31,false
+121,54,App Notification,Newsletter,Newsletter – App Notification,11/01/2024,11/02/2024,11/03/2024,false,Submitted Form,,61,false
+122,328,Email,Feedback Request,Feedback Request – Email,03/26/2024,03/27/2024,03/27/2024,true,No Response,15,94,false
+123,337,SMS,Job Opportunity,Job Opportunity – SMS,09/23/2025,09/23/2025,,false,RSVP Yes,,43,false
+124,65,SMS,Event Invite,Event Invite – SMS,02/08/2024,,,false,RSVP Yes,,19,false
+125,2,App Notification,Newsletter,Newsletter – App Notification,01/29/2025,,,false,RSVP Yes,,1,false
+126,494,App Notification,Event Invite,Event Invite – App Notification,10/21/2024,10/22/2024,,false,RSVP Yes,,57,false
+127,170,App Notification,Feedback Request,Feedback Request – App Notification,12/17/2024,12/18/2024,,false,Submitted Form,,38,false
+128,231,Email,Newsletter,Newsletter – Email,02/06/2024,,,false,RSVP Yes,,9,false
+129,835,Social Media,Mentorship Update,Mentorship Update – Social Media,12/11/2025,12/13/2025,12/14/2025,false,No Response,,63,false
+130,882,Social Media,Feedback Request,Feedback Request – Social Media,10/07/2025,10/09/2025,10/10/2025,false,RSVP Yes,,55,false
+131,461,Email,Event Invite,Event Invite – Email,12/19/2025,12/19/2025,12/20/2025,true,RSVP No,57,88,false
+132,771,Social Media,Feedback Request,Feedback Request – Social Media,07/16/2025,07/17/2025,07/18/2025,true,Submitted Form,70,79,false
+133,14,Social Media,Mentorship Update,Mentorship Update – Social Media,03/26/2025,03/28/2025,,false,Submitted Form,,60,false
+134,803,SMS,Event Invite,Event Invite – SMS,11/09/2025,11/09/2025,11/10/2025,false,No Response,,76,false
+135,853,SMS,Feedback Request,Feedback Request – SMS,07/08/2025,07/08/2025,,false,RSVP No,,36,true
+136,860,SMS,Mentorship Update,Mentorship Update – SMS,07/21/2025,07/24/2025,07/24/2025,true,Clicked Link,4,80,false
+137,3,App Notification,Job Opportunity,Job Opportunity – App Notification,07/10/2025,,,false,RSVP No,,15,false
+138,716,App Notification,Newsletter,Newsletter – App Notification,05/29/2025,06/01/2025,,false,RSVP Yes,,52,false
+139,688,Social Media,Feedback Request,Feedback Request – Social Media,11/06/2025,,,false,No Response,,14,true
+140,206,SMS,Event Invite,Event Invite – SMS,08/20/2025,08/21/2025,,false,Submitted Form,,39,false
+141,670,SMS,Newsletter,Newsletter – SMS,09/27/2025,09/28/2025,,false,RSVP Yes,,43,false
+142,300,App Notification,Event Invite,Event Invite – App Notification,05/02/2024,05/03/2024,05/04/2024,true,Submitted Form,53,96,false
+143,710,Email,Mentorship Update,Mentorship Update – Email,02/17/2024,02/17/2024,,false,Submitted Form,,47,false
+144,728,SMS,Feedback Request,Feedback Request – SMS,11/25/2025,,,false,RSVP Yes,,14,false
+145,128,SMS,Job Opportunity,Job Opportunity – SMS,08/25/2025,,,false,RSVP Yes,,16,false
+146,939,SMS,Job Opportunity,Job Opportunity – SMS,12/03/2024,12/04/2024,12/04/2024,true,Clicked Link,68,88,false
+147,618,Email,Mentorship Update,Mentorship Update – Email,12/03/2025,,,false,RSVP Yes,,4,false
+148,515,Email,Job Opportunity,Job Opportunity – Email,09/12/2025,,,false,RSVP No,,3,false
+149,477,Email,Feedback Request,Feedback Request – Email,06/11/2025,06/11/2025,06/12/2025,true,Submitted Form,7,92,false
+150,521,App Notification,Job Opportunity,Job Opportunity – App Notification,05/18/2024,05/20/2024,05/20/2024,true,Submitted Form,53,93,false
+151,716,Social Media,Mentorship Update,Mentorship Update – Social Media,10/06/2024,10/09/2024,,false,Submitted Form,,36,false
+152,15,SMS,Event Invite,Event Invite – SMS,01/12/2025,01/12/2025,01/13/2025,false,Clicked Link,,55,false
+153,993,Social Media,Newsletter,Newsletter – Social Media,10/01/2025,10/03/2025,,false,RSVP No,,41,false
+154,842,SMS,Mentorship Update,Mentorship Update – SMS,01/04/2025,,,false,Submitted Form,,4,false
+155,289,Email,Mentorship Update,Mentorship Update – Email,03/04/2025,03/06/2025,,false,RSVP No,,47,false
+156,924,Social Media,Mentorship Update,Mentorship Update – Social Media,12/02/2024,12/05/2024,12/05/2024,true,No Response,31,91,false
+157,417,SMS,Newsletter,Newsletter – SMS,06/24/2024,06/27/2024,,false,Clicked Link,,49,false
+158,398,Email,Event Invite,Event Invite – Email,10/30/2025,11/01/2025,11/02/2025,false,No Response,,78,true
+159,197,App Notification,Mentorship Update,Mentorship Update – App Notification,04/28/2025,04/29/2025,,false,No Response,,55,false
+160,415,Email,Newsletter,Newsletter – Email,10/19/2024,10/20/2024,10/20/2024,true,Submitted Form,45,98,false
+161,600,Social Media,Mentorship Update,Mentorship Update – Social Media,01/25/2024,01/26/2024,,false,RSVP Yes,,36,false
+162,710,Social Media,Event Invite,Event Invite – Social Media,04/30/2025,05/02/2025,05/03/2025,false,RSVP Yes,,73,false
+163,187,Email,Newsletter,Newsletter – Email,08/13/2024,08/15/2024,08/15/2024,true,RSVP No,18,73,false
+164,452,App Notification,Event Invite,Event Invite – App Notification,03/04/2025,03/05/2025,03/06/2025,true,Submitted Form,67,87,false
+165,468,SMS,Job Opportunity,Job Opportunity – SMS,10/05/2024,,,false,RSVP Yes,,10,false
+166,176,Email,Mentorship Update,Mentorship Update – Email,05/05/2025,05/06/2025,05/07/2025,false,Clicked Link,,52,false
+167,972,SMS,Event Invite,Event Invite – SMS,11/01/2024,11/03/2024,11/03/2024,false,No Response,,60,false
+168,435,Email,Job Opportunity,Job Opportunity – Email,12/06/2024,12/07/2024,12/08/2024,false,RSVP No,,52,false
+169,502,SMS,Feedback Request,Feedback Request – SMS,11/04/2024,,,false,Submitted Form,,16,false
+170,987,SMS,Event Invite,Event Invite – SMS,08/04/2024,08/06/2024,08/07/2024,false,RSVP No,,55,false
+171,616,Social Media,Job Opportunity,Job Opportunity – Social Media,07/06/2024,07/08/2024,07/09/2024,true,No Response,45,92,false
+172,61,Social Media,Mentorship Update,Mentorship Update – Social Media,09/23/2025,,,false,RSVP Yes,,10,true
+173,301,App Notification,Job Opportunity,Job Opportunity – App Notification,02/17/2025,02/19/2025,02/19/2025,false,No Response,,58,false
+174,456,Social Media,Mentorship Update,Mentorship Update – Social Media,05/24/2025,,,false,Clicked Link,,7,false
+175,637,Social Media,Feedback Request,Feedback Request – Social Media,06/06/2025,06/09/2025,06/09/2025,true,No Response,51,79,false
+176,936,App Notification,Newsletter,Newsletter – App Notification,04/26/2024,04/27/2024,04/27/2024,false,Submitted Form,,59,false
+177,361,Social Media,Job Opportunity,Job Opportunity – Social Media,12/22/2025,,,false,Submitted Form,,20,false
+178,699,App Notification,Newsletter,Newsletter – App Notification,05/15/2025,05/15/2025,,false,No Response,,40,false
+179,203,SMS,Mentorship Update,Mentorship Update – SMS,06/14/2025,,,false,Clicked Link,,17,false
+180,322,Social Media,Newsletter,Newsletter – Social Media,08/14/2024,08/15/2024,08/16/2024,false,No Response,,68,false
+181,237,SMS,Event Invite,Event Invite – SMS,06/27/2024,,,false,Submitted Form,,5,false
+182,585,Email,Newsletter,Newsletter – Email,03/21/2024,03/22/2024,,false,Submitted Form,,35,false
+183,237,App Notification,Mentorship Update,Mentorship Update – App Notification,05/30/2025,05/30/2025,05/31/2025,true,RSVP No,5,79,false
+184,701,App Notification,Mentorship Update,Mentorship Update – App Notification,04/25/2024,04/26/2024,04/26/2024,true,Submitted Form,67,91,false
+185,616,SMS,Newsletter,Newsletter – SMS,08/22/2024,08/24/2024,08/25/2024,true,RSVP No,33,97,false
+186,975,Email,Event Invite,Event Invite – Email,07/11/2025,07/14/2025,07/14/2025,true,RSVP Yes,11,100,false
+187,361,Social Media,Mentorship Update,Mentorship Update – Social Media,05/11/2025,05/11/2025,05/12/2025,true,RSVP No,7,71,false
+188,307,App Notification,Job Opportunity,Job Opportunity – App Notification,02/08/2025,02/11/2025,,false,RSVP Yes,,32,false
+189,15,App Notification,Job Opportunity,Job Opportunity – App Notification,05/26/2025,05/27/2025,05/28/2025,true,RSVP No,25,90,false
+190,329,Social Media,Mentorship Update,Mentorship Update – Social Media,10/01/2025,10/02/2025,10/03/2025,true,Clicked Link,7,70,false
+191,736,SMS,Newsletter,Newsletter – SMS,01/28/2024,01/31/2024,,false,Submitted Form,,45,false
+192,878,App Notification,Feedback Request,Feedback Request – App Notification,07/05/2025,07/07/2025,07/08/2025,false,No Response,,67,false
+193,148,SMS,Job Opportunity,Job Opportunity – SMS,08/12/2025,,,false,RSVP No,,5,false
+194,827,SMS,Job Opportunity,Job Opportunity – SMS,02/13/2024,02/15/2024,02/15/2024,false,RSVP Yes,,69,false
+195,723,App Notification,Event Invite,Event Invite – App Notification,06/19/2024,06/21/2024,,false,Clicked Link,,58,false
+196,268,SMS,Job Opportunity,Job Opportunity – SMS,10/20/2024,10/22/2024,10/23/2024,false,No Response,,77,false
+197,923,SMS,Job Opportunity,Job Opportunity – SMS,08/12/2025,08/13/2025,,false,RSVP Yes,,30,false
+198,440,Email,Job Opportunity,Job Opportunity – Email,03/09/2025,03/11/2025,03/12/2025,true,Submitted Form,28,81,false
+199,631,App Notification,Feedback Request,Feedback Request – App Notification,12/11/2024,12/11/2024,,false,RSVP No,,44,false
+200,864,Email,Newsletter,Newsletter – Email,05/18/2024,05/20/2024,05/21/2024,true,RSVP No,11,73,false
+201,8,SMS,Newsletter,Newsletter – SMS,03/27/2024,03/29/2024,,false,RSVP No,,42,false
+202,415,SMS,Mentorship Update,Mentorship Update – SMS,07/22/2025,,,false,Clicked Link,,2,false
+203,110,Social Media,Event Invite,Event Invite – Social Media,11/04/2025,,,false,RSVP Yes,,10,false
+204,361,SMS,Job Opportunity,Job Opportunity – SMS,02/01/2024,02/03/2024,02/03/2024,true,RSVP No,29,97,false
+205,504,Email,Newsletter,Newsletter – Email,07/13/2024,,,false,RSVP Yes,,11,false
+206,457,Email,Job Opportunity,Job Opportunity – Email,10/30/2025,10/30/2025,10/31/2025,true,Submitted Form,38,83,false
+207,536,Email,Job Opportunity,Job Opportunity – Email,04/21/2025,04/23/2025,04/23/2025,true,Clicked Link,61,70,false
+208,81,Email,Feedback Request,Feedback Request – Email,06/25/2024,,,false,Submitted Form,,5,false
+209,285,SMS,Job Opportunity,Job Opportunity – SMS,10/03/2025,,,false,Clicked Link,,10,false
+210,477,App Notification,Feedback Request,Feedback Request – App Notification,11/01/2025,,,false,No Response,,14,false
+211,698,Social Media,Event Invite,Event Invite – Social Media,11/21/2024,11/22/2024,11/23/2024,true,Clicked Link,14,88,false
+212,720,App Notification,Newsletter,Newsletter – App Notification,12/22/2024,12/23/2024,,false,Clicked Link,,60,false
+213,122,Email,Mentorship Update,Mentorship Update – Email,07/21/2024,07/23/2024,07/24/2024,true,Clicked Link,46,96,false
+214,42,Email,Mentorship Update,Mentorship Update – Email,01/03/2024,01/04/2024,01/05/2024,false,Submitted Form,,72,false
+215,350,App Notification,Mentorship Update,Mentorship Update – App Notification,12/14/2025,12/17/2025,,false,Submitted Form,,58,false
+216,968,Email,Feedback Request,Feedback Request – Email,05/23/2024,05/26/2024,05/27/2024,true,Submitted Form,5,86,false
+217,71,App Notification,Feedback Request,Feedback Request – App Notification,03/03/2024,,,false,RSVP Yes,,8,false
+218,124,Social Media,Job Opportunity,Job Opportunity – Social Media,12/18/2025,12/19/2025,12/19/2025,false,Submitted Form,,68,false
+219,428,Email,Feedback Request,Feedback Request – Email,01/01/2025,01/02/2025,01/03/2025,false,RSVP Yes,,51,false
+220,810,App Notification,Newsletter,Newsletter – App Notification,10/12/2024,10/13/2024,,false,No Response,,35,false
+221,468,App Notification,Feedback Request,Feedback Request – App Notification,01/14/2024,01/14/2024,01/15/2024,false,Clicked Link,,61,false
+222,280,App Notification,Mentorship Update,Mentorship Update – App Notification,07/11/2024,07/13/2024,,false,Submitted Form,,53,false
+223,189,Social Media,Job Opportunity,Job Opportunity – Social Media,09/05/2025,09/07/2025,,false,Submitted Form,,39,false
+224,665,SMS,Newsletter,Newsletter – SMS,07/31/2024,08/01/2024,,false,Submitted Form,,49,false
+225,617,Social Media,Job Opportunity,Job Opportunity – Social Media,09/13/2024,09/16/2024,09/17/2024,true,RSVP No,62,84,false
+226,312,Social Media,Event Invite,Event Invite – Social Media,05/05/2025,05/08/2025,05/08/2025,true,Submitted Form,70,70,false
+227,741,Social Media,Event Invite,Event Invite – Social Media,08/21/2024,,,false,Clicked Link,,9,false
+228,707,Email,Mentorship Update,Mentorship Update – Email,02/02/2024,02/03/2024,02/04/2024,true,Clicked Link,68,100,false
+229,827,SMS,Job Opportunity,Job Opportunity – SMS,06/11/2025,06/12/2025,06/13/2025,false,No Response,,56,false
+230,29,App Notification,Feedback Request,Feedback Request – App Notification,06/22/2025,06/23/2025,06/24/2025,false,Submitted Form,,69,false
+231,541,SMS,Mentorship Update,Mentorship Update – SMS,01/04/2024,,,false,No Response,,17,false
+232,477,Social Media,Newsletter,Newsletter – Social Media,02/17/2025,02/18/2025,02/18/2025,true,Clicked Link,21,84,false
+233,807,Email,Event Invite,Event Invite – Email,05/24/2024,05/26/2024,,false,RSVP Yes,,35,false
+234,202,SMS,Event Invite,Event Invite – SMS,12/23/2024,,,false,RSVP No,,18,false
+235,832,App Notification,Feedback Request,Feedback Request – App Notification,07/13/2024,,,false,Submitted Form,,3,false
+236,96,Social Media,Feedback Request,Feedback Request – Social Media,09/03/2025,09/05/2025,09/05/2025,true,Submitted Form,8,93,false
+237,70,Social Media,Feedback Request,Feedback Request – Social Media,12/05/2025,12/06/2025,,false,No Response,,44,false
+238,272,Social Media,Newsletter,Newsletter – Social Media,03/01/2025,,,false,Clicked Link,,18,false
+239,133,App Notification,Mentorship Update,Mentorship Update – App Notification,11/10/2024,,,false,Clicked Link,,13,false
+240,437,App Notification,Job Opportunity,Job Opportunity – App Notification,07/25/2025,07/28/2025,,false,No Response,,44,false
+241,857,App Notification,Mentorship Update,Mentorship Update – App Notification,04/19/2025,04/22/2025,04/22/2025,false,No Response,,66,true
+242,399,App Notification,Event Invite,Event Invite – App Notification,08/04/2025,,,false,Clicked Link,,9,false
+243,396,Email,Mentorship Update,Mentorship Update – Email,01/12/2024,01/13/2024,01/14/2024,false,RSVP No,,66,false
+244,448,App Notification,Event Invite,Event Invite – App Notification,03/31/2025,04/02/2025,04/03/2025,false,Submitted Form,,54,false
+245,853,App Notification,Event Invite,Event Invite – App Notification,11/11/2025,11/12/2025,11/12/2025,true,Submitted Form,57,78,false
+246,387,Social Media,Feedback Request,Feedback Request – Social Media,06/14/2025,06/17/2025,06/17/2025,false,No Response,,65,false
+247,445,Social Media,Mentorship Update,Mentorship Update – Social Media,08/31/2025,08/31/2025,,false,Submitted Form,,58,false
+248,475,Email,Job Opportunity,Job Opportunity – Email,03/05/2024,,,false,RSVP Yes,,11,false
+249,748,SMS,Feedback Request,Feedback Request – SMS,05/28/2025,05/29/2025,05/30/2025,true,Clicked Link,57,74,false
+250,473,Social Media,Event Invite,Event Invite – Social Media,08/11/2024,08/12/2024,,false,Clicked Link,,54,true
+251,375,Social Media,Job Opportunity,Job Opportunity – Social Media,10/05/2025,10/07/2025,10/08/2025,false,No Response,,57,false
+252,985,Email,Job Opportunity,Job Opportunity – Email,06/24/2024,,,false,RSVP No,,2,false
+253,972,SMS,Job Opportunity,Job Opportunity – SMS,03/03/2025,,,false,RSVP Yes,,2,false
+254,494,App Notification,Job Opportunity,Job Opportunity – App Notification,09/12/2025,09/14/2025,09/15/2025,false,RSVP No,,56,false
+255,642,SMS,Feedback Request,Feedback Request – SMS,01/05/2025,01/07/2025,01/07/2025,true,RSVP No,36,90,true
+256,554,Email,Mentorship Update,Mentorship Update – Email,07/10/2025,,,false,No Response,,18,false
+257,41,App Notification,Mentorship Update,Mentorship Update – App Notification,10/31/2025,11/01/2025,11/02/2025,false,Submitted Form,,78,false
+258,751,Social Media,Mentorship Update,Mentorship Update – Social Media,06/04/2024,06/06/2024,06/06/2024,true,RSVP No,60,86,false
+259,722,Social Media,Event Invite,Event Invite – Social Media,10/11/2025,10/12/2025,10/12/2025,false,RSVP Yes,,51,false
+260,437,App Notification,Mentorship Update,Mentorship Update – App Notification,09/04/2025,,,false,RSVP No,,4,false
+261,817,App Notification,Newsletter,Newsletter – App Notification,05/31/2024,,,false,Clicked Link,,19,false
+262,713,SMS,Job Opportunity,Job Opportunity – SMS,11/30/2024,12/01/2024,12/02/2024,false,RSVP No,,69,false
+263,471,App Notification,Newsletter,Newsletter – App Notification,10/18/2025,,,false,Submitted Form,,4,false
+264,957,Email,Newsletter,Newsletter – Email,10/13/2025,,,false,Submitted Form,,19,false
+265,716,App Notification,Job Opportunity,Job Opportunity – App Notification,09/17/2024,,,false,RSVP No,,12,false
+266,291,Email,Event Invite,Event Invite – Email,02/25/2025,02/25/2025,,false,Clicked Link,,49,false
+267,231,Email,Job Opportunity,Job Opportunity – Email,09/16/2025,09/19/2025,09/19/2025,false,RSVP No,,63,true
+268,11,Social Media,Newsletter,Newsletter – Social Media,10/28/2025,10/29/2025,,false,Clicked Link,,49,false
+269,869,App Notification,Event Invite,Event Invite – App Notification,03/07/2024,,,false,RSVP No,,13,false
+270,519,App Notification,Job Opportunity,Job Opportunity – App Notification,06/11/2025,,,false,Clicked Link,,2,false
+271,314,App Notification,Job Opportunity,Job Opportunity – App Notification,02/16/2025,02/17/2025,,false,RSVP Yes,,55,false
+272,694,Social Media,Newsletter,Newsletter – Social Media,09/13/2025,,,false,No Response,,10,false
+273,648,Email,Newsletter,Newsletter – Email,02/25/2024,02/25/2024,02/25/2024,true,No Response,29,91,false
+274,815,SMS,Newsletter,Newsletter – SMS,07/14/2024,07/17/2024,07/18/2024,true,Submitted Form,2,98,false
+275,84,Email,Event Invite,Event Invite – Email,05/23/2024,05/23/2024,,false,RSVP Yes,,59,false
+276,33,SMS,Mentorship Update,Mentorship Update – SMS,04/10/2025,,,false,Submitted Form,,2,false
+277,52,App Notification,Job Opportunity,Job Opportunity – App Notification,10/30/2024,10/31/2024,11/01/2024,true,RSVP No,42,87,false
+278,158,Email,Job Opportunity,Job Opportunity – Email,11/10/2024,,,false,RSVP No,,16,false
+279,714,App Notification,Job Opportunity,Job Opportunity – App Notification,07/01/2025,07/01/2025,,false,RSVP No,,56,false
+280,985,Social Media,Feedback Request,Feedback Request – Social Media,01/04/2025,,,false,Submitted Form,,4,false
+281,909,Social Media,Event Invite,Event Invite – Social Media,05/03/2025,05/04/2025,,false,RSVP Yes,,39,false
+282,414,Social Media,Mentorship Update,Mentorship Update – Social Media,07/10/2024,,,false,Clicked Link,,14,false
+283,62,SMS,Feedback Request,Feedback Request – SMS,09/01/2024,,,false,RSVP Yes,,16,false
+284,923,App Notification,Job Opportunity,Job Opportunity – App Notification,07/06/2025,,,false,Submitted Form,,7,true
+285,925,App Notification,Feedback Request,Feedback Request – App Notification,04/14/2025,,,false,No Response,,5,false
+286,665,Email,Mentorship Update,Mentorship Update – Email,04/10/2024,04/12/2024,,false,Submitted Form,,50,false
+287,793,Email,Job Opportunity,Job Opportunity – Email,06/25/2024,06/26/2024,,false,Submitted Form,,45,true
+288,685,SMS,Newsletter,Newsletter – SMS,09/30/2025,10/02/2025,,false,Clicked Link,,58,false
+289,781,SMS,Feedback Request,Feedback Request – SMS,03/03/2025,03/05/2025,03/05/2025,false,Submitted Form,,74,false
+290,255,Social Media,Feedback Request,Feedback Request – Social Media,09/25/2024,09/26/2024,09/27/2024,false,RSVP No,,65,false
+291,903,Email,Event Invite,Event Invite – Email,10/18/2025,,,false,No Response,,15,false
+292,633,App Notification,Feedback Request,Feedback Request – App Notification,08/22/2025,,,false,Clicked Link,,9,false
+293,793,SMS,Mentorship Update,Mentorship Update – SMS,04/25/2024,04/25/2024,,false,No Response,,30,false
+294,33,Social Media,Job Opportunity,Job Opportunity – Social Media,11/27/2025,11/28/2025,,false,RSVP Yes,,45,false
+295,859,SMS,Job Opportunity,Job Opportunity – SMS,02/13/2025,02/15/2025,,false,Submitted Form,,50,false
+296,944,SMS,Job Opportunity,Job Opportunity – SMS,01/08/2024,,,false,Submitted Form,,14,false
+297,450,SMS,Job Opportunity,Job Opportunity – SMS,08/19/2024,08/22/2024,08/23/2024,true,Submitted Form,8,91,false
+298,572,App Notification,Event Invite,Event Invite – App Notification,05/24/2024,05/25/2024,05/26/2024,false,Submitted Form,,52,false
+299,728,Social Media,Event Invite,Event Invite – Social Media,11/10/2025,11/11/2025,11/11/2025,false,RSVP No,,67,false
+300,473,Email,Job Opportunity,Job Opportunity – Email,12/25/2024,12/26/2024,12/27/2024,false,Clicked Link,,62,false
+301,498,SMS,Mentorship Update,Mentorship Update – SMS,09/08/2025,,,false,Clicked Link,,6,false
+302,47,SMS,Newsletter,Newsletter – SMS,05/06/2025,,,false,No Response,,16,false
+303,469,SMS,Newsletter,Newsletter – SMS,10/21/2024,10/23/2024,,false,Clicked Link,,53,false
+304,252,Social Media,Job Opportunity,Job Opportunity – Social Media,10/17/2025,10/20/2025,10/20/2025,true,Clicked Link,58,74,false
+305,935,Email,Job Opportunity,Job Opportunity – Email,06/27/2024,06/29/2024,06/29/2024,false,RSVP No,,61,false
+306,369,Email,Newsletter,Newsletter – Email,07/22/2024,07/23/2024,07/23/2024,true,RSVP No,24,91,false
+307,137,SMS,Job Opportunity,Job Opportunity – SMS,02/18/2025,02/21/2025,,false,Clicked Link,,57,false
+308,96,SMS,Newsletter,Newsletter – SMS,02/05/2025,02/05/2025,,false,RSVP Yes,,51,true
+309,657,Social Media,Newsletter,Newsletter – Social Media,08/11/2024,,,false,Clicked Link,,10,false
+310,690,SMS,Mentorship Update,Mentorship Update – SMS,02/17/2024,,,false,RSVP Yes,,19,false
+311,811,SMS,Event Invite,Event Invite – SMS,02/18/2024,02/19/2024,,false,Clicked Link,,37,false
+312,628,SMS,Event Invite,Event Invite – SMS,01/20/2025,01/23/2025,01/23/2025,true,No Response,50,99,false
+313,61,Email,Mentorship Update,Mentorship Update – Email,08/17/2024,08/20/2024,08/20/2024,true,Submitted Form,3,70,false
+314,182,Social Media,Job Opportunity,Job Opportunity – Social Media,11/08/2024,11/09/2024,11/09/2024,true,Clicked Link,65,80,false
+315,270,SMS,Mentorship Update,Mentorship Update – SMS,12/02/2025,12/04/2025,,false,Clicked Link,,49,false
+316,470,SMS,Mentorship Update,Mentorship Update – SMS,06/17/2025,06/18/2025,,false,Submitted Form,,46,false
+317,680,SMS,Feedback Request,Feedback Request – SMS,06/26/2024,06/26/2024,,false,Submitted Form,,54,false
+318,704,App Notification,Job Opportunity,Job Opportunity – App Notification,02/10/2024,,,false,Submitted Form,,16,false
+319,277,SMS,Mentorship Update,Mentorship Update – SMS,05/05/2024,,,false,No Response,,15,false
+320,20,SMS,Feedback Request,Feedback Request – SMS,12/10/2024,,,false,Clicked Link,,19,false
+321,330,App Notification,Mentorship Update,Mentorship Update – App Notification,07/20/2025,07/22/2025,07/22/2025,false,RSVP No,,57,false
+322,723,SMS,Newsletter,Newsletter – SMS,06/14/2025,06/15/2025,,false,No Response,,32,false
+323,526,SMS,Event Invite,Event Invite – SMS,10/30/2025,11/02/2025,11/02/2025,false,RSVP Yes,,79,false
+324,821,SMS,Mentorship Update,Mentorship Update – SMS,04/10/2024,,,false,RSVP No,,16,false
+325,321,App Notification,Feedback Request,Feedback Request – App Notification,05/29/2024,,,false,No Response,,11,false
+326,731,SMS,Feedback Request,Feedback Request – SMS,05/18/2025,05/19/2025,05/19/2025,false,RSVP Yes,,62,false
+327,306,Social Media,Mentorship Update,Mentorship Update – Social Media,03/19/2024,03/21/2024,,false,RSVP No,,49,false
+328,777,SMS,Newsletter,Newsletter – SMS,07/10/2024,,,false,RSVP No,,6,false
+329,760,Social Media,Mentorship Update,Mentorship Update – Social Media,02/04/2024,,,false,Clicked Link,,9,false
+330,179,SMS,Mentorship Update,Mentorship Update – SMS,02/15/2024,,,false,RSVP Yes,,16,false
+331,507,App Notification,Feedback Request,Feedback Request – App Notification,04/18/2024,,,false,RSVP Yes,,3,false
+332,856,Social Media,Mentorship Update,Mentorship Update – Social Media,03/21/2025,03/21/2025,03/22/2025,true,RSVP Yes,68,83,false
+333,925,App Notification,Mentorship Update,Mentorship Update – App Notification,09/19/2024,09/21/2024,09/22/2024,true,RSVP Yes,27,99,false
+334,527,App Notification,Mentorship Update,Mentorship Update – App Notification,05/30/2025,06/02/2025,06/02/2025,false,No Response,,60,false
+335,803,Social Media,Job Opportunity,Job Opportunity – Social Media,06/26/2024,06/28/2024,,false,Submitted Form,,33,false
+336,844,Email,Feedback Request,Feedback Request – Email,09/28/2025,09/28/2025,,false,Submitted Form,,40,false
+337,388,SMS,Newsletter,Newsletter – SMS,09/10/2024,09/12/2024,,false,Submitted Form,,55,false
+338,119,App Notification,Event Invite,Event Invite – App Notification,07/02/2025,,,false,No Response,,17,false
+339,384,Email,Feedback Request,Feedback Request – Email,01/31/2025,,,false,Clicked Link,,12,true
+340,802,SMS,Job Opportunity,Job Opportunity – SMS,09/08/2024,,,false,Submitted Form,,11,false
+341,861,Social Media,Mentorship Update,Mentorship Update – Social Media,02/16/2025,02/18/2025,02/19/2025,false,Clicked Link,,70,false
+342,610,App Notification,Newsletter,Newsletter – App Notification,11/02/2024,11/03/2024,11/03/2024,false,Submitted Form,,73,false
+343,221,SMS,Mentorship Update,Mentorship Update – SMS,12/02/2025,,,false,Submitted Form,,3,false
+344,727,Social Media,Event Invite,Event Invite – Social Media,10/09/2024,10/11/2024,,false,RSVP No,,42,false
+345,596,Social Media,Event Invite,Event Invite – Social Media,11/13/2024,,,false,RSVP No,,11,false
+346,382,SMS,Mentorship Update,Mentorship Update – SMS,07/08/2024,07/08/2024,,false,RSVP Yes,,50,false
+347,185,SMS,Newsletter,Newsletter – SMS,03/18/2025,03/19/2025,,false,RSVP No,,37,false
+348,15,SMS,Mentorship Update,Mentorship Update – SMS,01/07/2024,01/08/2024,01/09/2024,true,RSVP No,40,80,false
+349,158,Social Media,Feedback Request,Feedback Request – Social Media,09/19/2025,09/21/2025,09/22/2025,false,No Response,,58,false
+350,690,SMS,Feedback Request,Feedback Request – SMS,04/25/2025,,,false,RSVP No,,9,false
+351,855,Email,Feedback Request,Feedback Request – Email,11/03/2025,11/05/2025,11/06/2025,true,Submitted Form,27,97,false
+352,5,App Notification,Event Invite,Event Invite – App Notification,08/17/2025,08/18/2025,,false,RSVP Yes,,49,false
+353,167,Email,Event Invite,Event Invite – Email,07/28/2025,,,false,Clicked Link,,13,false
+354,112,App Notification,Job Opportunity,Job Opportunity – App Notification,06/01/2025,06/02/2025,06/03/2025,true,RSVP Yes,69,96,false
+355,27,App Notification,Mentorship Update,Mentorship Update – App Notification,01/26/2024,01/27/2024,01/27/2024,false,Clicked Link,,56,false
+356,134,App Notification,Event Invite,Event Invite – App Notification,12/12/2025,12/12/2025,12/13/2025,true,Submitted Form,69,84,false
+357,441,App Notification,Event Invite,Event Invite – App Notification,09/09/2024,09/10/2024,09/11/2024,true,Clicked Link,9,88,false
+358,297,Email,Newsletter,Newsletter – Email,01/24/2024,01/26/2024,01/26/2024,false,RSVP Yes,,73,false
+359,178,App Notification,Newsletter,Newsletter – App Notification,03/03/2025,03/04/2025,03/05/2025,true,RSVP Yes,25,95,false
+360,904,SMS,Newsletter,Newsletter – SMS,01/05/2025,01/06/2025,,false,No Response,,54,false
+361,325,Email,Event Invite,Event Invite – Email,06/05/2024,06/05/2024,06/06/2024,true,RSVP No,56,96,false
+362,958,App Notification,Event Invite,Event Invite – App Notification,11/28/2024,,,false,RSVP Yes,,6,false
+363,264,App Notification,Mentorship Update,Mentorship Update – App Notification,09/01/2024,09/01/2024,,false,Submitted Form,,58,false
+364,461,SMS,Mentorship Update,Mentorship Update – SMS,03/01/2025,03/01/2025,03/02/2025,true,Clicked Link,63,88,false
+365,223,App Notification,Job Opportunity,Job Opportunity – App Notification,03/21/2025,03/22/2025,03/23/2025,false,RSVP No,,59,false
+366,1,Social Media,Event Invite,Event Invite – Social Media,04/12/2024,,,false,RSVP No,,16,false
+367,995,Social Media,Job Opportunity,Job Opportunity – Social Media,11/26/2025,11/27/2025,11/28/2025,false,Submitted Form,,68,false
+368,362,App Notification,Feedback Request,Feedback Request – App Notification,12/03/2024,12/05/2024,12/06/2024,true,Clicked Link,54,76,false
+369,946,App Notification,Event Invite,Event Invite – App Notification,03/22/2024,03/25/2024,03/25/2024,true,Submitted Form,13,79,false
+370,204,SMS,Mentorship Update,Mentorship Update – SMS,04/17/2025,04/17/2025,,false,Clicked Link,,56,true
+371,361,Social Media,Newsletter,Newsletter – Social Media,03/24/2025,03/26/2025,03/27/2025,false,RSVP Yes,,65,false
+372,555,SMS,Mentorship Update,Mentorship Update – SMS,06/07/2024,,,false,RSVP No,,1,false
+373,771,SMS,Mentorship Update,Mentorship Update – SMS,11/19/2025,11/20/2025,,false,Clicked Link,,39,false
+374,606,SMS,Newsletter,Newsletter – SMS,11/28/2024,11/29/2024,,false,No Response,,39,false
+375,911,App Notification,Newsletter,Newsletter – App Notification,07/18/2025,,,false,Clicked Link,,20,false
+376,281,Social Media,Mentorship Update,Mentorship Update – Social Media,12/22/2024,12/24/2024,,false,RSVP No,,45,false
+377,566,Social Media,Mentorship Update,Mentorship Update – Social Media,04/06/2025,04/07/2025,,false,No Response,,58,false
+378,497,Email,Mentorship Update,Mentorship Update – Email,07/21/2024,07/23/2024,07/24/2024,false,No Response,,56,false
+379,278,App Notification,Event Invite,Event Invite – App Notification,03/11/2024,,,false,RSVP No,,4,false
+380,246,SMS,Newsletter,Newsletter – SMS,09/20/2025,09/23/2025,09/23/2025,false,No Response,,59,false
+381,919,Social Media,Event Invite,Event Invite – Social Media,08/05/2024,08/05/2024,,false,Submitted Form,,45,false
+382,656,Email,Mentorship Update,Mentorship Update – Email,01/01/2024,01/01/2024,,false,No Response,,32,false
+383,170,Social Media,Event Invite,Event Invite – Social Media,12/13/2025,,,false,Submitted Form,,7,false
+384,370,Email,Mentorship Update,Mentorship Update – Email,03/08/2024,03/11/2024,,false,Clicked Link,,39,false
+385,476,SMS,Job Opportunity,Job Opportunity – SMS,02/20/2025,02/22/2025,02/23/2025,true,Clicked Link,71,95,false
+386,593,App Notification,Job Opportunity,Job Opportunity – App Notification,02/03/2024,02/05/2024,,false,RSVP No,,49,false
+387,57,Social Media,Feedback Request,Feedback Request – Social Media,01/27/2025,01/28/2025,,false,No Response,,32,false
+388,709,Social Media,Event Invite,Event Invite – Social Media,01/17/2024,01/20/2024,01/21/2024,true,RSVP Yes,34,95,false
+389,177,Social Media,Mentorship Update,Mentorship Update – Social Media,07/02/2024,07/04/2024,07/04/2024,false,RSVP No,,75,false
+390,785,SMS,Feedback Request,Feedback Request – SMS,07/05/2025,07/07/2025,07/08/2025,false,Submitted Form,,50,false
+391,57,Email,Mentorship Update,Mentorship Update – Email,03/03/2025,03/03/2025,03/04/2025,false,No Response,,52,false
+392,626,Email,Mentorship Update,Mentorship Update – Email,04/06/2024,04/09/2024,04/10/2024,false,No Response,,52,false
+393,131,SMS,Job Opportunity,Job Opportunity – SMS,02/13/2025,,,false,RSVP Yes,,9,false
+394,571,App Notification,Mentorship Update,Mentorship Update – App Notification,01/12/2024,01/13/2024,01/14/2024,false,Submitted Form,,60,false
+395,502,Social Media,Mentorship Update,Mentorship Update – Social Media,02/24/2025,02/25/2025,02/26/2025,true,Submitted Form,65,94,false
+396,202,App Notification,Mentorship Update,Mentorship Update – App Notification,12/21/2024,,,false,Clicked Link,,6,false
+397,781,Email,Mentorship Update,Mentorship Update – Email,10/14/2025,,,false,Clicked Link,,13,false
+398,80,Email,Newsletter,Newsletter – Email,05/28/2025,,,false,Clicked Link,,2,false
+399,470,Email,Newsletter,Newsletter – Email,01/30/2024,,,false,RSVP Yes,,11,false
+400,824,App Notification,Newsletter,Newsletter – App Notification,03/06/2025,,,false,RSVP No,,19,false
+401,835,SMS,Newsletter,Newsletter – SMS,10/20/2024,10/22/2024,10/23/2024,false,RSVP Yes,,65,true
+402,311,App Notification,Feedback Request,Feedback Request – App Notification,05/07/2024,05/08/2024,05/08/2024,false,Clicked Link,,79,false
+403,430,Social Media,Newsletter,Newsletter – Social Media,12/08/2025,12/10/2025,12/10/2025,true,RSVP Yes,19,70,false
+404,259,SMS,Mentorship Update,Mentorship Update – SMS,01/06/2024,01/08/2024,01/09/2024,true,Clicked Link,21,84,false
+405,485,SMS,Job Opportunity,Job Opportunity – SMS,03/22/2025,,,false,No Response,,8,false
+406,618,SMS,Mentorship Update,Mentorship Update – SMS,07/20/2025,07/20/2025,07/21/2025,false,RSVP Yes,,56,false
+407,651,Social Media,Event Invite,Event Invite – Social Media,12/12/2025,,,false,RSVP No,,16,false
+408,170,Email,Job Opportunity,Job Opportunity – Email,01/16/2025,01/18/2025,,false,No Response,,31,false
+409,696,App Notification,Newsletter,Newsletter – App Notification,07/02/2025,07/03/2025,07/04/2025,true,RSVP No,48,92,false
+410,959,SMS,Feedback Request,Feedback Request – SMS,10/05/2024,,,false,RSVP No,,10,false
+411,948,SMS,Mentorship Update,Mentorship Update – SMS,04/22/2025,04/25/2025,04/25/2025,true,RSVP Yes,33,89,false
+412,251,SMS,Feedback Request,Feedback Request – SMS,08/30/2024,09/01/2024,,false,RSVP Yes,,53,false
+413,731,SMS,Feedback Request,Feedback Request – SMS,07/11/2025,,,false,Submitted Form,,18,false
+414,847,App Notification,Mentorship Update,Mentorship Update – App Notification,05/18/2024,,,false,RSVP No,,1,false
+415,692,Social Media,Newsletter,Newsletter – Social Media,02/17/2024,,,false,No Response,,8,false
+416,144,Email,Newsletter,Newsletter – Email,07/10/2024,,,false,Clicked Link,,10,false
+417,633,Social Media,Mentorship Update,Mentorship Update – Social Media,07/27/2025,,,false,Submitted Form,,5,false
+418,544,Email,Newsletter,Newsletter – Email,11/11/2025,,,false,Submitted Form,,18,false
+419,457,Social Media,Job Opportunity,Job Opportunity – Social Media,03/27/2024,03/30/2024,,false,RSVP Yes,,44,false
+420,757,Social Media,Job Opportunity,Job Opportunity – Social Media,09/07/2025,09/10/2025,09/10/2025,true,Clicked Link,10,91,false
+421,6,Email,Mentorship Update,Mentorship Update – Email,07/16/2024,07/18/2024,07/18/2024,false,RSVP Yes,,62,false
+422,965,App Notification,Event Invite,Event Invite – App Notification,05/30/2024,05/31/2024,05/31/2024,false,Submitted Form,,68,false
+423,431,App Notification,Event Invite,Event Invite – App Notification,08/14/2024,,,false,RSVP No,,8,false
+424,794,Social Media,Feedback Request,Feedback Request – Social Media,11/30/2025,12/01/2025,12/02/2025,false,Clicked Link,,80,false
+425,340,SMS,Mentorship Update,Mentorship Update – SMS,12/07/2025,12/08/2025,,false,Clicked Link,,49,false
+426,874,App Notification,Feedback Request,Feedback Request – App Notification,08/23/2024,08/24/2024,,false,RSVP No,,50,false
+427,921,Social Media,Newsletter,Newsletter – Social Media,12/07/2024,12/09/2024,,false,RSVP Yes,,55,false
+428,511,SMS,Mentorship Update,Mentorship Update – SMS,04/26/2024,04/27/2024,04/28/2024,true,RSVP No,32,99,false
+429,203,Email,Job Opportunity,Job Opportunity – Email,12/21/2025,,,false,RSVP No,,1,false
+430,595,Email,Feedback Request,Feedback Request – Email,12/29/2024,12/30/2024,12/31/2024,false,Submitted Form,,53,false
+431,117,SMS,Job Opportunity,Job Opportunity – SMS,12/03/2024,12/04/2024,12/04/2024,true,RSVP No,14,70,false
+432,597,App Notification,Mentorship Update,Mentorship Update – App Notification,11/05/2024,11/06/2024,,false,No Response,,44,false
+433,637,App Notification,Job Opportunity,Job Opportunity – App Notification,04/02/2024,,,false,RSVP No,,15,false
+434,461,Email,Newsletter,Newsletter – Email,08/08/2024,08/11/2024,,false,No Response,,39,false
+435,292,Email,Feedback Request,Feedback Request – Email,04/03/2024,04/06/2024,,false,RSVP No,,31,false
+436,905,App Notification,Mentorship Update,Mentorship Update – App Notification,07/26/2024,,,false,No Response,,0,false
+437,30,App Notification,Job Opportunity,Job Opportunity – App Notification,08/05/2025,08/07/2025,08/08/2025,false,Clicked Link,,57,false
+438,266,Social Media,Mentorship Update,Mentorship Update – Social Media,01/28/2025,01/29/2025,,false,Submitted Form,,51,false
+439,300,App Notification,Feedback Request,Feedback Request – App Notification,09/16/2025,09/16/2025,,false,RSVP Yes,,31,false
+440,930,SMS,Feedback Request,Feedback Request – SMS,09/08/2025,09/11/2025,,false,Clicked Link,,46,false
+441,805,Social Media,Job Opportunity,Job Opportunity – Social Media,06/23/2024,,,false,RSVP No,,7,false
+442,968,App Notification,Newsletter,Newsletter – App Notification,09/07/2024,09/08/2024,09/08/2024,true,RSVP Yes,36,74,false
+443,249,App Notification,Job Opportunity,Job Opportunity – App Notification,07/06/2024,,,false,RSVP No,,3,false
+444,411,App Notification,Feedback Request,Feedback Request – App Notification,08/25/2025,,,false,Clicked Link,,5,false
+445,680,SMS,Mentorship Update,Mentorship Update – SMS,07/07/2024,07/08/2024,,false,Clicked Link,,36,false
+446,656,SMS,Mentorship Update,Mentorship Update – SMS,06/29/2024,,,false,Submitted Form,,7,false
+447,654,SMS,Mentorship Update,Mentorship Update – SMS,08/05/2025,,,false,Submitted Form,,14,false
+448,464,SMS,Mentorship Update,Mentorship Update – SMS,06/02/2025,06/03/2025,06/03/2025,false,No Response,,73,false
+449,99,SMS,Event Invite,Event Invite – SMS,09/21/2025,09/21/2025,,false,Submitted Form,,49,false
+450,117,SMS,Event Invite,Event Invite – SMS,04/16/2024,04/19/2024,04/19/2024,false,Submitted Form,,74,false
+451,479,SMS,Feedback Request,Feedback Request – SMS,01/16/2025,01/17/2025,01/17/2025,false,Submitted Form,,60,false
+452,364,Social Media,Event Invite,Event Invite – Social Media,09/13/2025,09/14/2025,09/14/2025,true,No Response,65,74,false
+453,95,Email,Mentorship Update,Mentorship Update – Email,04/07/2024,04/07/2024,,false,Submitted Form,,34,false
+454,425,Email,Event Invite,Event Invite – Email,12/21/2024,,,false,No Response,,11,false
+455,219,Email,Feedback Request,Feedback Request – Email,03/06/2024,03/09/2024,03/09/2024,false,Clicked Link,,80,false
+456,369,Email,Job Opportunity,Job Opportunity – Email,08/26/2024,08/27/2024,,false,No Response,,57,false
+457,809,Email,Feedback Request,Feedback Request – Email,05/12/2025,,,false,RSVP No,,15,false
+458,762,SMS,Newsletter,Newsletter – SMS,04/13/2025,04/15/2025,04/16/2025,true,Submitted Form,66,73,false
+459,514,SMS,Job Opportunity,Job Opportunity – SMS,07/14/2025,07/16/2025,07/16/2025,true,Clicked Link,10,89,false
+460,242,App Notification,Mentorship Update,Mentorship Update – App Notification,01/02/2025,01/05/2025,01/05/2025,false,Submitted Form,,74,false
+461,172,SMS,Job Opportunity,Job Opportunity – SMS,08/20/2024,08/20/2024,08/21/2024,true,RSVP No,54,71,false
+462,853,Email,Event Invite,Event Invite – Email,06/28/2025,06/28/2025,,false,RSVP No,,36,false
+463,115,App Notification,Job Opportunity,Job Opportunity – App Notification,10/24/2025,,,false,No Response,,11,false
+464,954,App Notification,Feedback Request,Feedback Request – App Notification,06/29/2025,,,false,Submitted Form,,17,false
+465,487,Social Media,Mentorship Update,Mentorship Update – Social Media,10/21/2024,10/22/2024,,false,RSVP Yes,,44,false
+466,330,Email,Event Invite,Event Invite – Email,01/24/2024,01/24/2024,,false,Submitted Form,,54,false
+467,103,Email,Mentorship Update,Mentorship Update – Email,03/27/2024,03/29/2024,03/29/2024,true,RSVP No,59,80,false
+468,365,SMS,Event Invite,Event Invite – SMS,06/02/2024,,,false,RSVP No,,1,false
+469,164,Social Media,Feedback Request,Feedback Request – Social Media,11/10/2025,11/12/2025,,false,Clicked Link,,48,true
+470,541,SMS,Event Invite,Event Invite – SMS,09/16/2025,,,false,No Response,,10,false
+471,267,SMS,Feedback Request,Feedback Request – SMS,09/22/2025,,,false,RSVP Yes,,5,false
+472,862,Email,Job Opportunity,Job Opportunity – Email,02/28/2025,02/28/2025,03/01/2025,true,Submitted Form,71,78,false
+473,884,Social Media,Newsletter,Newsletter – Social Media,04/15/2024,04/18/2024,,false,No Response,,40,false
+474,180,Email,Feedback Request,Feedback Request – Email,07/16/2025,,,false,RSVP Yes,,4,false
+475,297,Social Media,Newsletter,Newsletter – Social Media,12/22/2025,12/22/2025,12/22/2025,true,Submitted Form,36,75,false
+476,768,App Notification,Feedback Request,Feedback Request – App Notification,07/25/2025,07/28/2025,07/28/2025,false,No Response,,58,false
+477,577,Social Media,Newsletter,Newsletter – Social Media,07/17/2025,07/18/2025,07/19/2025,false,Clicked Link,,55,false
+478,606,SMS,Mentorship Update,Mentorship Update – SMS,05/15/2024,05/18/2024,,false,RSVP No,,60,false
+479,585,SMS,Newsletter,Newsletter – SMS,04/05/2024,04/06/2024,,false,RSVP No,,52,false
+480,803,Social Media,Newsletter,Newsletter – Social Media,12/15/2024,12/17/2024,,false,RSVP No,,54,false
+481,338,App Notification,Feedback Request,Feedback Request – App Notification,06/13/2024,06/15/2024,06/15/2024,false,RSVP No,,64,false
+482,43,SMS,Mentorship Update,Mentorship Update – SMS,04/04/2024,,,false,RSVP Yes,,0,false
+483,799,Social Media,Newsletter,Newsletter – Social Media,06/06/2025,06/08/2025,06/09/2025,false,No Response,,69,false
+484,698,SMS,Newsletter,Newsletter – SMS,02/17/2025,,,false,No Response,,8,false
+485,965,Social Media,Mentorship Update,Mentorship Update – Social Media,12/28/2025,12/31/2025,12/31/2025,true,No Response,56,75,false
+486,149,SMS,Job Opportunity,Job Opportunity – SMS,07/23/2025,07/24/2025,07/24/2025,true,RSVP No,35,87,false
+487,64,SMS,Job Opportunity,Job Opportunity – SMS,06/08/2024,,,false,RSVP Yes,,3,false
+488,347,SMS,Feedback Request,Feedback Request – SMS,01/13/2024,,,false,RSVP No,,10,false
+489,343,Social Media,Job Opportunity,Job Opportunity – Social Media,01/16/2025,01/17/2025,,false,RSVP Yes,,47,false
+490,803,SMS,Feedback Request,Feedback Request – SMS,05/13/2024,05/15/2024,,false,No Response,,50,false
+491,834,SMS,Newsletter,Newsletter – SMS,06/21/2025,,,false,No Response,,6,false
+492,707,Email,Event Invite,Event Invite – Email,12/09/2025,12/09/2025,12/10/2025,false,Submitted Form,,60,false
+493,480,SMS,Event Invite,Event Invite – SMS,10/14/2024,,,false,Submitted Form,,2,false
+494,910,Social Media,Feedback Request,Feedback Request – Social Media,01/05/2025,01/07/2025,,false,No Response,,37,false
+495,962,SMS,Event Invite,Event Invite – SMS,09/28/2025,10/01/2025,,false,RSVP Yes,,60,false
+496,952,Social Media,Newsletter,Newsletter – Social Media,03/01/2025,03/02/2025,03/02/2025,true,Submitted Form,70,96,false
+497,506,Email,Event Invite,Event Invite – Email,04/30/2025,05/01/2025,05/02/2025,false,No Response,,80,false
+498,588,Social Media,Mentorship Update,Mentorship Update – Social Media,04/09/2025,04/09/2025,04/10/2025,true,RSVP No,57,91,false
+499,567,App Notification,Mentorship Update,Mentorship Update – App Notification,04/23/2024,04/25/2024,04/25/2024,true,RSVP No,29,97,false
+500,126,Email,Feedback Request,Feedback Request – Email,09/02/2024,,,false,RSVP Yes,,13,false
+501,15,App Notification,Job Opportunity,Job Opportunity – App Notification,06/01/2025,06/01/2025,06/02/2025,false,Clicked Link,,71,false
+502,576,SMS,Event Invite,Event Invite – SMS,09/24/2025,,,false,RSVP Yes,,5,false
+503,951,App Notification,Mentorship Update,Mentorship Update – App Notification,10/03/2024,10/05/2024,10/06/2024,true,Submitted Form,37,98,false
+504,623,SMS,Newsletter,Newsletter – SMS,12/17/2025,12/19/2025,,false,Submitted Form,,52,false
+505,534,App Notification,Mentorship Update,Mentorship Update – App Notification,04/24/2025,04/25/2025,,false,No Response,,31,false
+506,409,Email,Newsletter,Newsletter – Email,03/14/2025,03/15/2025,,false,Clicked Link,,51,false
+507,290,Email,Event Invite,Event Invite – Email,11/17/2025,,,false,RSVP Yes,,2,false
+508,657,App Notification,Job Opportunity,Job Opportunity – App Notification,11/23/2024,11/24/2024,11/25/2024,true,Clicked Link,60,76,false
+509,907,Email,Event Invite,Event Invite – Email,10/03/2025,,,false,RSVP Yes,,8,false
+510,632,Email,Mentorship Update,Mentorship Update – Email,08/29/2024,,,false,Clicked Link,,17,false
+511,46,Social Media,Job Opportunity,Job Opportunity – Social Media,06/27/2024,06/28/2024,06/29/2024,false,No Response,,62,false
+512,479,Social Media,Feedback Request,Feedback Request – Social Media,03/10/2024,03/12/2024,,false,Submitted Form,,31,false
+513,566,Email,Event Invite,Event Invite – Email,11/01/2025,11/03/2025,11/03/2025,false,Submitted Form,,69,false
+514,145,Email,Newsletter,Newsletter – Email,05/22/2025,05/25/2025,05/26/2025,true,Clicked Link,72,95,false
+515,89,SMS,Event Invite,Event Invite – SMS,06/22/2025,06/22/2025,06/23/2025,false,No Response,,63,false
+516,712,SMS,Event Invite,Event Invite – SMS,10/20/2025,10/22/2025,10/23/2025,false,Submitted Form,,69,false
+517,608,Social Media,Feedback Request,Feedback Request – Social Media,05/05/2024,,,false,Submitted Form,,5,false
+518,746,Email,Feedback Request,Feedback Request – Email,01/11/2024,,,false,No Response,,5,false
+519,775,SMS,Newsletter,Newsletter – SMS,02/19/2025,02/19/2025,,false,RSVP No,,52,false
+520,974,App Notification,Newsletter,Newsletter – App Notification,12/25/2024,12/28/2024,12/28/2024,false,RSVP No,,56,false
+521,444,Email,Event Invite,Event Invite – Email,09/25/2025,09/26/2025,09/26/2025,true,Clicked Link,61,87,false
+522,706,Email,Newsletter,Newsletter – Email,02/16/2024,02/17/2024,02/17/2024,false,Submitted Form,,78,false
+523,151,Social Media,Feedback Request,Feedback Request – Social Media,08/26/2025,08/28/2025,08/28/2025,true,RSVP Yes,34,89,false
+524,226,App Notification,Newsletter,Newsletter – App Notification,07/13/2025,07/14/2025,07/14/2025,true,No Response,47,87,false
+525,316,Social Media,Feedback Request,Feedback Request – Social Media,07/04/2024,,,false,Submitted Form,,19,false
+526,768,SMS,Job Opportunity,Job Opportunity – SMS,06/11/2025,,,false,RSVP Yes,,4,false
+527,410,Email,Event Invite,Event Invite – Email,01/18/2025,01/18/2025,01/19/2025,true,No Response,21,97,false
+528,189,SMS,Job Opportunity,Job Opportunity – SMS,04/17/2025,04/19/2025,04/19/2025,false,Submitted Form,,74,false
+529,591,SMS,Feedback Request,Feedback Request – SMS,04/17/2025,,,false,Submitted Form,,10,false
+530,242,Email,Feedback Request,Feedback Request – Email,06/22/2024,06/22/2024,06/22/2024,true,Clicked Link,23,94,false
+531,829,App Notification,Job Opportunity,Job Opportunity – App Notification,07/14/2025,07/15/2025,07/16/2025,false,Submitted Form,,74,false
+532,663,Email,Newsletter,Newsletter – Email,07/30/2024,07/31/2024,08/01/2024,false,RSVP No,,58,false
+533,918,App Notification,Feedback Request,Feedback Request – App Notification,07/17/2024,07/18/2024,07/18/2024,true,No Response,54,70,false
+534,322,SMS,Event Invite,Event Invite – SMS,02/18/2024,02/20/2024,,false,RSVP No,,42,false
+535,912,Email,Job Opportunity,Job Opportunity – Email,06/11/2024,06/14/2024,06/15/2024,false,RSVP Yes,,64,false
+536,275,App Notification,Mentorship Update,Mentorship Update – App Notification,10/14/2024,,,false,Submitted Form,,4,false
+537,867,Social Media,Mentorship Update,Mentorship Update – Social Media,01/23/2025,01/25/2025,01/26/2025,true,No Response,67,78,false
+538,7,Email,Mentorship Update,Mentorship Update – Email,11/16/2024,11/17/2024,11/17/2024,false,RSVP No,,60,false
+539,919,Social Media,Event Invite,Event Invite – Social Media,02/04/2025,,,false,No Response,,10,false
+540,569,SMS,Newsletter,Newsletter – SMS,06/16/2025,06/17/2025,06/18/2025,true,No Response,72,73,false
+541,956,Social Media,Feedback Request,Feedback Request – Social Media,10/15/2024,,,false,No Response,,6,false
+542,115,Email,Feedback Request,Feedback Request – Email,07/20/2025,,,false,Clicked Link,,1,false
+543,697,Social Media,Feedback Request,Feedback Request – Social Media,10/12/2025,10/14/2025,,false,No Response,,50,false
+544,499,Social Media,Event Invite,Event Invite – Social Media,06/29/2025,,,false,RSVP Yes,,7,false
+545,951,Email,Mentorship Update,Mentorship Update – Email,03/29/2024,,,false,Clicked Link,,18,false
+546,843,Social Media,Mentorship Update,Mentorship Update – Social Media,05/09/2024,05/10/2024,,false,RSVP No,,33,false
+547,313,App Notification,Job Opportunity,Job Opportunity – App Notification,06/25/2024,06/28/2024,06/28/2024,false,Clicked Link,,76,false
+548,976,Social Media,Mentorship Update,Mentorship Update – Social Media,11/07/2024,,,false,RSVP Yes,,17,false
+549,209,Social Media,Newsletter,Newsletter – Social Media,07/03/2025,,,false,Submitted Form,,20,false
+550,800,App Notification,Event Invite,Event Invite – App Notification,03/13/2024,03/14/2024,03/15/2024,false,Clicked Link,,65,false
+551,401,SMS,Event Invite,Event Invite – SMS,05/30/2025,,,false,Clicked Link,,13,false
+552,635,SMS,Mentorship Update,Mentorship Update – SMS,09/10/2024,,,false,Clicked Link,,6,false
+553,803,Email,Job Opportunity,Job Opportunity – Email,06/28/2025,06/30/2025,07/01/2025,true,RSVP No,15,98,false
+554,700,Social Media,Newsletter,Newsletter – Social Media,11/13/2024,11/15/2024,11/16/2024,false,RSVP Yes,,79,false
+555,831,Email,Feedback Request,Feedback Request – Email,05/21/2024,05/22/2024,,false,Clicked Link,,48,false
+556,578,SMS,Event Invite,Event Invite – SMS,07/30/2024,08/02/2024,08/03/2024,false,RSVP Yes,,51,false
+557,761,Social Media,Feedback Request,Feedback Request – Social Media,09/12/2025,,,false,Submitted Form,,20,false
+558,436,Social Media,Job Opportunity,Job Opportunity – Social Media,10/25/2024,10/28/2024,10/28/2024,false,Clicked Link,,64,false
+559,481,App Notification,Job Opportunity,Job Opportunity – App Notification,09/24/2025,09/27/2025,09/27/2025,true,RSVP Yes,16,88,false
+560,852,Social Media,Mentorship Update,Mentorship Update – Social Media,05/17/2024,05/19/2024,05/20/2024,true,RSVP Yes,55,99,false
+561,796,App Notification,Mentorship Update,Mentorship Update – App Notification,10/24/2025,10/26/2025,,false,Submitted Form,,56,false
+562,775,Social Media,Feedback Request,Feedback Request – Social Media,02/10/2025,,,false,Submitted Form,,6,true
+563,382,SMS,Newsletter,Newsletter – SMS,08/10/2024,08/10/2024,,false,No Response,,37,false
+564,226,App Notification,Event Invite,Event Invite – App Notification,07/15/2025,07/16/2025,,false,RSVP No,,32,false
+565,931,Email,Newsletter,Newsletter – Email,09/01/2024,09/04/2024,09/04/2024,false,Clicked Link,,70,false
+566,316,SMS,Newsletter,Newsletter – SMS,11/23/2024,,,false,RSVP No,,19,false
+567,97,SMS,Feedback Request,Feedback Request – SMS,07/18/2024,07/18/2024,07/19/2024,false,No Response,,80,false
+568,381,Social Media,Job Opportunity,Job Opportunity – Social Media,11/13/2024,11/15/2024,11/15/2024,false,No Response,,73,false
+569,665,App Notification,Event Invite,Event Invite – App Notification,11/10/2025,,,false,Clicked Link,,4,false
+570,347,App Notification,Feedback Request,Feedback Request – App Notification,03/13/2024,03/14/2024,03/14/2024,false,No Response,,57,false
+571,710,Social Media,Event Invite,Event Invite – Social Media,04/10/2025,04/11/2025,,false,Submitted Form,,32,false
+572,45,Email,Newsletter,Newsletter – Email,12/18/2024,12/18/2024,12/19/2024,false,No Response,,71,false
+573,148,SMS,Event Invite,Event Invite – SMS,11/25/2024,11/27/2024,11/28/2024,true,Submitted Form,7,98,false
+574,301,App Notification,Mentorship Update,Mentorship Update – App Notification,05/23/2025,05/23/2025,,false,RSVP Yes,,58,false
+575,595,SMS,Event Invite,Event Invite – SMS,04/22/2024,,,false,RSVP No,,13,false
+576,619,App Notification,Job Opportunity,Job Opportunity – App Notification,03/06/2024,,,false,Submitted Form,,14,false
+577,628,SMS,Job Opportunity,Job Opportunity – SMS,06/09/2025,,,false,Clicked Link,,8,false
+578,664,SMS,Feedback Request,Feedback Request – SMS,10/01/2024,10/04/2024,10/04/2024,false,RSVP No,,76,false
+579,301,SMS,Feedback Request,Feedback Request – SMS,09/03/2025,09/06/2025,09/07/2025,false,RSVP No,,65,false
+580,798,Email,Job Opportunity,Job Opportunity – Email,04/14/2025,04/17/2025,,false,Clicked Link,,48,false
+581,337,SMS,Mentorship Update,Mentorship Update – SMS,05/19/2025,05/20/2025,05/20/2025,false,RSVP No,,67,false
+582,617,Email,Job Opportunity,Job Opportunity – Email,09/14/2024,09/16/2024,,false,RSVP Yes,,47,false
+583,582,SMS,Job Opportunity,Job Opportunity – SMS,10/02/2025,10/04/2025,10/04/2025,true,RSVP No,42,100,false
+584,952,App Notification,Feedback Request,Feedback Request – App Notification,04/05/2024,04/06/2024,04/06/2024,true,Submitted Form,16,96,false
+585,528,App Notification,Event Invite,Event Invite – App Notification,09/08/2024,09/10/2024,09/11/2024,false,RSVP Yes,,63,false
+586,323,SMS,Event Invite,Event Invite – SMS,06/09/2025,06/10/2025,06/10/2025,false,Submitted Form,,79,false
+587,732,SMS,Newsletter,Newsletter – SMS,02/09/2025,02/12/2025,02/12/2025,true,Submitted Form,7,77,false
+588,307,Email,Newsletter,Newsletter – Email,11/15/2025,11/17/2025,11/17/2025,true,Submitted Form,66,98,false
+589,765,SMS,Newsletter,Newsletter – SMS,07/28/2024,07/29/2024,,false,Submitted Form,,53,false
+590,120,Email,Event Invite,Event Invite – Email,12/23/2024,,,false,RSVP Yes,,5,false
+591,992,SMS,Job Opportunity,Job Opportunity – SMS,09/04/2025,,,false,Clicked Link,,13,false
+592,368,Social Media,Job Opportunity,Job Opportunity – Social Media,09/17/2024,09/19/2024,09/20/2024,false,No Response,,74,false
+593,292,App Notification,Mentorship Update,Mentorship Update – App Notification,11/05/2025,11/08/2025,,false,No Response,,32,false
+594,900,SMS,Event Invite,Event Invite – SMS,07/14/2024,07/16/2024,07/17/2024,true,Clicked Link,59,86,false
+595,421,Social Media,Event Invite,Event Invite – Social Media,01/15/2024,01/16/2024,,false,No Response,,50,true
+596,56,Email,Feedback Request,Feedback Request – Email,10/18/2025,10/19/2025,10/19/2025,false,Clicked Link,,79,false
+597,153,Social Media,Feedback Request,Feedback Request – Social Media,08/16/2024,,,false,RSVP Yes,,0,false
+598,948,App Notification,Job Opportunity,Job Opportunity – App Notification,07/24/2025,,,false,No Response,,9,false
+599,837,Social Media,Feedback Request,Feedback Request – Social Media,12/14/2025,12/16/2025,12/16/2025,true,Submitted Form,56,73,false
+600,527,Email,Event Invite,Event Invite – Email,04/21/2024,04/23/2024,04/23/2024,false,RSVP No,,58,false
+601,575,App Notification,Newsletter,Newsletter – App Notification,04/15/2024,04/16/2024,,false,Submitted Form,,57,false
+602,750,SMS,Event Invite,Event Invite – SMS,11/10/2024,11/11/2024,,false,No Response,,48,false
+603,738,Email,Event Invite,Event Invite – Email,03/04/2025,,,false,RSVP Yes,,9,false
+604,174,Social Media,Newsletter,Newsletter – Social Media,06/14/2025,06/15/2025,06/16/2025,false,RSVP No,,57,false
+605,127,Email,Mentorship Update,Mentorship Update – Email,08/26/2025,08/29/2025,08/30/2025,true,Submitted Form,10,92,false
+606,583,App Notification,Job Opportunity,Job Opportunity – App Notification,03/09/2024,03/10/2024,03/11/2024,false,No Response,,80,false
+607,150,Email,Mentorship Update,Mentorship Update – Email,07/08/2024,07/08/2024,07/09/2024,false,RSVP Yes,,68,false
+608,549,SMS,Event Invite,Event Invite – SMS,10/25/2024,,,false,RSVP No,,3,false
+609,622,Email,Event Invite,Event Invite – Email,09/21/2025,,,false,Submitted Form,,16,false
+610,452,Social Media,Feedback Request,Feedback Request – Social Media,07/23/2025,,,false,Submitted Form,,3,false
+611,22,SMS,Feedback Request,Feedback Request – SMS,06/28/2024,,,false,No Response,,10,false
+612,739,Social Media,Newsletter,Newsletter – Social Media,05/09/2024,05/11/2024,05/12/2024,false,Clicked Link,,61,false
+613,137,App Notification,Feedback Request,Feedback Request – App Notification,08/18/2024,08/20/2024,,false,Clicked Link,,33,false
+614,270,App Notification,Feedback Request,Feedback Request – App Notification,05/10/2025,05/12/2025,,false,Clicked Link,,55,false
+615,949,SMS,Feedback Request,Feedback Request – SMS,08/17/2025,08/19/2025,,false,No Response,,38,false
+616,953,App Notification,Feedback Request,Feedback Request – App Notification,03/29/2024,03/30/2024,,false,Clicked Link,,36,false
+617,581,Email,Newsletter,Newsletter – Email,03/20/2025,,,false,RSVP Yes,,6,false
+618,544,SMS,Job Opportunity,Job Opportunity – SMS,11/25/2025,,,false,Clicked Link,,14,false
+619,58,SMS,Feedback Request,Feedback Request – SMS,02/21/2024,02/23/2024,,false,No Response,,37,false
+620,381,SMS,Mentorship Update,Mentorship Update – SMS,10/03/2024,,,false,RSVP Yes,,15,false
+621,334,Social Media,Mentorship Update,Mentorship Update – Social Media,11/15/2024,11/17/2024,11/17/2024,true,Clicked Link,12,94,false
+622,90,App Notification,Job Opportunity,Job Opportunity – App Notification,09/26/2024,09/27/2024,09/28/2024,false,No Response,,64,false
+623,923,Email,Newsletter,Newsletter – Email,06/07/2025,,,false,No Response,,18,false
+624,913,SMS,Job Opportunity,Job Opportunity – SMS,12/31/2024,,,false,No Response,,12,false
+625,431,SMS,Newsletter,Newsletter – SMS,09/09/2025,09/10/2025,09/11/2025,true,Clicked Link,43,91,false
+626,203,Email,Job Opportunity,Job Opportunity – Email,06/29/2025,06/29/2025,06/29/2025,true,RSVP No,56,71,false
+627,777,Social Media,Feedback Request,Feedback Request – Social Media,02/08/2025,,,false,RSVP No,,11,false
+628,116,Social Media,Newsletter,Newsletter – Social Media,01/24/2025,01/26/2025,01/26/2025,false,RSVP Yes,,78,false
+629,946,SMS,Job Opportunity,Job Opportunity – SMS,02/12/2025,02/14/2025,02/15/2025,false,Submitted Form,,69,false
+630,48,SMS,Job Opportunity,Job Opportunity – SMS,05/13/2024,05/15/2024,05/15/2024,true,Submitted Form,70,87,false
+631,228,Social Media,Newsletter,Newsletter – Social Media,12/20/2025,12/23/2025,12/24/2025,false,RSVP Yes,,74,false
+632,890,Social Media,Job Opportunity,Job Opportunity – Social Media,05/22/2025,05/22/2025,,false,RSVP No,,52,false
+633,881,App Notification,Mentorship Update,Mentorship Update – App Notification,02/12/2024,02/13/2024,,false,No Response,,55,false
+634,293,Social Media,Job Opportunity,Job Opportunity – Social Media,08/15/2025,08/17/2025,,false,Clicked Link,,35,false
+635,728,Email,Job Opportunity,Job Opportunity – Email,01/08/2024,01/08/2024,01/09/2024,true,Submitted Form,30,74,false
+636,356,Social Media,Newsletter,Newsletter – Social Media,02/08/2024,02/09/2024,,false,RSVP Yes,,48,true
+637,923,Social Media,Mentorship Update,Mentorship Update – Social Media,03/24/2025,03/26/2025,,false,RSVP Yes,,45,false
+638,871,App Notification,Mentorship Update,Mentorship Update – App Notification,12/02/2025,12/03/2025,,false,Clicked Link,,39,false
+639,655,Social Media,Newsletter,Newsletter – Social Media,01/02/2024,01/04/2024,01/05/2024,false,RSVP Yes,,67,false
+640,871,App Notification,Feedback Request,Feedback Request – App Notification,06/05/2025,,,false,Clicked Link,,18,false
+641,778,Social Media,Mentorship Update,Mentorship Update – Social Media,04/13/2025,04/15/2025,,false,RSVP No,,33,false
+642,298,App Notification,Event Invite,Event Invite – App Notification,09/16/2025,,,false,RSVP No,,1,false
+643,224,Email,Event Invite,Event Invite – Email,12/05/2025,12/06/2025,,false,Clicked Link,,49,false
+644,974,Email,Mentorship Update,Mentorship Update – Email,01/28/2025,01/29/2025,,false,Submitted Form,,35,false
+645,962,Email,Feedback Request,Feedback Request – Email,12/01/2024,,,false,RSVP Yes,,19,false
+646,911,Email,Feedback Request,Feedback Request – Email,09/24/2024,,,false,No Response,,17,false
+647,784,SMS,Job Opportunity,Job Opportunity – SMS,10/19/2025,10/20/2025,,false,Submitted Form,,59,false
+648,227,Social Media,Feedback Request,Feedback Request – Social Media,11/30/2024,12/02/2024,12/03/2024,false,Submitted Form,,68,false
+649,888,Email,Mentorship Update,Mentorship Update – Email,11/16/2024,11/17/2024,11/17/2024,true,No Response,25,100,false
+650,303,App Notification,Feedback Request,Feedback Request – App Notification,07/22/2024,,,false,RSVP Yes,,18,false
+651,973,Email,Feedback Request,Feedback Request – Email,12/08/2025,12/10/2025,12/10/2025,true,Clicked Link,29,90,false
+652,821,App Notification,Feedback Request,Feedback Request – App Notification,09/08/2024,,,false,Clicked Link,,15,false
+653,673,App Notification,Event Invite,Event Invite – App Notification,02/16/2024,02/17/2024,02/18/2024,false,RSVP Yes,,75,false
+654,594,App Notification,Job Opportunity,Job Opportunity – App Notification,02/26/2025,02/27/2025,02/28/2025,true,Clicked Link,18,84,false
+655,279,SMS,Feedback Request,Feedback Request – SMS,11/15/2024,11/15/2024,,false,RSVP No,,52,false
+656,79,App Notification,Event Invite,Event Invite – App Notification,11/16/2024,11/17/2024,11/18/2024,false,Clicked Link,,71,false
+657,442,Social Media,Event Invite,Event Invite – Social Media,06/06/2025,06/06/2025,06/06/2025,false,Submitted Form,,63,false
+658,704,App Notification,Newsletter,Newsletter – App Notification,04/19/2024,,,false,Clicked Link,,14,false
+659,246,Social Media,Newsletter,Newsletter – Social Media,10/13/2025,10/15/2025,,false,No Response,,30,false
+660,494,App Notification,Mentorship Update,Mentorship Update – App Notification,12/22/2024,12/24/2024,12/24/2024,false,RSVP Yes,,58,false
+661,320,App Notification,Event Invite,Event Invite – App Notification,08/22/2025,,,false,RSVP Yes,,5,false
+662,796,App Notification,Feedback Request,Feedback Request – App Notification,09/02/2024,09/04/2024,09/05/2024,true,Clicked Link,34,71,false
+663,271,Social Media,Newsletter,Newsletter – Social Media,02/02/2024,,,false,No Response,,12,false
+664,587,Email,Mentorship Update,Mentorship Update – Email,03/08/2024,03/11/2024,,false,RSVP Yes,,58,false
+665,261,SMS,Feedback Request,Feedback Request – SMS,11/23/2025,11/23/2025,11/24/2025,true,Submitted Form,63,94,false
+666,445,SMS,Event Invite,Event Invite – SMS,02/01/2025,,,false,Submitted Form,,14,false
+667,737,Social Media,Feedback Request,Feedback Request – Social Media,03/28/2024,,,false,Clicked Link,,1,false
+668,535,Social Media,Newsletter,Newsletter – Social Media,12/15/2025,12/17/2025,12/18/2025,true,RSVP No,8,77,false
+669,352,Email,Event Invite,Event Invite – Email,02/23/2024,02/24/2024,,false,RSVP No,,30,false
+670,882,Social Media,Mentorship Update,Mentorship Update – Social Media,03/24/2024,,,false,Submitted Form,,16,false
+671,560,Email,Feedback Request,Feedback Request – Email,10/09/2025,,,false,No Response,,6,false
+672,355,Email,Feedback Request,Feedback Request – Email,08/13/2025,08/15/2025,08/16/2025,false,RSVP Yes,,66,false
+673,930,Email,Feedback Request,Feedback Request – Email,02/01/2024,02/02/2024,02/02/2024,false,RSVP Yes,,54,false
+674,710,Email,Newsletter,Newsletter – Email,10/07/2024,10/08/2024,10/09/2024,false,Submitted Form,,71,false
+675,984,App Notification,Event Invite,Event Invite – App Notification,10/02/2024,10/02/2024,,false,Clicked Link,,49,false
+676,760,SMS,Feedback Request,Feedback Request – SMS,09/12/2025,09/13/2025,09/14/2025,false,Submitted Form,,77,false
+677,434,Social Media,Job Opportunity,Job Opportunity – Social Media,05/05/2025,,,false,Submitted Form,,1,false
+678,108,Social Media,Newsletter,Newsletter – Social Media,12/25/2025,12/27/2025,12/28/2025,false,Submitted Form,,64,false
+679,896,Social Media,Event Invite,Event Invite – Social Media,07/12/2025,07/14/2025,,false,No Response,,43,false
+680,700,Email,Event Invite,Event Invite – Email,06/15/2024,06/18/2024,06/19/2024,true,RSVP Yes,7,79,false
+681,919,Social Media,Event Invite,Event Invite – Social Media,07/30/2024,08/01/2024,08/01/2024,false,RSVP No,,54,false
+682,370,Social Media,Feedback Request,Feedback Request – Social Media,02/20/2024,02/20/2024,02/21/2024,false,Clicked Link,,72,false
+683,627,App Notification,Newsletter,Newsletter – App Notification,12/02/2025,12/03/2025,,false,No Response,,39,false
+684,595,Social Media,Newsletter,Newsletter – Social Media,06/11/2024,06/11/2024,06/12/2024,true,RSVP Yes,64,74,false
+685,916,SMS,Newsletter,Newsletter – SMS,09/21/2024,09/24/2024,09/25/2024,false,RSVP No,,67,true
+686,826,Social Media,Mentorship Update,Mentorship Update – Social Media,09/21/2025,09/21/2025,09/22/2025,false,Clicked Link,,79,false
+687,181,SMS,Event Invite,Event Invite – SMS,01/18/2024,,,false,No Response,,13,false
+688,505,Social Media,Feedback Request,Feedback Request – Social Media,10/10/2024,10/11/2024,10/11/2024,false,RSVP Yes,,59,false
+689,299,Email,Newsletter,Newsletter – Email,11/23/2025,,,false,Clicked Link,,10,false
+690,894,SMS,Newsletter,Newsletter – SMS,12/19/2025,12/20/2025,12/21/2025,false,Clicked Link,,53,false
+691,433,Social Media,Job Opportunity,Job Opportunity – Social Media,01/06/2025,01/07/2025,01/07/2025,false,RSVP No,,75,false
+692,755,Email,Event Invite,Event Invite – Email,10/18/2025,10/19/2025,10/20/2025,true,No Response,27,92,false
+693,572,App Notification,Event Invite,Event Invite – App Notification,12/29/2025,12/31/2025,,false,RSVP No,,31,false
+694,561,Social Media,Event Invite,Event Invite – Social Media,01/26/2024,01/28/2024,01/28/2024,true,Submitted Form,62,72,false
+695,910,App Notification,Event Invite,Event Invite – App Notification,06/12/2024,06/14/2024,06/14/2024,false,Clicked Link,,55,false
+696,479,SMS,Feedback Request,Feedback Request – SMS,11/13/2024,,,false,RSVP Yes,,4,false
+697,352,Email,Feedback Request,Feedback Request – Email,04/02/2025,04/04/2025,,false,No Response,,41,false
+698,186,Email,Job Opportunity,Job Opportunity – Email,08/31/2025,,,false,No Response,,10,false
+699,555,App Notification,Newsletter,Newsletter – App Notification,07/05/2025,07/08/2025,07/09/2025,false,Clicked Link,,66,false
+700,743,Email,Mentorship Update,Mentorship Update – Email,10/17/2025,,,false,No Response,,7,false
+701,666,Email,Mentorship Update,Mentorship Update – Email,06/17/2024,,,false,No Response,,5,false
+702,109,Social Media,Mentorship Update,Mentorship Update – Social Media,03/16/2025,03/19/2025,,false,Clicked Link,,40,false
+703,614,SMS,Feedback Request,Feedback Request – SMS,05/05/2025,,,false,RSVP Yes,,13,false
+704,729,Email,Job Opportunity,Job Opportunity – Email,09/01/2025,09/03/2025,,false,No Response,,30,false
+705,838,Email,Feedback Request,Feedback Request – Email,05/28/2024,05/30/2024,,false,RSVP Yes,,49,false
+706,188,Email,Feedback Request,Feedback Request – Email,07/05/2025,07/08/2025,07/09/2025,true,Clicked Link,6,75,false
+707,247,Email,Feedback Request,Feedback Request – Email,12/06/2024,,,false,No Response,,1,false
+708,112,App Notification,Mentorship Update,Mentorship Update – App Notification,02/03/2025,,,false,RSVP Yes,,7,false
+709,416,Social Media,Feedback Request,Feedback Request – Social Media,12/20/2025,12/21/2025,12/21/2025,true,RSVP No,16,94,false
+710,238,App Notification,Newsletter,Newsletter – App Notification,11/21/2025,11/24/2025,11/25/2025,false,RSVP Yes,,61,false
+711,776,Social Media,Event Invite,Event Invite – Social Media,03/15/2024,03/18/2024,,false,RSVP Yes,,45,false
+712,737,Social Media,Feedback Request,Feedback Request – Social Media,12/20/2025,12/22/2025,12/22/2025,false,Submitted Form,,50,false
+713,986,App Notification,Event Invite,Event Invite – App Notification,01/12/2025,01/15/2025,,false,Submitted Form,,30,false
+714,6,Email,Event Invite,Event Invite – Email,11/24/2024,11/26/2024,,false,No Response,,30,false
+715,790,SMS,Job Opportunity,Job Opportunity – SMS,07/28/2024,,,false,Clicked Link,,13,false
+716,276,Email,Newsletter,Newsletter – Email,12/14/2024,12/16/2024,12/16/2024,true,Clicked Link,16,90,false
+717,306,SMS,Job Opportunity,Job Opportunity – SMS,10/16/2025,10/16/2025,10/17/2025,false,No Response,,76,false
+718,774,App Notification,Newsletter,Newsletter – App Notification,05/22/2025,,,false,No Response,,4,false
+719,980,App Notification,Mentorship Update,Mentorship Update – App Notification,01/19/2024,01/21/2024,01/22/2024,false,Clicked Link,,77,false
+720,523,App Notification,Feedback Request,Feedback Request – App Notification,06/27/2024,06/29/2024,,false,RSVP No,,34,false
+721,597,Email,Newsletter,Newsletter – Email,12/02/2024,,,false,RSVP No,,9,false
+722,414,App Notification,Event Invite,Event Invite – App Notification,05/19/2025,05/20/2025,05/20/2025,false,RSVP Yes,,77,true
+723,949,Email,Newsletter,Newsletter – Email,09/08/2025,09/08/2025,,false,Submitted Form,,45,false
+724,344,Email,Newsletter,Newsletter – Email,09/06/2025,09/08/2025,09/09/2025,true,RSVP Yes,55,71,false
+725,227,Email,Mentorship Update,Mentorship Update – Email,01/07/2025,01/07/2025,,false,No Response,,33,false
+726,293,App Notification,Event Invite,Event Invite – App Notification,02/08/2024,02/09/2024,02/09/2024,false,RSVP No,,64,false
+727,96,SMS,Newsletter,Newsletter – SMS,07/29/2025,07/31/2025,07/31/2025,false,RSVP Yes,,70,false
+728,101,Email,Event Invite,Event Invite – Email,03/20/2025,,,false,RSVP No,,9,false
+729,981,Social Media,Feedback Request,Feedback Request – Social Media,05/15/2024,05/15/2024,05/15/2024,true,No Response,63,94,false
+730,659,Social Media,Feedback Request,Feedback Request – Social Media,05/09/2024,05/12/2024,05/12/2024,false,RSVP Yes,,79,false
+731,199,Email,Event Invite,Event Invite – Email,02/04/2024,02/05/2024,02/06/2024,false,RSVP No,,78,false
+732,820,SMS,Job Opportunity,Job Opportunity – SMS,09/13/2024,09/14/2024,09/14/2024,true,No Response,53,90,false
+733,712,SMS,Newsletter,Newsletter – SMS,06/02/2024,06/02/2024,06/03/2024,false,RSVP No,,66,false
+734,799,App Notification,Feedback Request,Feedback Request – App Notification,02/15/2024,02/16/2024,02/17/2024,false,Submitted Form,,73,false
+735,843,Social Media,Mentorship Update,Mentorship Update – Social Media,05/11/2024,05/13/2024,05/13/2024,true,Submitted Form,66,95,false
+736,554,Social Media,Event Invite,Event Invite – Social Media,10/10/2024,,,false,Clicked Link,,11,false
+737,499,App Notification,Newsletter,Newsletter – App Notification,07/07/2024,07/09/2024,07/10/2024,true,RSVP Yes,12,89,false
+738,25,Email,Event Invite,Event Invite – Email,06/18/2024,06/18/2024,,false,Submitted Form,,36,false
+739,709,Social Media,Feedback Request,Feedback Request – Social Media,07/07/2025,07/08/2025,07/09/2025,false,Submitted Form,,74,false
+740,300,SMS,Newsletter,Newsletter – SMS,06/17/2024,06/20/2024,06/21/2024,true,RSVP No,2,78,false
+741,98,SMS,Job Opportunity,Job Opportunity – SMS,10/03/2025,10/05/2025,,false,RSVP No,,57,false
+742,346,App Notification,Event Invite,Event Invite – App Notification,02/15/2025,,,false,No Response,,15,false
+743,959,App Notification,Event Invite,Event Invite – App Notification,01/20/2024,01/22/2024,01/22/2024,false,Clicked Link,,66,false
+744,100,Social Media,Job Opportunity,Job Opportunity – Social Media,05/30/2025,,,false,No Response,,13,false
+745,973,SMS,Newsletter,Newsletter – SMS,03/24/2024,03/24/2024,,false,RSVP Yes,,31,true
+746,35,Social Media,Event Invite,Event Invite – Social Media,02/18/2024,02/19/2024,,false,No Response,,53,false
+747,535,Social Media,Event Invite,Event Invite – Social Media,07/15/2024,07/17/2024,07/18/2024,false,No Response,,71,false
+748,695,Social Media,Newsletter,Newsletter – Social Media,01/01/2024,,,false,RSVP Yes,,15,false
+749,91,SMS,Job Opportunity,Job Opportunity – SMS,08/10/2024,08/12/2024,08/13/2024,false,RSVP Yes,,75,false
+750,615,SMS,Newsletter,Newsletter – SMS,05/03/2024,05/04/2024,05/04/2024,false,Clicked Link,,75,false
+751,836,SMS,Job Opportunity,Job Opportunity – SMS,10/24/2024,,,false,No Response,,10,false
+752,966,Email,Newsletter,Newsletter – Email,07/31/2024,,,false,Submitted Form,,5,false
+753,858,App Notification,Job Opportunity,Job Opportunity – App Notification,02/05/2025,02/07/2025,02/07/2025,false,Clicked Link,,58,false
+754,111,SMS,Mentorship Update,Mentorship Update – SMS,08/25/2024,08/25/2024,08/26/2024,false,RSVP No,,60,false
+755,20,App Notification,Newsletter,Newsletter – App Notification,11/22/2025,11/23/2025,,false,Clicked Link,,54,false
+756,328,App Notification,Mentorship Update,Mentorship Update – App Notification,02/15/2024,02/18/2024,02/18/2024,false,Submitted Form,,54,false
+757,113,App Notification,Newsletter,Newsletter – App Notification,11/06/2024,,,false,RSVP No,,13,false
+758,480,SMS,Newsletter,Newsletter – SMS,03/04/2025,03/05/2025,03/05/2025,false,RSVP No,,75,false
+759,453,SMS,Mentorship Update,Mentorship Update – SMS,10/20/2024,10/20/2024,10/20/2024,false,RSVP No,,62,false
+760,648,SMS,Feedback Request,Feedback Request – SMS,12/29/2025,12/30/2025,12/31/2025,false,Submitted Form,,70,false
+761,890,Social Media,Event Invite,Event Invite – Social Media,10/30/2024,,,false,RSVP No,,7,false
+762,930,Social Media,Event Invite,Event Invite – Social Media,04/15/2025,04/15/2025,04/15/2025,false,Clicked Link,,52,false
+763,640,SMS,Newsletter,Newsletter – SMS,02/27/2024,02/27/2024,02/28/2024,false,Submitted Form,,73,false
+764,588,Social Media,Job Opportunity,Job Opportunity – Social Media,12/12/2024,12/14/2024,,false,Clicked Link,,34,false
+765,450,Social Media,Newsletter,Newsletter – Social Media,01/01/2024,01/02/2024,01/03/2024,false,Submitted Form,,70,false
+766,507,Social Media,Event Invite,Event Invite – Social Media,05/14/2024,05/16/2024,05/16/2024,true,No Response,72,73,false
+767,103,Social Media,Mentorship Update,Mentorship Update – Social Media,07/07/2025,,,false,Clicked Link,,18,false
+768,880,Social Media,Feedback Request,Feedback Request – Social Media,08/16/2024,08/16/2024,08/17/2024,false,RSVP Yes,,55,false
+769,307,App Notification,Feedback Request,Feedback Request – App Notification,08/18/2024,08/20/2024,08/21/2024,true,Submitted Form,2,74,false
+770,630,Social Media,Mentorship Update,Mentorship Update – Social Media,12/05/2025,,,false,Submitted Form,,12,false
+771,88,Email,Job Opportunity,Job Opportunity – Email,08/08/2025,08/10/2025,,false,RSVP No,,33,false
+772,323,App Notification,Event Invite,Event Invite – App Notification,09/10/2024,,,false,RSVP Yes,,19,false
+773,860,Email,Feedback Request,Feedback Request – Email,07/20/2024,,,false,No Response,,20,false
+774,901,App Notification,Feedback Request,Feedback Request – App Notification,07/15/2024,07/17/2024,07/17/2024,false,Clicked Link,,68,false
+775,744,SMS,Mentorship Update,Mentorship Update – SMS,10/05/2024,10/07/2024,,false,RSVP Yes,,41,false
+776,881,Social Media,Newsletter,Newsletter – Social Media,09/28/2025,10/01/2025,10/01/2025,false,Submitted Form,,55,false
+777,532,App Notification,Job Opportunity,Job Opportunity – App Notification,07/05/2024,07/05/2024,07/06/2024,false,Submitted Form,,72,false
+778,167,SMS,Mentorship Update,Mentorship Update – SMS,11/16/2024,,,false,Submitted Form,,18,false
+779,658,Social Media,Job Opportunity,Job Opportunity – Social Media,12/20/2024,12/22/2024,,false,Clicked Link,,49,false
+780,997,Social Media,Mentorship Update,Mentorship Update – Social Media,03/24/2024,03/25/2024,03/25/2024,true,RSVP No,4,93,false
+781,136,Social Media,Feedback Request,Feedback Request – Social Media,10/07/2024,10/09/2024,10/09/2024,true,No Response,66,70,false
+782,250,SMS,Mentorship Update,Mentorship Update – SMS,08/04/2024,,,false,No Response,,19,false
+783,893,App Notification,Mentorship Update,Mentorship Update – App Notification,05/09/2025,05/09/2025,,false,Clicked Link,,56,false
+784,557,Email,Mentorship Update,Mentorship Update – Email,08/02/2024,08/03/2024,08/03/2024,true,Submitted Form,58,75,false
+785,672,SMS,Feedback Request,Feedback Request – SMS,09/11/2024,,,false,No Response,,16,false
+786,505,App Notification,Feedback Request,Feedback Request – App Notification,06/03/2024,06/04/2024,06/04/2024,false,No Response,,80,false
+787,832,App Notification,Feedback Request,Feedback Request – App Notification,07/31/2025,,,false,RSVP No,,1,false
+788,100,SMS,Event Invite,Event Invite – SMS,03/24/2024,,,false,Submitted Form,,18,false
+789,325,Email,Event Invite,Event Invite – Email,08/03/2025,,,false,RSVP No,,19,false
+790,333,Social Media,Job Opportunity,Job Opportunity – Social Media,08/09/2025,,,false,Clicked Link,,20,false
+791,415,Social Media,Mentorship Update,Mentorship Update – Social Media,10/31/2025,,,false,RSVP No,,0,false
+792,477,Social Media,Newsletter,Newsletter – Social Media,07/11/2025,07/14/2025,07/14/2025,true,Clicked Link,16,75,false
+793,246,Social Media,Newsletter,Newsletter – Social Media,04/07/2025,04/09/2025,04/09/2025,true,RSVP Yes,52,99,false
+794,633,App Notification,Job Opportunity,Job Opportunity – App Notification,01/01/2025,01/03/2025,01/04/2025,false,RSVP Yes,,76,false
+795,36,App Notification,Event Invite,Event Invite – App Notification,08/15/2024,08/17/2024,,false,Submitted Form,,44,false
+796,627,SMS,Newsletter,Newsletter – SMS,10/09/2024,,,false,Submitted Form,,8,false
+797,683,App Notification,Event Invite,Event Invite – App Notification,03/26/2024,03/28/2024,03/29/2024,true,RSVP No,1,81,false
+798,799,SMS,Event Invite,Event Invite – SMS,07/02/2024,07/04/2024,07/05/2024,false,No Response,,52,false
+799,834,Email,Job Opportunity,Job Opportunity – Email,11/04/2024,,,false,Clicked Link,,19,false
+800,3,SMS,Event Invite,Event Invite – SMS,06/17/2024,06/18/2024,,false,Submitted Form,,59,false
+801,372,SMS,Newsletter,Newsletter – SMS,11/21/2025,,,false,No Response,,19,false
+802,483,SMS,Newsletter,Newsletter – SMS,03/04/2025,03/05/2025,,false,Clicked Link,,36,false
+803,365,SMS,Feedback Request,Feedback Request – SMS,07/31/2024,08/02/2024,,false,RSVP Yes,,58,false
+804,214,Social Media,Newsletter,Newsletter – Social Media,12/16/2024,,,false,Clicked Link,,17,false
+805,636,App Notification,Newsletter,Newsletter – App Notification,01/08/2024,,,false,No Response,,19,false
+806,443,App Notification,Job Opportunity,Job Opportunity – App Notification,05/18/2024,05/18/2024,05/19/2024,false,No Response,,53,false
+807,804,App Notification,Feedback Request,Feedback Request – App Notification,06/29/2025,,,false,Clicked Link,,20,false
+808,606,Email,Newsletter,Newsletter – Email,05/02/2025,,,false,Clicked Link,,16,false
+809,792,App Notification,Newsletter,Newsletter – App Notification,08/19/2025,08/19/2025,08/20/2025,true,No Response,24,78,false
+810,505,SMS,Mentorship Update,Mentorship Update – SMS,03/03/2025,03/05/2025,,false,RSVP Yes,,41,false
+811,961,Social Media,Event Invite,Event Invite – Social Media,06/05/2024,06/05/2024,06/05/2024,true,Clicked Link,49,76,false
+812,220,App Notification,Feedback Request,Feedback Request – App Notification,08/28/2025,,,false,RSVP Yes,,19,false
+813,234,Social Media,Feedback Request,Feedback Request – Social Media,05/30/2025,,,false,Clicked Link,,12,false
+814,641,Social Media,Newsletter,Newsletter – Social Media,10/12/2025,10/15/2025,,false,No Response,,33,false
+815,737,Social Media,Mentorship Update,Mentorship Update – Social Media,10/10/2025,,,false,RSVP No,,20,false
+816,653,Email,Newsletter,Newsletter – Email,01/26/2024,,,false,RSVP No,,4,false
+817,238,Social Media,Mentorship Update,Mentorship Update – Social Media,02/05/2025,02/06/2025,02/06/2025,false,RSVP No,,78,false
+818,442,Social Media,Newsletter,Newsletter – Social Media,02/06/2024,02/06/2024,02/06/2024,false,RSVP Yes,,72,false
+819,1,SMS,Mentorship Update,Mentorship Update – SMS,01/22/2024,01/23/2024,,false,RSVP Yes,,43,false
+820,601,Email,Mentorship Update,Mentorship Update – Email,09/04/2025,09/04/2025,09/05/2025,false,No Response,,74,false
+821,442,App Notification,Event Invite,Event Invite – App Notification,07/08/2025,07/10/2025,07/11/2025,false,No Response,,68,false
+822,392,SMS,Feedback Request,Feedback Request – SMS,08/24/2024,08/24/2024,,false,RSVP Yes,,43,false
+823,101,SMS,Mentorship Update,Mentorship Update – SMS,04/19/2024,04/20/2024,04/20/2024,false,No Response,,72,false
+824,468,Email,Event Invite,Event Invite – Email,01/15/2024,,,false,No Response,,17,false
+825,239,App Notification,Feedback Request,Feedback Request – App Notification,08/15/2025,08/17/2025,,false,RSVP Yes,,44,false
+826,255,Email,Event Invite,Event Invite – Email,08/30/2025,08/31/2025,,false,Clicked Link,,31,false
+827,365,Email,Feedback Request,Feedback Request – Email,06/13/2024,,,false,No Response,,8,false
+828,515,Email,Event Invite,Event Invite – Email,11/24/2024,11/25/2024,11/26/2024,true,Clicked Link,36,96,false
+829,272,SMS,Event Invite,Event Invite – SMS,05/15/2025,05/17/2025,05/17/2025,true,Clicked Link,14,98,false
+830,663,Social Media,Feedback Request,Feedback Request – Social Media,10/17/2024,10/17/2024,10/17/2024,true,RSVP No,9,92,false
+831,981,Social Media,Job Opportunity,Job Opportunity – Social Media,01/07/2025,01/10/2025,01/11/2025,false,RSVP No,,50,false
+832,656,Social Media,Job Opportunity,Job Opportunity – Social Media,09/07/2024,09/08/2024,,false,Clicked Link,,52,false
+833,929,Social Media,Event Invite,Event Invite – Social Media,05/06/2025,05/07/2025,05/08/2025,false,No Response,,67,false
+834,908,SMS,Event Invite,Event Invite – SMS,11/17/2024,11/18/2024,,false,RSVP No,,55,false
+835,638,SMS,Feedback Request,Feedback Request – SMS,10/20/2024,10/22/2024,,false,Submitted Form,,46,false
+836,89,Social Media,Job Opportunity,Job Opportunity – Social Media,05/27/2025,05/30/2025,,false,RSVP No,,45,false
+837,356,Email,Mentorship Update,Mentorship Update – Email,05/15/2024,05/18/2024,,false,No Response,,60,false
+838,164,App Notification,Job Opportunity,Job Opportunity – App Notification,04/01/2025,,,false,No Response,,8,false
+839,710,SMS,Job Opportunity,Job Opportunity – SMS,08/30/2024,,,false,Clicked Link,,6,false
+840,502,Email,Job Opportunity,Job Opportunity – Email,11/26/2024,,,false,No Response,,2,false
+841,324,SMS,Feedback Request,Feedback Request – SMS,11/11/2025,11/12/2025,11/13/2025,false,No Response,,77,false
+842,953,Email,Newsletter,Newsletter – Email,01/20/2025,01/22/2025,01/22/2025,true,Clicked Link,37,75,false
+843,196,App Notification,Mentorship Update,Mentorship Update – App Notification,08/13/2024,,,false,Clicked Link,,20,false
+844,341,SMS,Newsletter,Newsletter – SMS,01/21/2025,,,false,No Response,,12,false
+845,264,Email,Feedback Request,Feedback Request – Email,05/04/2024,,,false,RSVP No,,12,false
+846,781,Email,Job Opportunity,Job Opportunity – Email,07/16/2024,,,false,RSVP Yes,,14,true
+847,847,App Notification,Job Opportunity,Job Opportunity – App Notification,10/04/2025,10/06/2025,,false,No Response,,54,false
+848,848,Social Media,Event Invite,Event Invite – Social Media,02/26/2024,,,false,RSVP Yes,,0,false
+849,351,Social Media,Mentorship Update,Mentorship Update – Social Media,05/27/2025,05/29/2025,05/30/2025,true,Submitted Form,5,73,false
+850,344,App Notification,Job Opportunity,Job Opportunity – App Notification,05/30/2025,,,false,RSVP No,,4,false
+851,176,Social Media,Event Invite,Event Invite – Social Media,02/15/2024,02/16/2024,02/16/2024,false,Submitted Form,,54,false
+852,503,Social Media,Newsletter,Newsletter – Social Media,05/30/2024,06/01/2024,,false,Submitted Form,,36,false
+853,965,Email,Newsletter,Newsletter – Email,08/15/2024,08/17/2024,,false,Clicked Link,,56,false
+854,256,SMS,Mentorship Update,Mentorship Update – SMS,02/14/2024,,,false,Submitted Form,,5,false
+855,536,App Notification,Event Invite,Event Invite – App Notification,02/14/2025,,,false,No Response,,2,false
+856,472,Social Media,Event Invite,Event Invite – Social Media,09/13/2025,09/14/2025,09/14/2025,true,RSVP No,23,84,false
+857,482,SMS,Job Opportunity,Job Opportunity – SMS,08/25/2024,08/28/2024,08/28/2024,false,RSVP Yes,,71,false
+858,372,App Notification,Event Invite,Event Invite – App Notification,01/29/2024,02/01/2024,,false,RSVP Yes,,57,false
+859,719,App Notification,Event Invite,Event Invite – App Notification,03/10/2024,03/12/2024,03/12/2024,false,RSVP No,,72,false
+860,668,Social Media,Feedback Request,Feedback Request – Social Media,12/26/2025,12/28/2025,12/28/2025,true,RSVP No,30,96,false
+861,330,Social Media,Feedback Request,Feedback Request – Social Media,11/25/2024,,,false,Clicked Link,,0,false
+862,740,Email,Job Opportunity,Job Opportunity – Email,10/22/2025,10/24/2025,10/25/2025,true,Clicked Link,58,83,false
+863,414,App Notification,Event Invite,Event Invite – App Notification,12/24/2024,,,false,RSVP Yes,,19,false
+864,370,Social Media,Newsletter,Newsletter – Social Media,08/10/2025,,,false,Clicked Link,,3,false
+865,404,SMS,Job Opportunity,Job Opportunity – SMS,03/23/2024,03/25/2024,,false,RSVP No,,35,false
+866,386,App Notification,Newsletter,Newsletter – App Notification,11/18/2024,,,false,Clicked Link,,16,false
+867,512,Social Media,Newsletter,Newsletter – Social Media,01/13/2025,,,false,RSVP No,,0,false
+868,505,SMS,Newsletter,Newsletter – SMS,12/18/2025,12/20/2025,,false,RSVP No,,58,false
+869,796,Email,Newsletter,Newsletter – Email,01/29/2025,,,false,RSVP No,,7,false
+870,827,Social Media,Event Invite,Event Invite – Social Media,05/22/2024,05/22/2024,,false,No Response,,33,false
+871,924,SMS,Newsletter,Newsletter – SMS,10/18/2025,10/18/2025,,false,Clicked Link,,37,false
+872,58,Social Media,Feedback Request,Feedback Request – Social Media,09/12/2024,09/14/2024,09/14/2024,false,No Response,,67,false
+873,728,App Notification,Event Invite,Event Invite – App Notification,03/18/2024,03/21/2024,,false,Submitted Form,,49,false
+874,65,App Notification,Feedback Request,Feedback Request – App Notification,01/18/2025,,,false,RSVP Yes,,16,false
+875,907,Email,Newsletter,Newsletter – Email,08/03/2025,08/04/2025,08/04/2025,false,No Response,,75,false
+876,913,App Notification,Feedback Request,Feedback Request – App Notification,02/07/2025,02/09/2025,02/09/2025,false,No Response,,78,false
+877,699,App Notification,Event Invite,Event Invite – App Notification,01/17/2025,01/18/2025,,false,Submitted Form,,47,false
+878,863,Social Media,Feedback Request,Feedback Request – Social Media,05/29/2025,,,false,RSVP Yes,,19,false
+879,265,App Notification,Newsletter,Newsletter – App Notification,02/25/2025,02/28/2025,03/01/2025,false,No Response,,55,false
+880,353,SMS,Newsletter,Newsletter – SMS,05/01/2024,05/02/2024,05/02/2024,false,RSVP No,,65,false
+881,965,App Notification,Job Opportunity,Job Opportunity – App Notification,08/31/2025,,,false,RSVP Yes,,15,false
+882,793,SMS,Feedback Request,Feedback Request – SMS,04/02/2025,04/03/2025,,false,Clicked Link,,45,false
+883,446,App Notification,Event Invite,Event Invite – App Notification,05/24/2024,05/26/2024,,false,Clicked Link,,38,false
+884,168,App Notification,Job Opportunity,Job Opportunity – App Notification,12/26/2024,12/29/2024,,false,No Response,,53,false
+885,703,App Notification,Event Invite,Event Invite – App Notification,09/12/2024,09/13/2024,09/14/2024,true,No Response,26,78,false
+886,897,Social Media,Event Invite,Event Invite – Social Media,03/25/2024,,,false,Submitted Form,,9,false
+887,130,SMS,Newsletter,Newsletter – SMS,02/22/2025,02/23/2025,02/23/2025,false,Clicked Link,,75,false
+888,475,SMS,Mentorship Update,Mentorship Update – SMS,01/21/2024,,,false,RSVP No,,14,false
+889,899,Social Media,Mentorship Update,Mentorship Update – Social Media,08/27/2025,,,false,No Response,,0,false
+890,8,SMS,Feedback Request,Feedback Request – SMS,12/22/2025,12/23/2025,12/23/2025,true,Clicked Link,37,95,false
+891,375,Social Media,Feedback Request,Feedback Request – Social Media,07/12/2024,07/13/2024,07/13/2024,true,No Response,47,98,false
+892,59,Social Media,Newsletter,Newsletter – Social Media,08/20/2025,,,false,No Response,,2,false
+893,707,Social Media,Event Invite,Event Invite – Social Media,10/27/2024,10/30/2024,10/30/2024,false,Clicked Link,,66,false
+894,454,Email,Newsletter,Newsletter – Email,03/29/2024,04/01/2024,04/02/2024,true,No Response,37,94,false
+895,584,App Notification,Mentorship Update,Mentorship Update – App Notification,09/06/2024,09/06/2024,09/06/2024,true,No Response,51,72,false
+896,164,Email,Newsletter,Newsletter – Email,11/28/2024,,,false,No Response,,11,false
+897,370,Social Media,Feedback Request,Feedback Request – Social Media,01/02/2025,,,false,RSVP Yes,,16,false
+898,33,App Notification,Newsletter,Newsletter – App Notification,03/31/2025,04/01/2025,,false,RSVP Yes,,57,false
+899,283,Social Media,Job Opportunity,Job Opportunity – Social Media,12/16/2024,,,false,Submitted Form,,16,false
+900,612,Social Media,Mentorship Update,Mentorship Update – Social Media,12/10/2025,12/11/2025,12/12/2025,true,RSVP Yes,6,78,false
+901,220,SMS,Mentorship Update,Mentorship Update – SMS,02/25/2025,02/26/2025,02/26/2025,false,Clicked Link,,52,false
+902,628,SMS,Newsletter,Newsletter – SMS,02/04/2025,02/05/2025,02/06/2025,true,RSVP No,30,94,false
+903,591,Social Media,Newsletter,Newsletter – Social Media,03/09/2025,,,false,RSVP Yes,,0,false
+904,588,Social Media,Feedback Request,Feedback Request – Social Media,08/02/2024,,,false,No Response,,18,false
+905,769,App Notification,Feedback Request,Feedback Request – App Notification,07/10/2025,07/11/2025,07/12/2025,true,Clicked Link,26,98,false
+906,477,SMS,Event Invite,Event Invite – SMS,10/27/2025,10/28/2025,,false,Clicked Link,,47,false
+907,157,App Notification,Mentorship Update,Mentorship Update – App Notification,07/06/2025,07/07/2025,,false,Submitted Form,,39,false
+908,470,Social Media,Newsletter,Newsletter – Social Media,11/03/2024,11/03/2024,11/04/2024,false,No Response,,75,false
+909,827,Email,Newsletter,Newsletter – Email,01/04/2025,01/05/2025,,false,RSVP No,,53,false
+910,887,App Notification,Event Invite,Event Invite – App Notification,09/21/2025,09/22/2025,09/23/2025,false,Submitted Form,,61,false
+911,304,Email,Job Opportunity,Job Opportunity – Email,04/20/2025,04/23/2025,,false,RSVP No,,30,false
+912,412,SMS,Mentorship Update,Mentorship Update – SMS,11/05/2024,11/07/2024,11/08/2024,true,RSVP No,35,91,false
+913,43,Social Media,Job Opportunity,Job Opportunity – Social Media,05/30/2024,06/02/2024,,false,No Response,,35,false
+914,771,Email,Newsletter,Newsletter – Email,04/29/2024,05/01/2024,05/01/2024,false,RSVP No,,68,false
+915,880,SMS,Feedback Request,Feedback Request – SMS,01/14/2025,01/16/2025,01/16/2025,false,RSVP Yes,,51,false
+916,981,Email,Newsletter,Newsletter – Email,01/23/2024,01/25/2024,01/26/2024,true,RSVP Yes,71,87,false
+917,289,Social Media,Mentorship Update,Mentorship Update – Social Media,06/07/2024,06/09/2024,06/10/2024,false,No Response,,79,false
+918,730,SMS,Job Opportunity,Job Opportunity – SMS,05/16/2025,05/16/2025,,false,No Response,,49,false
+919,750,App Notification,Mentorship Update,Mentorship Update – App Notification,10/18/2024,10/20/2024,,false,Submitted Form,,42,true
+920,454,App Notification,Event Invite,Event Invite – App Notification,07/23/2025,07/26/2025,07/27/2025,false,Clicked Link,,67,false
+921,401,App Notification,Feedback Request,Feedback Request – App Notification,06/04/2025,06/07/2025,,false,RSVP No,,49,false
+922,409,App Notification,Newsletter,Newsletter – App Notification,03/29/2025,03/30/2025,03/31/2025,false,No Response,,57,false
+923,315,SMS,Event Invite,Event Invite – SMS,02/17/2024,,,false,Clicked Link,,2,true
+924,906,Email,Newsletter,Newsletter – Email,03/26/2025,03/27/2025,03/28/2025,true,Clicked Link,3,72,false
+925,768,App Notification,Mentorship Update,Mentorship Update – App Notification,07/30/2024,,,false,No Response,,13,false
+926,307,App Notification,Feedback Request,Feedback Request – App Notification,11/04/2024,11/07/2024,11/07/2024,true,Clicked Link,28,72,false
+927,240,Social Media,Event Invite,Event Invite – Social Media,02/06/2025,02/09/2025,,false,RSVP No,,55,false
+928,915,SMS,Newsletter,Newsletter – SMS,04/17/2024,04/19/2024,04/19/2024,true,No Response,62,89,false
+929,86,App Notification,Job Opportunity,Job Opportunity – App Notification,11/15/2025,,,false,RSVP Yes,,13,false
+930,53,SMS,Job Opportunity,Job Opportunity – SMS,09/19/2024,,,false,RSVP Yes,,4,false
+931,101,App Notification,Mentorship Update,Mentorship Update – App Notification,05/15/2025,05/15/2025,05/16/2025,false,Clicked Link,,51,false
+932,370,SMS,Event Invite,Event Invite – SMS,01/13/2024,,,false,RSVP Yes,,1,false
+933,630,Email,Feedback Request,Feedback Request – Email,06/20/2024,06/21/2024,06/22/2024,true,No Response,49,81,false
+934,518,App Notification,Mentorship Update,Mentorship Update – App Notification,02/05/2025,,,false,RSVP Yes,,2,false
+935,850,SMS,Mentorship Update,Mentorship Update – SMS,05/09/2024,05/10/2024,,false,No Response,,42,false
+936,317,Email,Feedback Request,Feedback Request – Email,06/18/2024,06/19/2024,,false,No Response,,39,false
+937,654,SMS,Event Invite,Event Invite – SMS,06/21/2025,06/23/2025,,false,Clicked Link,,31,false
+938,272,Social Media,Mentorship Update,Mentorship Update – Social Media,03/03/2024,,,false,Clicked Link,,12,false
+939,352,Social Media,Event Invite,Event Invite – Social Media,08/14/2025,,,false,Clicked Link,,20,false
+940,801,Social Media,Newsletter,Newsletter – Social Media,02/01/2024,02/02/2024,02/03/2024,false,RSVP No,,66,false
+941,544,SMS,Job Opportunity,Job Opportunity – SMS,02/18/2025,02/21/2025,,false,Submitted Form,,57,false
+942,304,App Notification,Feedback Request,Feedback Request – App Notification,02/17/2025,,,false,Submitted Form,,4,false
+943,760,App Notification,Job Opportunity,Job Opportunity – App Notification,12/20/2025,,,false,RSVP No,,20,false
+944,358,Email,Mentorship Update,Mentorship Update – Email,11/14/2025,,,false,RSVP Yes,,15,false
+945,273,Social Media,Newsletter,Newsletter – Social Media,07/21/2024,,,false,Submitted Form,,3,false
+946,970,App Notification,Job Opportunity,Job Opportunity – App Notification,09/14/2024,09/15/2024,09/16/2024,true,RSVP No,70,74,false
+947,462,SMS,Mentorship Update,Mentorship Update – SMS,11/25/2025,11/27/2025,11/28/2025,false,No Response,,79,false
+948,548,App Notification,Feedback Request,Feedback Request – App Notification,06/18/2024,06/21/2024,06/22/2024,true,RSVP Yes,25,91,false
+949,158,Social Media,Job Opportunity,Job Opportunity – Social Media,11/21/2024,,,false,Clicked Link,,14,false
+950,429,Email,Feedback Request,Feedback Request – Email,01/03/2025,01/05/2025,,false,No Response,,59,true
+951,898,App Notification,Event Invite,Event Invite – App Notification,03/15/2024,03/16/2024,,false,Clicked Link,,36,false
+952,599,Social Media,Job Opportunity,Job Opportunity – Social Media,06/22/2025,06/23/2025,06/23/2025,true,Clicked Link,35,93,false
+953,570,SMS,Mentorship Update,Mentorship Update – SMS,06/06/2024,,,false,No Response,,9,false
+954,416,Social Media,Job Opportunity,Job Opportunity – Social Media,10/06/2024,10/07/2024,10/08/2024,true,Clicked Link,33,91,false
+955,474,Social Media,Mentorship Update,Mentorship Update – Social Media,03/07/2024,,,false,Submitted Form,,18,true
+956,981,SMS,Job Opportunity,Job Opportunity – SMS,07/13/2025,07/14/2025,,false,RSVP Yes,,35,false
+957,333,Email,Mentorship Update,Mentorship Update – Email,03/27/2024,03/30/2024,03/31/2024,false,Submitted Form,,52,false
+958,637,SMS,Job Opportunity,Job Opportunity – SMS,04/18/2025,04/19/2025,,false,Submitted Form,,42,false
+959,557,SMS,Newsletter,Newsletter – SMS,09/12/2024,,,false,No Response,,0,false
+960,578,Social Media,Newsletter,Newsletter – Social Media,01/15/2025,01/17/2025,01/18/2025,false,RSVP No,,57,false
+961,737,SMS,Event Invite,Event Invite – SMS,06/13/2025,06/14/2025,,false,RSVP No,,59,true
+962,884,App Notification,Feedback Request,Feedback Request – App Notification,01/08/2025,01/09/2025,,false,RSVP Yes,,33,false
+963,207,SMS,Mentorship Update,Mentorship Update – SMS,12/31/2024,01/01/2025,,false,Clicked Link,,44,false
+964,410,SMS,Newsletter,Newsletter – SMS,12/24/2025,12/26/2025,12/26/2025,true,Submitted Form,11,93,false
+965,571,Social Media,Event Invite,Event Invite – Social Media,11/16/2024,11/16/2024,11/16/2024,false,RSVP Yes,,74,false
+966,884,SMS,Mentorship Update,Mentorship Update – SMS,01/04/2025,01/07/2025,01/07/2025,false,No Response,,79,false
+967,554,Social Media,Mentorship Update,Mentorship Update – Social Media,03/24/2025,03/25/2025,,false,Clicked Link,,49,false
+968,981,Social Media,Feedback Request,Feedback Request – Social Media,04/06/2025,04/07/2025,04/08/2025,true,RSVP No,21,100,false
+969,202,Email,Job Opportunity,Job Opportunity – Email,09/10/2024,,,false,RSVP Yes,,7,false
+970,488,SMS,Newsletter,Newsletter – SMS,02/19/2024,,,false,No Response,,10,false
+971,356,Email,Newsletter,Newsletter – Email,05/31/2024,,,false,No Response,,10,false
+972,959,App Notification,Event Invite,Event Invite – App Notification,05/10/2025,05/11/2025,,false,No Response,,55,false
+973,342,SMS,Feedback Request,Feedback Request – SMS,02/15/2024,02/18/2024,02/18/2024,true,RSVP Yes,47,98,false
+974,876,App Notification,Newsletter,Newsletter – App Notification,08/03/2025,08/05/2025,,false,RSVP Yes,,53,false
+975,165,Email,Event Invite,Event Invite – Email,06/14/2025,06/15/2025,06/16/2025,false,RSVP Yes,,69,false
+976,9,Social Media,Feedback Request,Feedback Request – Social Media,05/04/2024,05/05/2024,,false,RSVP Yes,,41,false
+977,249,Email,Job Opportunity,Job Opportunity – Email,05/02/2025,05/04/2025,05/04/2025,true,Submitted Form,6,81,false
+978,247,Social Media,Newsletter,Newsletter – Social Media,06/04/2025,,,false,Submitted Form,,2,false
+979,937,Email,Job Opportunity,Job Opportunity – Email,05/20/2025,05/22/2025,05/22/2025,false,Submitted Form,,78,false
+980,464,Email,Job Opportunity,Job Opportunity – Email,10/28/2025,,,false,RSVP No,,17,false
+981,995,App Notification,Event Invite,Event Invite – App Notification,06/05/2025,06/05/2025,06/05/2025,false,No Response,,55,false
+982,567,Email,Mentorship Update,Mentorship Update – Email,11/09/2025,11/12/2025,11/13/2025,false,No Response,,55,false
+983,255,SMS,Feedback Request,Feedback Request – SMS,05/28/2025,,,false,No Response,,12,false
+984,760,Social Media,Newsletter,Newsletter – Social Media,02/19/2024,02/20/2024,,false,Submitted Form,,36,false
+985,433,App Notification,Feedback Request,Feedback Request – App Notification,08/26/2025,08/27/2025,08/28/2025,true,RSVP No,66,92,false
+986,390,SMS,Newsletter,Newsletter – SMS,11/08/2025,11/11/2025,11/12/2025,true,Submitted Form,63,98,false
+987,355,Email,Feedback Request,Feedback Request – Email,06/28/2024,,,false,Submitted Form,,6,false
+988,8,Email,Job Opportunity,Job Opportunity – Email,04/25/2024,04/27/2024,04/27/2024,false,No Response,,55,false
+989,905,Email,Mentorship Update,Mentorship Update – Email,11/10/2025,11/11/2025,11/12/2025,true,No Response,2,78,false
+990,831,App Notification,Mentorship Update,Mentorship Update – App Notification,04/08/2024,04/08/2024,,false,RSVP Yes,,39,false
+991,398,App Notification,Feedback Request,Feedback Request – App Notification,12/23/2025,12/26/2025,12/26/2025,true,RSVP No,38,95,false
+992,260,Social Media,Mentorship Update,Mentorship Update – Social Media,05/06/2024,05/07/2024,05/07/2024,true,RSVP No,16,90,false
+993,291,Social Media,Newsletter,Newsletter – Social Media,02/25/2024,02/26/2024,,false,Submitted Form,,54,false
+994,84,Email,Newsletter,Newsletter – Email,08/16/2024,08/18/2024,08/19/2024,true,RSVP No,14,71,false
+995,206,App Notification,Newsletter,Newsletter – App Notification,09/24/2025,09/26/2025,09/27/2025,true,RSVP No,52,92,false
+996,11,App Notification,Feedback Request,Feedback Request – App Notification,01/05/2024,01/06/2024,,false,RSVP Yes,,53,false
+997,251,SMS,Feedback Request,Feedback Request – SMS,09/22/2025,,,false,RSVP Yes,,10,false
+998,736,SMS,Job Opportunity,Job Opportunity – SMS,11/13/2024,11/14/2024,11/14/2024,false,Clicked Link,,62,false
+999,514,Social Media,Job Opportunity,Job Opportunity – Social Media,12/29/2025,12/29/2025,,false,RSVP No,,59,false
+1000,844,Email,Feedback Request,Feedback Request – Email,04/08/2025,04/11/2025,04/11/2025,false,Submitted Form,,51,false

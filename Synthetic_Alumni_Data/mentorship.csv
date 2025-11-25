@@ -1,0 +1,1001 @@
+mentorship_id,mentor_id,mentee_id,match_date,status,sessions_count,last_session_date,match_source,focus_area,satisfaction_score
+1,483,552,01/24/2025,Active,4,05/12/2025,Career Center,Python,3
+2,227,786,07/22/2024,Active,7,10/07/2024,Event Sign-up,Marketing,4
+3,524,779,01/07/2025,Declined,0,,Faculty Referral,Marketing,2
+4,480,703,02/02/2025,Pending,0,,Self-signup,Data Visualization,3
+5,906,917,01/27/2025,Active,6,05/15/2025,Career Center,Business Analysis,4
+6,841,45,08/13/2025,Active,5,10/10/2025,Self-signup,Machine Learning,4
+7,213,846,06/11/2025,Active,6,08/08/2025,Event Sign-up,Python,3
+8,847,21,07/03/2024,Declined,0,,Faculty Referral,Machine Learning,1
+9,479,85,03/03/2024,Pending,0,,Event Sign-up,Business Analysis,2
+10,110,524,10/31/2024,Active,8,11/24/2024,Event Sign-up,Networking,4
+11,533,816,01/23/2024,Active,4,05/05/2024,Faculty Referral,SQL,4
+12,719,240,04/11/2025,Active,6,07/30/2025,Alumni Invite,Python,4
+13,786,997,05/04/2024,Active,1,06/05/2024,Faculty Referral,SQL,3
+14,839,579,02/13/2025,Active,3,03/03/2025,Career Center,Python,4
+15,468,429,03/11/2024,Completed,6,06/15/2024,Faculty Referral,Project Management,5
+16,519,479,05/26/2024,Active,3,06/17/2024,Self-signup,Project Management,4
+17,696,635,12/23/2024,Completed,6,02/20/2025,Self-signup,Machine Learning,5
+18,405,838,09/24/2025,Completed,11,12/24/2025,Faculty Referral,Machine Learning,5
+19,482,912,01/28/2025,Pending,0,,Career Center,Python,3
+20,590,531,08/16/2025,Pending,0,,Faculty Referral,Machine Learning,3
+21,865,886,10/13/2024,Declined,0,,Career Center,Python,1
+22,792,837,07/12/2025,Completed,8,10/21/2025,Career Center,Machine Learning,5
+23,693,613,08/19/2025,Active,4,10/03/2025,Career Center,Finance,4
+24,449,598,03/22/2024,Completed,10,05/16/2024,Self-signup,Cloud Computing,5
+25,117,435,04/17/2025,Completed,4,04/30/2025,Event Sign-up,Business Analysis,4
+26,490,805,01/10/2024,Active,4,03/26/2024,Faculty Referral,Data Visualization,4
+27,376,994,10/14/2024,Completed,10,01/03/2025,Career Center,Python,5
+28,116,763,03/19/2025,Pending,0,,Faculty Referral,Networking,2
+29,711,471,02/26/2024,Completed,5,06/16/2024,Faculty Referral,Cloud Computing,5
+30,314,214,07/04/2025,Completed,5,07/28/2025,Career Center,Python,4
+31,285,295,07/29/2025,Active,4,09/22/2025,Faculty Referral,SQL,3
+32,711,946,09/22/2024,Pending,0,,Self-signup,SQL,2
+33,965,759,08/05/2024,Completed,6,09/29/2024,Self-signup,Data Visualization,5
+34,46,17,08/26/2024,Pending,0,,Alumni Invite,SQL,2
+35,511,350,01/23/2024,Active,6,02/11/2024,Career Center,Marketing,3
+36,810,522,01/14/2025,Completed,11,02/03/2025,Career Center,Project Management,4
+37,594,772,02/18/2025,Completed,4,06/04/2025,Event Sign-up,Python,4
+38,89,109,07/29/2025,Active,5,08/06/2025,Self-signup,Finance,4
+39,484,962,08/19/2025,Completed,8,10/29/2025,Self-signup,SQL,4
+40,769,435,12/19/2024,Active,2,04/18/2025,Alumni Invite,Networking,3
+41,743,363,08/16/2024,Pending,0,,Career Center,Business Analysis,3
+42,491,764,05/01/2025,Completed,3,07/29/2025,Career Center,Python,5
+43,653,620,05/01/2024,Pending,0,,Self-signup,Nursing Care,3
+44,124,845,09/17/2024,Active,7,09/24/2024,Self-signup,Education Technology,4
+45,472,234,11/15/2024,Active,3,01/28/2025,Alumni Invite,Marketing,3
+46,997,568,04/03/2024,Completed,4,05/09/2024,Self-signup,Education Technology,4
+47,961,163,09/17/2025,Active,3,12/01/2025,Career Center,Data Visualization,3
+48,865,769,04/09/2025,Declined,0,,Career Center,SQL,1
+49,146,23,08/20/2025,Active,5,10/22/2025,Alumni Invite,Python,3
+50,163,948,06/27/2025,Completed,4,07/25/2025,Faculty Referral,Project Management,4
+51,789,990,12/05/2024,Active,6,02/16/2025,Event Sign-up,Business Analysis,4
+52,356,534,06/11/2024,Completed,11,08/31/2024,Self-signup,SQL,4
+53,59,915,06/26/2025,Active,3,09/09/2025,Career Center,Cloud Computing,4
+54,600,738,06/13/2024,Active,1,08/06/2024,Self-signup,Python,3
+55,535,904,03/17/2025,Active,8,04/07/2025,Career Center,Data Visualization,3
+56,435,434,07/17/2025,Active,5,10/03/2025,Self-signup,SQL,3
+57,888,528,09/22/2024,Declined,0,,Self-signup,Marketing,2
+58,873,485,09/15/2025,Active,7,11/17/2025,Faculty Referral,Python,3
+59,189,957,07/08/2025,Pending,0,,Self-signup,Networking,3
+60,460,885,04/26/2025,Completed,10,06/12/2025,Career Center,Python,5
+61,499,264,12/13/2024,Active,5,01/07/2025,Alumni Invite,Machine Learning,4
+62,532,270,08/13/2024,Active,5,10/18/2024,Event Sign-up,Data Visualization,4
+63,799,46,05/05/2024,Completed,7,06/29/2024,Alumni Invite,Python,4
+64,55,826,06/25/2025,Active,2,10/08/2025,Alumni Invite,Education Technology,3
+65,274,903,05/19/2024,Active,7,06/06/2024,Career Center,Python,4
+66,771,400,10/25/2024,Active,3,02/01/2025,Self-signup,Python,4
+67,928,2,07/10/2024,Active,3,07/27/2024,Self-signup,Nursing Care,3
+68,989,90,07/05/2025,Declined,0,,Career Center,Python,1
+69,586,393,07/09/2024,Active,4,11/02/2024,Self-signup,Data Visualization,3
+70,529,657,03/24/2024,Active,5,04/16/2024,Faculty Referral,Business Analysis,4
+71,542,746,01/01/2024,Pending,0,,Faculty Referral,Python,3
+72,881,84,08/16/2024,Declined,0,,Faculty Referral,Education Technology,2
+73,104,807,07/01/2024,Completed,7,07/15/2024,Alumni Invite,Business Analysis,4
+74,665,148,08/31/2025,Pending,0,,Self-signup,Data Visualization,2
+75,424,975,08/13/2024,Active,8,09/19/2024,Career Center,Machine Learning,3
+76,45,542,06/21/2024,Active,8,09/06/2024,Career Center,Marketing,4
+77,839,78,07/01/2024,Declined,0,,Faculty Referral,Cloud Computing,1
+78,606,177,02/07/2024,Declined,0,,Career Center,Data Visualization,2
+79,365,958,08/15/2025,Pending,0,,Alumni Invite,Cloud Computing,3
+80,405,716,12/22/2024,Pending,0,,Self-signup,Networking,2
+81,824,432,02/23/2024,Completed,9,03/13/2024,Self-signup,Networking,4
+82,971,814,08/08/2025,Active,7,10/16/2025,Self-signup,Python,4
+83,728,725,08/24/2024,Active,8,11/18/2024,Alumni Invite,SQL,4
+84,844,550,04/07/2025,Active,8,04/24/2025,Self-signup,Education Technology,3
+85,92,710,02/23/2025,Completed,6,03/02/2025,Alumni Invite,Finance,5
+86,613,148,12/19/2024,Active,6,04/04/2025,Career Center,Python,3
+87,303,314,05/07/2024,Declined,0,,Self-signup,Finance,1
+88,215,451,06/09/2025,Active,5,08/07/2025,Faculty Referral,Finance,4
+89,66,647,03/18/2025,Active,2,07/02/2025,Faculty Referral,Python,3
+90,890,625,12/20/2024,Completed,4,03/25/2025,Self-signup,Python,5
+91,580,317,04/16/2024,Active,8,05/22/2024,Faculty Referral,Cloud Computing,3
+92,942,996,07/24/2024,Active,7,07/31/2024,Career Center,Business Analysis,3
+93,46,353,10/08/2024,Pending,0,,Career Center,Cloud Computing,2
+94,446,140,11/28/2024,Completed,6,01/29/2025,Event Sign-up,Data Visualization,5
+95,903,41,06/09/2024,Pending,0,,Self-signup,Marketing,2
+96,465,336,07/09/2025,Pending,0,,Self-signup,Python,2
+97,347,792,06/12/2025,Declined,0,,Self-signup,Networking,2
+98,957,596,04/03/2025,Pending,0,,Event Sign-up,Data Visualization,2
+99,371,265,04/09/2024,Completed,7,07/28/2024,Self-signup,Project Management,5
+100,251,843,06/04/2024,Completed,12,08/21/2024,Career Center,Machine Learning,4
+101,174,250,11/25/2024,Completed,6,03/20/2025,Self-signup,Data Visualization,4
+102,436,923,04/12/2024,Active,7,06/27/2024,Faculty Referral,Finance,3
+103,531,920,11/02/2024,Active,1,02/02/2025,Career Center,SQL,3
+104,506,529,03/14/2025,Declined,0,,Alumni Invite,Finance,1
+105,945,414,05/09/2025,Active,7,07/11/2025,Career Center,Machine Learning,4
+106,95,323,03/16/2025,Pending,0,,Career Center,Marketing,2
+107,595,524,05/27/2024,Completed,7,07/27/2024,Event Sign-up,Finance,4
+108,819,886,11/13/2024,Active,7,02/11/2025,Alumni Invite,Python,3
+109,521,907,03/14/2024,Completed,12,05/08/2024,Self-signup,Data Visualization,4
+110,472,45,08/07/2025,Active,1,09/05/2025,Event Sign-up,SQL,3
+111,271,460,07/07/2025,Completed,5,11/04/2025,Self-signup,Data Visualization,5
+112,401,768,09/17/2025,Pending,0,,Alumni Invite,Machine Learning,2
+113,958,759,02/01/2024,Completed,7,03/28/2024,Faculty Referral,Machine Learning,4
+114,331,922,07/26/2025,Active,5,09/02/2025,Self-signup,Education Technology,3
+115,485,840,09/10/2025,Active,1,12/13/2025,Self-signup,Data Visualization,3
+116,226,422,01/27/2025,Declined,0,,Alumni Invite,Cloud Computing,2
+117,241,177,02/20/2024,Active,6,04/16/2024,Event Sign-up,Business Analysis,3
+118,130,366,01/10/2024,Completed,5,04/06/2024,Event Sign-up,Finance,5
+119,936,458,04/20/2025,Completed,5,06/27/2025,Self-signup,SQL,5
+120,411,490,02/11/2025,Active,5,02/23/2025,Career Center,Networking,4
+121,609,794,03/20/2024,Active,2,06/28/2024,Event Sign-up,Finance,3
+122,701,177,01/26/2025,Active,5,03/16/2025,Self-signup,Machine Learning,3
+123,111,44,01/07/2025,Pending,0,,Self-signup,Business Analysis,2
+124,342,287,09/01/2025,Declined,0,,Alumni Invite,Data Visualization,2
+125,563,141,08/31/2025,Completed,10,12/23/2025,Self-signup,Machine Learning,4
+126,593,492,02/09/2025,Active,8,02/23/2025,Event Sign-up,Data Visualization,3
+127,605,431,06/29/2024,Completed,9,10/24/2024,Career Center,Finance,4
+128,159,781,08/16/2025,Active,8,11/13/2025,Career Center,Finance,4
+129,285,808,04/01/2024,Pending,0,,Self-signup,Business Analysis,2
+130,932,273,03/05/2024,Pending,0,,Self-signup,Business Analysis,3
+131,329,509,09/19/2024,Active,1,11/28/2024,Faculty Referral,Nursing Care,3
+132,695,840,09/05/2024,Completed,11,12/11/2024,Event Sign-up,Machine Learning,5
+133,416,152,04/24/2025,Completed,7,06/15/2025,Event Sign-up,Python,5
+134,222,989,05/19/2024,Completed,11,07/24/2024,Event Sign-up,SQL,5
+135,854,90,04/05/2024,Active,6,06/25/2024,Career Center,Data Visualization,4
+136,414,423,06/30/2025,Active,8,07/10/2025,Alumni Invite,Marketing,4
+137,981,196,07/24/2025,Declined,0,,Self-signup,Machine Learning,2
+138,933,239,04/13/2024,Declined,0,,Career Center,Finance,1
+139,469,935,05/16/2025,Completed,3,05/31/2025,Faculty Referral,Cloud Computing,5
+140,33,174,09/25/2025,Active,2,01/07/2026,Event Sign-up,Data Visualization,4
+141,836,942,08/05/2025,Completed,11,09/12/2025,Career Center,Data Visualization,4
+142,356,968,06/07/2024,Declined,0,,Career Center,Python,2
+143,401,930,01/07/2025,Pending,0,,Event Sign-up,Marketing,3
+144,930,830,05/28/2025,Completed,9,08/18/2025,Alumni Invite,Python,5
+145,102,322,01/12/2025,Active,8,01/22/2025,Self-signup,Business Analysis,4
+146,126,408,07/24/2024,Active,4,10/14/2024,Career Center,Education Technology,3
+147,544,277,08/27/2025,Active,2,10/31/2025,Self-signup,Marketing,4
+148,579,570,09/06/2025,Active,6,11/20/2025,Faculty Referral,SQL,4
+149,569,127,10/02/2024,Completed,4,01/21/2025,Self-signup,Machine Learning,5
+150,217,341,05/18/2024,Completed,5,06/25/2024,Event Sign-up,Business Analysis,4
+151,671,489,12/12/2024,Active,5,02/04/2025,Self-signup,Python,3
+152,766,887,01/18/2025,Declined,0,,Event Sign-up,Education Technology,2
+153,539,393,06/12/2024,Active,7,08/31/2024,Alumni Invite,Education Technology,3
+154,291,565,02/15/2024,Active,7,05/24/2024,Career Center,Marketing,3
+155,274,205,06/04/2025,Completed,3,07/14/2025,Faculty Referral,Education Technology,5
+156,861,524,11/23/2024,Active,3,01/13/2025,Event Sign-up,Data Visualization,3
+157,288,455,06/07/2024,Active,7,08/22/2024,Event Sign-up,SQL,3
+158,285,129,01/28/2024,Pending,0,,Self-signup,Networking,2
+159,981,257,07/23/2025,Active,4,09/26/2025,Alumni Invite,Networking,4
+160,30,744,11/02/2024,Active,2,12/02/2024,Faculty Referral,Data Visualization,4
+161,403,563,08/31/2025,Completed,7,09/18/2025,Alumni Invite,Project Management,4
+162,384,623,03/13/2024,Pending,0,,Career Center,Project Management,3
+163,181,596,04/22/2025,Completed,7,05/15/2025,Career Center,SQL,5
+164,713,578,02/21/2024,Pending,0,,Alumni Invite,Education Technology,3
+165,685,451,07/07/2025,Active,6,10/18/2025,Self-signup,Python,3
+166,450,468,09/08/2025,Active,5,10/29/2025,Career Center,Python,3
+167,964,498,01/07/2024,Active,1,04/13/2024,Self-signup,Networking,3
+168,444,909,10/22/2024,Pending,0,,Alumni Invite,Cloud Computing,2
+169,692,50,04/28/2025,Declined,0,,Alumni Invite,Nursing Care,1
+170,106,668,11/14/2024,Active,1,03/06/2025,Self-signup,Data Visualization,3
+171,207,667,08/20/2024,Completed,10,08/30/2024,Self-signup,Business Analysis,5
+172,649,301,08/30/2025,Completed,3,09/11/2025,Faculty Referral,SQL,5
+173,399,189,09/26/2025,Active,4,10/03/2025,Career Center,Finance,4
+174,433,209,01/09/2024,Active,7,03/26/2024,Career Center,Marketing,4
+175,770,261,08/02/2025,Active,1,10/26/2025,Career Center,Machine Learning,3
+176,3,646,01/31/2024,Active,3,04/18/2024,Alumni Invite,Data Visualization,4
+177,750,143,04/30/2024,Pending,0,,Event Sign-up,Python,2
+178,845,911,01/04/2025,Declined,0,,Event Sign-up,Data Visualization,2
+179,654,87,03/04/2025,Declined,0,,Career Center,Cloud Computing,1
+180,621,91,08/26/2024,Active,8,09/30/2024,Career Center,Cloud Computing,4
+181,428,883,01/01/2025,Completed,11,04/01/2025,Self-signup,SQL,5
+182,730,374,07/07/2025,Pending,0,,Self-signup,Education Technology,3
+183,502,735,12/05/2024,Completed,7,02/06/2025,Faculty Referral,SQL,4
+184,557,925,02/06/2024,Active,5,03/27/2024,Alumni Invite,Nursing Care,3
+185,943,106,05/10/2025,Active,7,08/29/2025,Career Center,Machine Learning,4
+186,260,369,04/06/2024,Active,6,07/28/2024,Faculty Referral,Python,4
+187,505,418,04/17/2024,Active,4,05/04/2024,Career Center,Data Visualization,3
+188,120,494,05/23/2025,Pending,0,,Career Center,Data Visualization,3
+189,176,758,04/01/2024,Active,3,06/04/2024,Event Sign-up,SQL,4
+190,962,335,12/26/2024,Completed,9,01/22/2025,Alumni Invite,SQL,5
+191,440,484,08/07/2024,Active,8,09/12/2024,Self-signup,SQL,4
+192,558,999,06/12/2024,Completed,3,10/04/2024,Faculty Referral,Networking,4
+193,736,927,04/16/2025,Pending,0,,Self-signup,Marketing,2
+194,772,448,08/23/2024,Completed,4,10/29/2024,Event Sign-up,Machine Learning,5
+195,884,674,12/30/2024,Active,5,03/12/2025,Self-signup,SQL,3
+196,554,711,05/10/2024,Completed,10,05/22/2024,Event Sign-up,Data Visualization,4
+197,993,9,05/16/2025,Pending,0,,Career Center,Cloud Computing,3
+198,609,464,12/12/2024,Active,1,04/11/2025,Event Sign-up,Machine Learning,4
+199,220,815,01/19/2024,Pending,0,,Self-signup,Nursing Care,3
+200,882,592,10/14/2024,Active,6,11/24/2024,Faculty Referral,Business Analysis,4
+201,150,472,06/14/2025,Active,6,08/05/2025,Self-signup,Business Analysis,4
+202,829,106,07/28/2024,Active,4,10/14/2024,Self-signup,Python,3
+203,122,267,04/24/2024,Active,2,06/07/2024,Self-signup,Project Management,3
+204,211,918,07/17/2025,Completed,3,10/04/2025,Self-signup,Finance,5
+205,865,66,07/29/2024,Active,6,08/19/2024,Self-signup,Business Analysis,4
+206,441,1000,10/15/2024,Completed,11,12/18/2024,Event Sign-up,Project Management,5
+207,926,125,06/30/2025,Active,7,08/04/2025,Career Center,Cloud Computing,3
+208,737,472,03/03/2025,Active,2,06/20/2025,Faculty Referral,Networking,4
+209,931,31,02/24/2024,Active,8,06/22/2024,Faculty Referral,Python,3
+210,308,34,06/15/2024,Pending,0,,Event Sign-up,Data Visualization,3
+211,81,735,03/08/2025,Declined,0,,Career Center,Business Analysis,2
+212,216,173,02/04/2025,Completed,6,04/05/2025,Faculty Referral,Machine Learning,4
+213,877,150,07/04/2025,Completed,4,09/02/2025,Career Center,Networking,5
+214,599,927,06/30/2025,Active,3,09/23/2025,Career Center,Python,4
+215,182,670,01/25/2024,Active,5,04/02/2024,Event Sign-up,Machine Learning,4
+216,76,811,02/19/2025,Completed,4,03/16/2025,Faculty Referral,Networking,5
+217,309,116,06/03/2024,Pending,0,,Faculty Referral,Machine Learning,2
+218,75,4,04/25/2024,Pending,0,,Event Sign-up,Nursing Care,2
+219,346,499,07/26/2025,Declined,0,,Career Center,Marketing,2
+220,273,573,05/01/2025,Pending,0,,Career Center,Python,2
+221,547,926,06/04/2025,Completed,9,07/27/2025,Faculty Referral,Data Visualization,5
+222,243,802,02/03/2025,Active,3,02/12/2025,Alumni Invite,Project Management,3
+223,588,157,03/10/2025,Active,8,04/02/2025,Faculty Referral,Python,3
+224,209,843,10/28/2024,Pending,0,,Alumni Invite,Finance,2
+225,19,788,05/14/2024,Active,4,06/02/2024,Alumni Invite,Data Visualization,3
+226,657,756,03/31/2025,Declined,0,,Faculty Referral,Business Analysis,2
+227,765,526,08/03/2025,Active,3,10/29/2025,Alumni Invite,Machine Learning,3
+228,271,959,07/07/2025,Active,6,10/17/2025,Self-signup,Business Analysis,3
+229,909,874,08/28/2025,Pending,0,,Self-signup,Cloud Computing,3
+230,165,860,04/11/2024,Completed,9,06/24/2024,Career Center,Data Visualization,5
+231,895,988,02/06/2024,Active,8,04/19/2024,Self-signup,Nursing Care,3
+232,112,108,09/22/2024,Active,7,12/05/2024,Career Center,Cloud Computing,3
+233,695,544,10/30/2024,Declined,0,,Self-signup,Business Analysis,2
+234,830,302,02/20/2025,Completed,10,05/23/2025,Self-signup,SQL,5
+235,774,532,05/31/2025,Completed,3,08/09/2025,Career Center,Project Management,4
+236,89,64,04/11/2024,Declined,0,,Career Center,SQL,2
+237,732,688,07/17/2024,Active,4,10/26/2024,Faculty Referral,Data Visualization,4
+238,731,347,09/14/2024,Completed,7,11/03/2024,Career Center,Cloud Computing,5
+239,99,51,05/10/2024,Active,4,05/30/2024,Alumni Invite,SQL,3
+240,384,442,12/15/2024,Declined,0,,Career Center,Nursing Care,1
+241,801,80,11/09/2024,Pending,0,,Alumni Invite,Machine Learning,3
+242,175,395,02/02/2025,Completed,6,02/25/2025,Career Center,SQL,4
+243,683,639,08/03/2024,Active,5,11/21/2024,Career Center,Business Analysis,4
+244,550,542,01/16/2024,Declined,0,,Alumni Invite,Project Management,1
+245,803,933,04/10/2024,Active,1,05/31/2024,Alumni Invite,Marketing,4
+246,223,857,09/25/2025,Completed,5,12/28/2025,Faculty Referral,Marketing,4
+247,891,137,08/23/2025,Completed,11,09/25/2025,Self-signup,Machine Learning,4
+248,753,801,07/05/2025,Active,3,08/11/2025,Career Center,Networking,4
+249,784,475,01/24/2024,Active,5,04/29/2024,Career Center,Python,4
+250,63,674,05/02/2024,Completed,12,07/21/2024,Self-signup,Cloud Computing,5
+251,544,798,10/09/2024,Active,5,01/27/2025,Career Center,Project Management,4
+252,694,676,02/29/2024,Pending,0,,Career Center,Machine Learning,3
+253,473,577,11/03/2024,Active,8,01/16/2025,Career Center,Machine Learning,4
+254,825,713,09/12/2024,Active,5,10/20/2024,Career Center,Machine Learning,4
+255,592,191,04/11/2025,Completed,8,04/25/2025,Faculty Referral,Python,4
+256,26,37,12/08/2024,Pending,0,,Event Sign-up,Education Technology,3
+257,571,83,01/17/2025,Pending,0,,Self-signup,Marketing,2
+258,212,275,08/05/2025,Completed,6,09/15/2025,Self-signup,Machine Learning,5
+259,340,228,08/18/2024,Active,5,09/03/2024,Faculty Referral,Machine Learning,4
+260,419,319,04/13/2024,Active,2,04/23/2024,Self-signup,Education Technology,4
+261,195,554,08/16/2025,Completed,4,08/23/2025,Faculty Referral,Finance,5
+262,46,6,11/28/2024,Pending,0,,Self-signup,Machine Learning,3
+263,654,410,12/24/2024,Pending,0,,Self-signup,Python,2
+264,928,639,07/05/2024,Pending,0,,Alumni Invite,Networking,2
+265,926,412,03/31/2025,Active,5,06/27/2025,Faculty Referral,Python,4
+266,267,195,03/25/2025,Active,4,07/12/2025,Event Sign-up,Data Visualization,4
+267,271,181,06/10/2025,Pending,0,,Self-signup,Machine Learning,3
+268,853,738,09/17/2025,Completed,10,11/13/2025,Self-signup,Cloud Computing,4
+269,228,148,09/08/2025,Active,4,11/19/2025,Career Center,Project Management,3
+270,709,712,01/01/2025,Completed,4,04/04/2025,Faculty Referral,Finance,5
+271,569,854,05/26/2024,Completed,9,09/13/2024,Self-signup,Education Technology,5
+272,208,979,08/23/2024,Pending,0,,Career Center,Project Management,2
+273,210,919,07/08/2024,Completed,9,10/12/2024,Self-signup,Machine Learning,5
+274,937,178,07/13/2025,Completed,5,09/12/2025,Faculty Referral,Python,4
+275,468,731,05/29/2024,Active,3,06/15/2024,Self-signup,Nursing Care,3
+276,533,20,08/15/2025,Pending,0,,Event Sign-up,Data Visualization,2
+277,731,927,11/13/2024,Active,3,02/17/2025,Event Sign-up,Python,3
+278,556,78,11/25/2024,Completed,12,02/18/2025,Faculty Referral,Python,5
+279,531,991,06/11/2025,Declined,0,,Faculty Referral,Project Management,2
+280,707,537,10/31/2024,Active,1,02/21/2025,Event Sign-up,Project Management,4
+281,59,223,11/07/2024,Completed,8,01/26/2025,Self-signup,SQL,4
+282,747,320,09/30/2024,Completed,11,11/29/2024,Event Sign-up,Networking,4
+283,158,394,03/18/2025,Pending,0,,Self-signup,Networking,3
+284,709,617,02/13/2024,Active,7,03/02/2024,Career Center,Networking,4
+285,720,504,11/18/2024,Active,4,01/09/2025,Event Sign-up,Nursing Care,4
+286,904,198,05/05/2024,Pending,0,,Event Sign-up,SQL,3
+287,469,860,03/29/2024,Pending,0,,Self-signup,Machine Learning,2
+288,229,335,08/17/2025,Pending,0,,Faculty Referral,Project Management,2
+289,701,518,01/16/2024,Active,2,04/28/2024,Self-signup,Project Management,4
+290,54,982,05/09/2025,Active,5,07/17/2025,Self-signup,Finance,3
+291,125,891,04/25/2024,Active,4,07/17/2024,Career Center,SQL,3
+292,555,881,09/30/2024,Completed,8,11/04/2024,Faculty Referral,Data Visualization,4
+293,258,793,07/03/2025,Active,8,09/27/2025,Career Center,Education Technology,3
+294,885,24,01/25/2025,Active,2,03/06/2025,Career Center,Business Analysis,3
+295,354,648,12/12/2024,Active,2,01/08/2025,Self-signup,Data Visualization,3
+296,852,420,06/26/2025,Pending,0,,Faculty Referral,Nursing Care,3
+297,865,308,03/07/2025,Completed,8,05/23/2025,Career Center,Education Technology,4
+298,663,618,06/25/2024,Active,7,08/20/2024,Career Center,Data Visualization,4
+299,848,834,04/17/2024,Pending,0,,Career Center,Cloud Computing,2
+300,203,704,02/06/2024,Completed,4,05/06/2024,Alumni Invite,Data Visualization,5
+301,18,430,05/03/2024,Active,6,07/31/2024,Self-signup,Business Analysis,3
+302,802,174,11/20/2024,Active,8,03/11/2025,Alumni Invite,Finance,3
+303,651,677,09/12/2025,Active,1,12/18/2025,Career Center,SQL,3
+304,571,357,05/06/2025,Completed,6,07/07/2025,Alumni Invite,Python,4
+305,677,47,01/05/2024,Active,8,05/04/2024,Self-signup,Cloud Computing,4
+306,399,737,02/28/2024,Active,4,05/18/2024,Alumni Invite,Machine Learning,3
+307,87,851,09/14/2025,Active,2,12/25/2025,Self-signup,Python,3
+308,503,846,07/25/2024,Active,6,09/15/2024,Self-signup,Data Visualization,4
+309,298,3,02/29/2024,Active,4,03/22/2024,Self-signup,Business Analysis,4
+310,703,716,10/07/2024,Pending,0,,Career Center,Nursing Care,3
+311,155,168,09/26/2025,Active,8,01/17/2026,Career Center,SQL,3
+312,336,225,02/19/2024,Pending,0,,Career Center,Python,3
+313,930,777,01/31/2025,Active,6,05/26/2025,Alumni Invite,Project Management,3
+314,761,187,02/15/2024,Completed,9,02/27/2024,Self-signup,SQL,5
+315,639,94,06/28/2025,Active,6,08/21/2025,Event Sign-up,Project Management,4
+316,197,461,09/16/2025,Pending,0,,Career Center,Education Technology,2
+317,990,427,08/10/2025,Active,7,10/17/2025,Event Sign-up,SQL,4
+318,834,349,01/17/2024,Pending,0,,Faculty Referral,Project Management,2
+319,225,635,11/27/2024,Completed,7,01/24/2025,Career Center,Finance,4
+320,754,16,04/22/2025,Active,1,06/14/2025,Faculty Referral,Cloud Computing,3
+321,956,384,06/03/2025,Active,8,07/07/2025,Self-signup,Project Management,3
+322,597,86,03/08/2025,Pending,0,,Faculty Referral,Nursing Care,3
+323,643,502,01/12/2024,Active,7,01/21/2024,Faculty Referral,Finance,4
+324,797,636,12/20/2024,Declined,0,,Faculty Referral,Cloud Computing,2
+325,802,826,08/23/2025,Pending,0,,Career Center,Project Management,2
+326,571,334,01/24/2024,Pending,0,,Self-signup,Python,2
+327,571,920,12/15/2024,Completed,5,02/06/2025,Self-signup,Python,5
+328,524,732,03/30/2024,Completed,4,04/27/2024,Event Sign-up,Business Analysis,4
+329,771,389,04/17/2025,Active,6,06/24/2025,Alumni Invite,SQL,4
+330,922,900,05/14/2025,Active,5,07/24/2025,Career Center,Cloud Computing,3
+331,375,771,08/18/2024,Active,7,11/26/2024,Event Sign-up,Data Visualization,3
+332,291,141,08/11/2024,Active,3,09/17/2024,Self-signup,Finance,4
+333,836,225,09/26/2025,Completed,11,12/11/2025,Self-signup,SQL,5
+334,11,300,02/24/2025,Active,2,03/04/2025,Faculty Referral,Business Analysis,4
+335,867,274,07/13/2025,Declined,0,,Career Center,Machine Learning,1
+336,149,916,04/11/2025,Pending,0,,Event Sign-up,Cloud Computing,2
+337,913,576,02/12/2025,Completed,12,03/09/2025,Career Center,Business Analysis,4
+338,47,414,06/07/2025,Active,4,09/17/2025,Career Center,Python,4
+339,102,832,01/25/2025,Active,6,02/03/2025,Event Sign-up,Education Technology,3
+340,763,826,07/28/2024,Active,2,11/04/2024,Event Sign-up,Machine Learning,4
+341,802,142,07/27/2025,Declined,0,,Career Center,Python,1
+342,504,146,05/17/2024,Active,1,07/03/2024,Self-signup,Python,3
+343,71,750,11/28/2024,Completed,5,12/07/2024,Faculty Referral,SQL,4
+344,209,324,07/30/2025,Active,6,08/18/2025,Event Sign-up,Machine Learning,4
+345,685,807,05/30/2025,Completed,10,09/01/2025,Career Center,Python,5
+346,541,397,04/30/2024,Active,2,07/15/2024,Career Center,Business Analysis,3
+347,863,485,09/17/2025,Completed,4,11/28/2025,Self-signup,Education Technology,5
+348,88,345,01/28/2024,Declined,0,,Self-signup,Finance,2
+349,368,797,06/27/2025,Active,8,07/23/2025,Self-signup,Data Visualization,3
+350,714,349,04/16/2025,Completed,12,07/09/2025,Event Sign-up,Python,4
+351,613,5,04/15/2025,Active,5,05/05/2025,Self-signup,Data Visualization,4
+352,559,325,03/12/2025,Completed,5,05/23/2025,Event Sign-up,Marketing,5
+353,506,740,05/03/2024,Pending,0,,Event Sign-up,Python,3
+354,648,995,07/04/2025,Active,2,08/06/2025,Event Sign-up,Business Analysis,3
+355,266,210,12/26/2024,Completed,7,02/26/2025,Self-signup,Project Management,5
+356,499,746,05/17/2024,Pending,0,,Career Center,Networking,2
+357,10,216,03/17/2025,Active,8,06/08/2025,Self-signup,Cloud Computing,3
+358,639,808,01/29/2025,Pending,0,,Alumni Invite,Marketing,2
+359,930,881,03/12/2024,Pending,0,,Career Center,Data Visualization,2
+360,496,780,09/12/2025,Completed,8,11/06/2025,Faculty Referral,Cloud Computing,5
+361,614,257,05/24/2025,Active,2,08/16/2025,Career Center,SQL,3
+362,179,81,02/22/2024,Active,8,05/19/2024,Career Center,Education Technology,3
+363,403,454,08/25/2025,Active,3,11/29/2025,Career Center,Python,3
+364,545,734,09/11/2025,Active,6,11/04/2025,Alumni Invite,SQL,4
+365,843,177,09/13/2024,Completed,5,12/05/2024,Career Center,Data Visualization,5
+366,757,432,04/19/2024,Declined,0,,Alumni Invite,Business Analysis,1
+367,443,678,11/27/2024,Active,4,12/19/2024,Event Sign-up,Python,4
+368,609,863,10/06/2024,Declined,0,,Faculty Referral,SQL,1
+369,569,467,05/15/2024,Pending,0,,Alumni Invite,Data Visualization,3
+370,640,330,11/12/2024,Active,1,11/24/2024,Faculty Referral,Finance,3
+371,487,706,10/07/2024,Completed,11,01/22/2025,Career Center,Python,5
+372,44,106,09/21/2025,Pending,0,,Career Center,SQL,2
+373,628,681,06/05/2025,Completed,6,07/25/2025,Self-signup,Marketing,5
+374,643,502,12/31/2024,Active,8,03/07/2025,Self-signup,SQL,3
+375,492,713,06/03/2025,Active,3,06/13/2025,Event Sign-up,Machine Learning,4
+376,679,560,07/02/2025,Pending,0,,Self-signup,Networking,2
+377,468,509,09/05/2024,Completed,7,09/21/2024,Faculty Referral,Cloud Computing,5
+378,250,543,03/25/2024,Completed,4,04/03/2024,Faculty Referral,Education Technology,4
+379,342,887,04/03/2024,Declined,0,,Career Center,Nursing Care,1
+380,613,729,01/09/2025,Active,4,05/03/2025,Self-signup,Python,3
+381,92,882,05/18/2024,Completed,9,09/15/2024,Self-signup,SQL,5
+382,735,604,11/06/2024,Completed,4,01/03/2025,Faculty Referral,Networking,4
+383,941,886,08/24/2024,Pending,0,,Career Center,Education Technology,3
+384,957,357,04/13/2024,Pending,0,,Alumni Invite,Data Visualization,3
+385,177,123,11/15/2024,Active,1,12/07/2024,Alumni Invite,SQL,4
+386,962,4,09/19/2025,Completed,11,01/12/2026,Self-signup,Business Analysis,5
+387,444,223,05/31/2025,Active,3,08/04/2025,Event Sign-up,Business Analysis,3
+388,598,942,05/13/2025,Completed,8,07/02/2025,Career Center,Python,5
+389,482,202,04/11/2024,Active,1,05/27/2024,Faculty Referral,Cloud Computing,4
+390,686,600,08/19/2025,Pending,0,,Faculty Referral,Business Analysis,2
+391,604,786,01/01/2025,Completed,11,03/30/2025,Alumni Invite,Marketing,4
+392,948,943,08/25/2025,Completed,9,10/07/2025,Faculty Referral,SQL,4
+393,544,236,05/28/2024,Completed,5,08/29/2024,Faculty Referral,Networking,5
+394,446,567,04/16/2024,Pending,0,,Event Sign-up,Project Management,3
+395,525,401,01/21/2025,Pending,0,,Career Center,Cloud Computing,3
+396,170,183,02/25/2024,Active,3,05/10/2024,Self-signup,SQL,3
+397,882,808,02/01/2025,Pending,0,,Faculty Referral,Nursing Care,2
+398,552,535,06/26/2024,Completed,7,08/23/2024,Faculty Referral,SQL,4
+399,624,756,01/08/2024,Active,1,02/02/2024,Event Sign-up,Python,3
+400,554,537,11/12/2024,Completed,5,11/20/2024,Self-signup,Networking,5
+401,340,687,07/22/2025,Active,3,10/20/2025,Alumni Invite,Project Management,4
+402,845,298,02/18/2024,Pending,0,,Career Center,Business Analysis,2
+403,714,898,02/11/2025,Completed,12,02/26/2025,Self-signup,Cloud Computing,4
+404,616,118,03/08/2024,Completed,7,04/17/2024,Faculty Referral,Machine Learning,5
+405,662,68,02/08/2024,Pending,0,,Career Center,Cloud Computing,2
+406,976,614,06/26/2025,Pending,0,,Self-signup,SQL,3
+407,766,804,02/17/2024,Completed,11,03/23/2024,Career Center,Cloud Computing,5
+408,878,743,03/03/2024,Active,7,05/14/2024,Event Sign-up,Project Management,4
+409,157,896,01/26/2024,Active,2,02/03/2024,Event Sign-up,SQL,3
+410,337,450,11/15/2024,Completed,9,02/08/2025,Career Center,Python,4
+411,565,855,03/24/2025,Pending,0,,Career Center,SQL,3
+412,550,111,09/28/2025,Completed,12,12/22/2025,Career Center,Machine Learning,4
+413,638,506,06/17/2024,Active,6,09/14/2024,Career Center,Machine Learning,4
+414,128,224,03/24/2025,Completed,11,04/06/2025,Career Center,Education Technology,4
+415,960,307,03/22/2025,Active,6,06/11/2025,Alumni Invite,Data Visualization,3
+416,886,203,11/26/2024,Pending,0,,Self-signup,Machine Learning,3
+417,23,244,04/05/2024,Active,2,05/07/2024,Event Sign-up,Nursing Care,3
+418,405,287,02/22/2025,Completed,3,03/21/2025,Self-signup,Finance,5
+419,171,532,10/26/2024,Active,4,01/16/2025,Faculty Referral,Education Technology,4
+420,414,133,06/17/2024,Active,4,08/19/2024,Career Center,SQL,4
+421,841,314,09/14/2024,Active,3,01/03/2025,Self-signup,Python,3
+422,11,397,05/07/2025,Active,8,06/21/2025,Career Center,Marketing,3
+423,406,582,01/27/2025,Active,6,03/08/2025,Faculty Referral,SQL,4
+424,786,483,11/06/2024,Active,4,12/12/2024,Self-signup,Data Visualization,4
+425,736,233,03/12/2025,Active,6,05/27/2025,Self-signup,Python,3
+426,374,692,09/09/2024,Active,3,09/30/2024,Self-signup,Finance,4
+427,943,637,04/05/2025,Completed,7,08/02/2025,Faculty Referral,Finance,5
+428,326,116,08/12/2025,Pending,0,,Self-signup,Education Technology,3
+429,165,92,06/02/2025,Active,5,08/03/2025,Event Sign-up,Project Management,3
+430,477,458,06/25/2024,Declined,0,,Alumni Invite,Business Analysis,2
+431,326,122,01/24/2025,Completed,11,03/31/2025,Event Sign-up,Machine Learning,5
+432,640,813,05/06/2025,Completed,10,06/10/2025,Faculty Referral,Machine Learning,5
+433,355,784,08/23/2024,Completed,4,09/16/2024,Faculty Referral,Python,4
+434,519,425,06/24/2025,Pending,0,,Faculty Referral,Finance,3
+435,283,473,02/23/2024,Completed,4,03/10/2024,Self-signup,Finance,5
+436,554,829,12/28/2024,Completed,4,02/16/2025,Alumni Invite,Project Management,5
+437,734,655,08/25/2024,Completed,12,11/26/2024,Faculty Referral,Python,4
+438,431,343,05/13/2024,Active,6,08/29/2024,Self-signup,Machine Learning,3
+439,658,503,03/15/2024,Active,5,06/21/2024,Self-signup,SQL,4
+440,541,527,02/16/2025,Completed,4,05/22/2025,Faculty Referral,Marketing,5
+441,373,624,12/12/2024,Completed,6,03/10/2025,Career Center,Data Visualization,5
+442,789,636,08/02/2024,Active,5,11/12/2024,Career Center,Python,3
+443,809,164,06/08/2024,Completed,12,09/26/2024,Self-signup,Python,5
+444,993,548,08/31/2024,Active,5,11/17/2024,Self-signup,Data Visualization,3
+445,201,892,03/09/2024,Active,1,05/04/2024,Self-signup,Machine Learning,4
+446,306,93,12/03/2024,Active,7,01/16/2025,Faculty Referral,SQL,4
+447,46,717,05/18/2025,Completed,11,09/07/2025,Faculty Referral,Machine Learning,4
+448,706,905,01/17/2024,Declined,0,,Self-signup,Project Management,2
+449,679,797,02/19/2025,Declined,0,,Self-signup,Cloud Computing,1
+450,168,612,09/20/2025,Declined,0,,Self-signup,Python,1
+451,612,526,09/06/2025,Active,1,10/27/2025,Faculty Referral,Nursing Care,3
+452,292,793,05/19/2025,Completed,11,08/27/2025,Faculty Referral,Python,5
+453,669,450,09/30/2024,Completed,7,10/14/2024,Career Center,Data Visualization,5
+454,776,371,04/18/2024,Completed,3,06/02/2024,Alumni Invite,Cloud Computing,5
+455,427,745,11/04/2024,Pending,0,,Self-signup,Business Analysis,3
+456,589,835,02/22/2025,Completed,5,03/27/2025,Faculty Referral,Finance,5
+457,793,708,04/04/2025,Declined,0,,Self-signup,Project Management,2
+458,824,315,09/02/2024,Active,1,11/23/2024,Alumni Invite,Marketing,3
+459,866,129,08/03/2024,Declined,0,,Faculty Referral,Project Management,2
+460,390,876,06/21/2024,Active,5,09/12/2024,Faculty Referral,Machine Learning,4
+461,722,163,07/14/2024,Pending,0,,Self-signup,Machine Learning,2
+462,562,115,01/24/2024,Active,4,03/28/2024,Self-signup,Nursing Care,3
+463,152,4,03/20/2024,Declined,0,,Event Sign-up,Python,1
+464,121,36,11/28/2024,Pending,0,,Event Sign-up,Nursing Care,2
+465,495,800,09/29/2025,Active,1,10/25/2025,Event Sign-up,Machine Learning,4
+466,26,792,03/27/2024,Active,6,07/21/2024,Self-signup,SQL,4
+467,398,481,04/16/2024,Declined,0,,Event Sign-up,Python,2
+468,821,919,02/19/2024,Active,2,03/30/2024,Self-signup,Business Analysis,4
+469,381,65,06/02/2024,Active,7,07/21/2024,Career Center,Data Visualization,3
+470,607,983,06/25/2024,Active,8,07/21/2024,Faculty Referral,Networking,4
+471,545,709,01/26/2024,Completed,5,04/08/2024,Faculty Referral,Business Analysis,4
+472,153,983,06/28/2024,Completed,4,07/26/2024,Self-signup,Cloud Computing,5
+473,114,445,12/26/2024,Completed,10,04/02/2025,Faculty Referral,Finance,4
+474,943,349,03/25/2024,Completed,6,05/01/2024,Alumni Invite,Finance,4
+475,364,482,09/20/2024,Active,7,10/31/2024,Self-signup,Networking,4
+476,705,986,02/20/2025,Completed,9,06/08/2025,Event Sign-up,Python,4
+477,453,44,04/01/2025,Completed,6,07/19/2025,Faculty Referral,Data Visualization,5
+478,633,720,11/19/2024,Active,6,02/13/2025,Self-signup,Project Management,4
+479,9,137,04/30/2024,Active,1,08/02/2024,Self-signup,Data Visualization,4
+480,585,780,07/10/2024,Active,5,08/17/2024,Career Center,Cloud Computing,4
+481,43,366,08/05/2025,Active,2,09/19/2025,Career Center,Data Visualization,3
+482,186,349,01/04/2025,Pending,0,,Career Center,Project Management,2
+483,501,456,06/03/2024,Active,6,07/02/2024,Faculty Referral,Python,3
+484,795,670,04/14/2024,Active,8,07/26/2024,Event Sign-up,Networking,3
+485,55,955,04/18/2025,Active,3,07/31/2025,Faculty Referral,SQL,3
+486,319,145,08/13/2025,Pending,0,,Self-signup,Finance,3
+487,341,154,05/11/2025,Pending,0,,Self-signup,Business Analysis,2
+488,144,363,09/13/2024,Pending,0,,Self-signup,Networking,3
+489,880,477,06/10/2024,Active,4,07/31/2024,Alumni Invite,Education Technology,3
+490,647,799,10/14/2024,Active,3,12/01/2024,Alumni Invite,Machine Learning,4
+491,728,572,07/18/2025,Completed,3,08/19/2025,Faculty Referral,Python,4
+492,752,523,03/01/2025,Declined,0,,Self-signup,Project Management,1
+493,88,509,12/24/2024,Active,8,02/01/2025,Self-signup,Project Management,4
+494,696,132,08/14/2024,Active,5,10/16/2024,Career Center,SQL,3
+495,7,762,11/08/2024,Active,3,01/11/2025,Alumni Invite,SQL,4
+496,244,618,03/10/2024,Pending,0,,Career Center,Cloud Computing,3
+497,249,995,08/14/2024,Completed,10,10/01/2024,Self-signup,Cloud Computing,5
+498,777,992,09/26/2024,Active,7,11/21/2024,Alumni Invite,Education Technology,3
+499,797,4,12/12/2024,Active,2,12/29/2024,Event Sign-up,SQL,3
+500,339,311,05/02/2025,Pending,0,,Alumni Invite,SQL,3
+501,205,507,01/20/2025,Pending,0,,Alumni Invite,Cloud Computing,2
+502,264,447,08/19/2024,Completed,6,09/23/2024,Career Center,SQL,4
+503,213,780,01/22/2025,Completed,9,05/17/2025,Event Sign-up,Machine Learning,4
+504,538,383,11/14/2024,Completed,9,02/10/2025,Faculty Referral,Machine Learning,5
+505,511,368,06/03/2025,Active,5,06/17/2025,Career Center,Data Visualization,3
+506,951,372,06/02/2025,Active,5,09/28/2025,Event Sign-up,SQL,3
+507,394,415,07/05/2024,Pending,0,,Self-signup,Machine Learning,3
+508,743,978,04/27/2024,Declined,0,,Faculty Referral,Machine Learning,1
+509,4,405,03/20/2025,Active,5,05/11/2025,Faculty Referral,Machine Learning,4
+510,339,461,04/23/2025,Pending,0,,Faculty Referral,Python,3
+511,422,603,02/16/2025,Active,6,05/25/2025,Event Sign-up,Nursing Care,4
+512,566,626,09/15/2024,Active,8,10/17/2024,Career Center,Networking,3
+513,951,967,06/01/2024,Active,4,09/15/2024,Self-signup,Business Analysis,3
+514,306,551,11/20/2024,Active,7,01/23/2025,Event Sign-up,Cloud Computing,3
+515,982,97,08/19/2024,Completed,10,11/10/2024,Self-signup,Networking,4
+516,516,438,01/10/2025,Completed,7,01/22/2025,Career Center,SQL,4
+517,243,617,02/20/2024,Active,7,03/04/2024,Self-signup,Python,3
+518,83,756,04/27/2024,Completed,5,05/30/2024,Event Sign-up,Marketing,4
+519,93,353,08/25/2025,Active,7,09/25/2025,Career Center,Marketing,3
+520,608,75,08/07/2024,Active,1,08/17/2024,Faculty Referral,Python,4
+521,577,422,08/30/2024,Completed,6,11/04/2024,Self-signup,Nursing Care,5
+522,378,634,08/30/2025,Active,5,09/30/2025,Alumni Invite,Data Visualization,4
+523,674,119,06/20/2025,Pending,0,,Faculty Referral,Machine Learning,2
+524,963,95,09/28/2024,Active,1,11/23/2024,Alumni Invite,Finance,4
+525,255,760,12/18/2024,Active,8,04/10/2025,Event Sign-up,SQL,4
+526,490,860,02/04/2025,Active,7,02/18/2025,Career Center,SQL,3
+527,915,99,09/12/2025,Active,1,12/07/2025,Self-signup,Data Visualization,4
+528,139,79,01/26/2025,Active,5,04/12/2025,Self-signup,Finance,3
+529,214,707,09/13/2024,Active,7,10/23/2024,Event Sign-up,Project Management,4
+530,387,942,02/24/2025,Active,7,03/31/2025,Self-signup,Project Management,3
+531,539,504,04/03/2025,Pending,0,,Self-signup,Machine Learning,2
+532,109,118,08/14/2025,Declined,0,,Faculty Referral,Finance,2
+533,52,640,06/03/2025,Completed,12,09/08/2025,Self-signup,Python,4
+534,566,659,02/05/2024,Active,8,02/15/2024,Faculty Referral,Cloud Computing,4
+535,520,457,03/07/2024,Completed,4,03/21/2024,Career Center,Project Management,4
+536,257,405,03/01/2025,Completed,7,03/13/2025,Self-signup,Python,4
+537,557,336,05/07/2025,Declined,0,,Faculty Referral,Project Management,2
+538,149,705,03/27/2025,Completed,5,07/20/2025,Career Center,Business Analysis,5
+539,525,509,06/09/2024,Completed,6,08/05/2024,Career Center,Education Technology,5
+540,740,993,09/04/2024,Active,3,10/28/2024,Career Center,Data Visualization,3
+541,593,69,05/14/2024,Active,6,08/23/2024,Faculty Referral,Python,3
+542,662,95,08/28/2024,Pending,0,,Career Center,Machine Learning,2
+543,469,386,09/08/2025,Active,3,11/16/2025,Faculty Referral,Python,3
+544,758,57,12/17/2024,Completed,9,01/30/2025,Career Center,Data Visualization,5
+545,572,727,09/23/2024,Completed,3,12/23/2024,Faculty Referral,Cloud Computing,4
+546,35,94,10/28/2024,Declined,0,,Self-signup,Machine Learning,1
+547,447,689,12/14/2024,Pending,0,,Event Sign-up,Machine Learning,3
+548,491,498,04/07/2024,Active,3,07/14/2024,Alumni Invite,Python,4
+549,756,984,08/10/2025,Active,3,11/22/2025,Self-signup,Cloud Computing,4
+550,875,231,09/24/2024,Active,7,11/27/2024,Event Sign-up,Education Technology,3
+551,67,445,08/05/2025,Completed,12,09/30/2025,Career Center,SQL,5
+552,923,790,04/06/2025,Pending,0,,Faculty Referral,Python,2
+553,883,13,02/03/2024,Active,1,05/17/2024,Event Sign-up,SQL,3
+554,882,418,05/26/2024,Active,3,08/15/2024,Event Sign-up,Nursing Care,4
+555,651,877,05/10/2024,Active,1,08/31/2024,Career Center,Networking,3
+556,367,119,03/30/2024,Active,5,04/11/2024,Self-signup,Networking,3
+557,649,247,09/05/2025,Completed,12,11/01/2025,Faculty Referral,Cloud Computing,5
+558,477,97,08/02/2024,Completed,5,10/04/2024,Alumni Invite,SQL,4
+559,201,637,10/12/2024,Active,6,11/23/2024,Career Center,Data Visualization,4
+560,540,966,07/24/2025,Active,6,09/10/2025,Faculty Referral,Python,4
+561,942,28,06/04/2025,Declined,0,,Alumni Invite,Data Visualization,2
+562,904,826,11/17/2024,Active,7,12/19/2024,Career Center,SQL,4
+563,287,943,06/20/2024,Active,4,06/27/2024,Career Center,Education Technology,3
+564,235,154,10/06/2024,Active,3,12/19/2024,Self-signup,Data Visualization,3
+565,158,592,06/15/2024,Pending,0,,Career Center,Finance,3
+566,313,132,03/29/2024,Declined,0,,Faculty Referral,Data Visualization,2
+567,534,281,09/07/2025,Completed,9,11/07/2025,Career Center,Nursing Care,4
+568,979,540,09/18/2025,Active,1,12/03/2025,Self-signup,Marketing,4
+569,231,502,03/22/2024,Pending,0,,Career Center,Education Technology,2
+570,606,579,04/19/2025,Completed,6,04/27/2025,Self-signup,SQL,5
+571,851,303,01/22/2025,Pending,0,,Self-signup,Marketing,3
+572,70,428,11/11/2024,Active,6,12/23/2024,Event Sign-up,SQL,3
+573,516,11,05/07/2024,Pending,0,,Career Center,SQL,2
+574,155,687,09/30/2024,Active,4,12/14/2024,Self-signup,Python,3
+575,84,326,07/17/2024,Pending,0,,Self-signup,Machine Learning,2
+576,322,115,02/08/2025,Completed,6,05/28/2025,Career Center,Project Management,5
+577,684,566,04/21/2025,Active,7,06/09/2025,Career Center,Marketing,4
+578,585,334,11/08/2024,Active,8,11/28/2024,Faculty Referral,Business Analysis,3
+579,507,815,07/30/2024,Completed,11,10/24/2024,Faculty Referral,Marketing,5
+580,262,248,07/01/2025,Active,6,10/25/2025,Alumni Invite,Python,3
+581,808,564,04/17/2024,Active,6,05/06/2024,Career Center,Python,4
+582,895,612,02/23/2025,Active,3,05/18/2025,Self-signup,Machine Learning,3
+583,715,572,02/23/2024,Active,3,04/27/2024,Career Center,Education Technology,4
+584,289,600,07/04/2024,Declined,0,,Self-signup,Business Analysis,1
+585,530,893,04/04/2024,Active,7,05/10/2024,Faculty Referral,Business Analysis,3
+586,684,986,10/27/2024,Active,3,11/15/2024,Event Sign-up,SQL,4
+587,641,798,09/09/2024,Active,8,10/31/2024,Event Sign-up,Project Management,3
+588,246,227,07/04/2025,Active,5,09/04/2025,Alumni Invite,Business Analysis,3
+589,642,816,04/28/2025,Completed,6,08/04/2025,Self-signup,Business Analysis,5
+590,582,941,01/14/2025,Pending,0,,Faculty Referral,Python,2
+591,89,902,05/07/2025,Declined,0,,Self-signup,Marketing,2
+592,419,759,09/16/2024,Active,8,11/30/2024,Self-signup,Python,3
+593,918,452,07/30/2024,Active,7,11/03/2024,Alumni Invite,Marketing,3
+594,964,462,07/15/2024,Active,5,08/23/2024,Event Sign-up,Education Technology,3
+595,660,373,09/28/2024,Declined,0,,Self-signup,Machine Learning,2
+596,19,978,03/03/2024,Completed,11,04/15/2024,Self-signup,Finance,4
+597,166,305,05/16/2024,Active,8,05/25/2024,Alumni Invite,Machine Learning,3
+598,593,553,05/14/2025,Active,3,08/06/2025,Faculty Referral,Project Management,3
+599,784,654,01/08/2025,Completed,9,01/22/2025,Self-signup,SQL,4
+600,105,398,01/27/2025,Pending,0,,Faculty Referral,Business Analysis,3
+601,695,505,02/12/2025,Pending,0,,Career Center,Networking,2
+602,926,598,09/04/2024,Active,1,10/04/2024,Alumni Invite,Python,4
+603,440,292,02/06/2024,Active,3,05/26/2024,Career Center,SQL,4
+604,951,115,03/25/2025,Active,2,04/20/2025,Career Center,Data Visualization,4
+605,901,574,02/18/2024,Active,6,02/25/2024,Alumni Invite,Finance,4
+606,538,408,05/13/2024,Active,8,07/08/2024,Self-signup,SQL,4
+607,293,944,07/22/2024,Active,8,08/16/2024,Faculty Referral,Machine Learning,4
+608,977,871,02/07/2025,Active,6,02/15/2025,Alumni Invite,Data Visualization,3
+609,703,163,04/29/2025,Active,4,06/05/2025,Career Center,Machine Learning,4
+610,662,571,09/17/2025,Completed,8,10/10/2025,Career Center,Project Management,4
+611,767,822,05/13/2024,Completed,7,09/01/2024,Faculty Referral,Python,5
+612,680,971,02/08/2025,Completed,9,05/18/2025,Alumni Invite,Data Visualization,5
+613,628,43,02/22/2025,Completed,6,04/27/2025,Self-signup,SQL,5
+614,775,185,12/21/2024,Active,1,02/28/2025,Event Sign-up,Networking,3
+615,223,590,05/14/2024,Active,2,09/08/2024,Self-signup,Python,3
+616,630,687,09/15/2025,Pending,0,,Faculty Referral,SQL,3
+617,28,368,01/13/2024,Active,6,01/23/2024,Career Center,Marketing,3
+618,690,739,09/10/2024,Pending,0,,Alumni Invite,Python,3
+619,626,817,12/05/2024,Declined,0,,Faculty Referral,Finance,2
+620,25,618,05/14/2024,Declined,0,,Alumni Invite,Business Analysis,1
+621,233,836,08/30/2025,Active,1,12/16/2025,Faculty Referral,Education Technology,4
+622,941,347,02/11/2024,Active,5,05/09/2024,Career Center,Data Visualization,4
+623,456,717,04/29/2024,Active,5,08/03/2024,Event Sign-up,Data Visualization,3
+624,400,583,04/30/2024,Active,2,08/14/2024,Career Center,Cloud Computing,3
+625,416,230,09/12/2025,Active,7,12/05/2025,Self-signup,Cloud Computing,4
+626,705,729,07/05/2025,Completed,6,10/04/2025,Faculty Referral,Python,5
+627,769,654,05/23/2025,Declined,0,,Career Center,Marketing,2
+628,469,33,09/19/2024,Active,7,12/30/2024,Faculty Referral,Nursing Care,3
+629,991,141,05/21/2024,Active,4,06/26/2024,Self-signup,Cloud Computing,3
+630,341,788,03/17/2024,Completed,4,05/15/2024,Faculty Referral,SQL,4
+631,132,705,02/21/2025,Active,5,05/23/2025,Self-signup,Python,3
+632,31,929,10/19/2024,Pending,0,,Alumni Invite,Nursing Care,3
+633,500,163,07/23/2024,Active,2,09/28/2024,Self-signup,Education Technology,3
+634,878,271,04/02/2025,Pending,0,,Career Center,Business Analysis,3
+635,324,443,02/17/2024,Completed,3,05/21/2024,Alumni Invite,SQL,5
+636,572,576,01/01/2025,Completed,7,03/10/2025,Event Sign-up,Business Analysis,4
+637,637,509,05/12/2024,Pending,0,,Self-signup,Business Analysis,2
+638,693,396,04/29/2025,Pending,0,,Self-signup,Data Visualization,2
+639,786,983,04/26/2024,Active,3,07/30/2024,Self-signup,Python,3
+640,445,275,04/02/2025,Active,4,07/03/2025,Faculty Referral,Machine Learning,3
+641,194,388,12/23/2024,Active,4,03/10/2025,Career Center,Project Management,3
+642,789,24,08/02/2024,Completed,3,11/23/2024,Self-signup,Project Management,4
+643,439,117,07/28/2025,Pending,0,,Faculty Referral,Nursing Care,3
+644,712,7,11/26/2024,Completed,7,01/18/2025,Self-signup,Python,5
+645,330,351,08/05/2025,Declined,0,,Self-signup,SQL,2
+646,429,563,01/20/2024,Active,1,02/21/2024,Career Center,Machine Learning,4
+647,12,440,07/12/2024,Pending,0,,Self-signup,Business Analysis,2
+648,783,156,05/11/2024,Completed,6,09/01/2024,Career Center,SQL,5
+649,19,213,04/16/2025,Declined,0,,Faculty Referral,Machine Learning,1
+650,848,158,07/22/2025,Completed,5,09/30/2025,Faculty Referral,Data Visualization,5
+651,65,877,05/08/2025,Active,3,08/23/2025,Career Center,Machine Learning,3
+652,656,915,03/18/2024,Declined,0,,Event Sign-up,SQL,1
+653,784,482,11/24/2024,Active,6,12/03/2024,Self-signup,SQL,3
+654,977,336,09/26/2024,Pending,0,,Alumni Invite,Cloud Computing,2
+655,555,573,04/19/2024,Completed,10,05/03/2024,Faculty Referral,Finance,4
+656,744,156,07/15/2024,Completed,11,11/10/2024,Alumni Invite,Finance,4
+657,612,491,06/26/2024,Active,5,08/10/2024,Career Center,Data Visualization,3
+658,829,464,02/10/2024,Pending,0,,Self-signup,Cloud Computing,2
+659,955,949,03/13/2025,Declined,0,,Self-signup,Education Technology,1
+660,373,157,03/18/2025,Pending,0,,Event Sign-up,Nursing Care,3
+661,695,88,05/30/2025,Active,1,06/21/2025,Career Center,Project Management,3
+662,557,531,03/10/2024,Declined,0,,Career Center,Python,1
+663,522,154,01/20/2024,Pending,0,,Faculty Referral,Machine Learning,2
+664,13,617,04/25/2025,Completed,4,07/12/2025,Alumni Invite,Business Analysis,5
+665,893,702,06/19/2025,Active,2,06/28/2025,Career Center,Education Technology,3
+666,711,503,02/06/2024,Declined,0,,Self-signup,SQL,1
+667,575,184,08/12/2024,Completed,9,09/13/2024,Self-signup,Machine Learning,5
+668,2,51,08/31/2025,Active,5,11/26/2025,Career Center,Project Management,3
+669,504,233,11/05/2024,Completed,9,02/23/2025,Event Sign-up,Networking,4
+670,117,584,12/14/2024,Active,5,03/25/2025,Career Center,Education Technology,3
+671,545,324,06/15/2025,Completed,11,07/19/2025,Faculty Referral,Python,5
+672,164,147,04/19/2024,Active,7,08/14/2024,Career Center,SQL,4
+673,695,604,03/05/2024,Active,2,03/17/2024,Career Center,Finance,4
+674,450,720,08/28/2025,Completed,7,11/22/2025,Alumni Invite,Python,5
+675,853,547,04/26/2024,Pending,0,,Faculty Referral,Python,3
+676,911,38,09/25/2025,Active,2,01/04/2026,Event Sign-up,Python,4
+677,692,359,08/26/2024,Pending,0,,Faculty Referral,Project Management,2
+678,686,29,01/09/2025,Completed,12,04/04/2025,Self-signup,SQL,5
+679,32,275,01/05/2024,Declined,0,,Faculty Referral,Python,2
+680,422,53,01/14/2024,Active,1,04/15/2024,Alumni Invite,Machine Learning,4
+681,203,361,12/06/2024,Active,7,01/21/2025,Event Sign-up,Data Visualization,4
+682,376,210,02/09/2024,Active,3,04/08/2024,Event Sign-up,Business Analysis,3
+683,849,611,07/10/2024,Completed,9,08/23/2024,Career Center,Marketing,5
+684,391,647,11/09/2024,Active,8,02/16/2025,Alumni Invite,Marketing,4
+685,892,10,09/27/2024,Pending,0,,Alumni Invite,Education Technology,3
+686,473,582,03/25/2025,Declined,0,,Career Center,Project Management,2
+687,46,166,04/21/2024,Pending,0,,Faculty Referral,Networking,3
+688,134,415,06/13/2024,Active,2,09/04/2024,Event Sign-up,Project Management,3
+689,149,318,11/01/2024,Pending,0,,Self-signup,SQL,3
+690,444,807,06/11/2025,Active,3,08/09/2025,Faculty Referral,Networking,4
+691,749,211,01/21/2024,Active,7,02/07/2024,Faculty Referral,SQL,4
+692,441,275,03/31/2025,Declined,0,,Alumni Invite,Project Management,1
+693,917,498,12/05/2024,Pending,0,,Self-signup,Cloud Computing,3
+694,305,945,05/31/2024,Active,4,08/04/2024,Faculty Referral,Machine Learning,4
+695,593,16,07/05/2025,Active,7,09/13/2025,Career Center,Python,3
+696,247,621,06/11/2025,Active,2,07/12/2025,Alumni Invite,Python,3
+697,659,365,01/02/2024,Active,1,04/26/2024,Self-signup,Marketing,3
+698,722,81,03/27/2024,Active,7,04/28/2024,Event Sign-up,Networking,4
+699,155,243,12/11/2024,Pending,0,,Alumni Invite,Python,2
+700,833,295,01/16/2024,Completed,6,03/31/2024,Self-signup,Nursing Care,5
+701,182,968,01/03/2024,Completed,4,04/03/2024,Alumni Invite,SQL,5
+702,34,183,12/24/2024,Completed,11,01/29/2025,Faculty Referral,Marketing,5
+703,788,249,02/22/2025,Active,7,06/06/2025,Self-signup,Machine Learning,4
+704,374,565,09/18/2024,Completed,3,11/10/2024,Faculty Referral,SQL,5
+705,226,75,09/06/2025,Completed,7,10/07/2025,Alumni Invite,Nursing Care,5
+706,341,670,06/20/2024,Completed,12,07/14/2024,Alumni Invite,Python,4
+707,894,238,03/20/2024,Pending,0,,Self-signup,Data Visualization,2
+708,895,242,03/13/2024,Completed,9,04/03/2024,Self-signup,Cloud Computing,4
+709,218,229,01/04/2025,Active,1,04/03/2025,Self-signup,Cloud Computing,3
+710,583,183,08/04/2025,Declined,0,,Self-signup,Business Analysis,1
+711,63,93,05/25/2024,Declined,0,,Self-signup,Python,1
+712,198,341,11/22/2024,Active,8,02/10/2025,Self-signup,Nursing Care,3
+713,288,15,09/24/2024,Pending,0,,Self-signup,Python,3
+714,151,537,02/12/2024,Pending,0,,Alumni Invite,Business Analysis,3
+715,287,501,05/24/2025,Active,4,08/07/2025,Self-signup,Data Visualization,3
+716,264,690,08/24/2025,Active,3,10/29/2025,Self-signup,Data Visualization,4
+717,528,582,03/20/2025,Pending,0,,Faculty Referral,Education Technology,2
+718,585,467,09/01/2024,Active,5,12/01/2024,Alumni Invite,SQL,4
+719,793,535,01/03/2024,Pending,0,,Alumni Invite,Machine Learning,2
+720,936,673,03/17/2025,Pending,0,,Alumni Invite,Finance,3
+721,51,581,09/18/2025,Active,6,09/26/2025,Career Center,SQL,3
+722,196,846,02/07/2024,Active,4,04/06/2024,Self-signup,Data Visualization,3
+723,516,954,03/07/2024,Active,5,05/09/2024,Self-signup,Cloud Computing,4
+724,767,713,03/15/2024,Declined,0,,Event Sign-up,SQL,2
+725,400,606,08/25/2024,Pending,0,,Event Sign-up,Nursing Care,3
+726,317,485,03/28/2024,Active,7,04/23/2024,Career Center,Data Visualization,3
+727,238,399,05/06/2025,Active,1,05/26/2025,Career Center,Business Analysis,4
+728,348,644,01/15/2024,Pending,0,,Career Center,Python,2
+729,611,644,04/24/2025,Active,3,05/01/2025,Faculty Referral,Data Visualization,3
+730,300,176,10/18/2024,Declined,0,,Event Sign-up,Marketing,1
+731,163,215,07/15/2025,Active,8,11/12/2025,Alumni Invite,Python,4
+732,645,777,09/24/2024,Active,6,11/19/2024,Career Center,Finance,4
+733,910,149,03/25/2025,Active,5,05/01/2025,Career Center,Machine Learning,4
+734,304,382,08/10/2024,Completed,10,09/03/2024,Alumni Invite,Data Visualization,4
+735,251,245,07/04/2024,Completed,8,08/20/2024,Event Sign-up,Python,4
+736,600,864,03/20/2025,Pending,0,,Career Center,Cloud Computing,2
+737,336,786,01/03/2024,Completed,3,03/05/2024,Event Sign-up,Data Visualization,4
+738,208,74,08/18/2024,Pending,0,,Self-signup,Python,2
+739,151,359,07/10/2025,Pending,0,,Alumni Invite,SQL,3
+740,903,47,01/25/2024,Completed,12,02/23/2024,Career Center,Business Analysis,5
+741,971,991,06/10/2025,Active,6,08/03/2025,Career Center,Python,3
+742,261,523,04/24/2025,Pending,0,,Career Center,Cloud Computing,2
+743,424,473,02/24/2024,Pending,0,,Faculty Referral,Machine Learning,3
+744,321,27,03/13/2025,Active,5,06/15/2025,Alumni Invite,Business Analysis,3
+745,492,434,02/22/2025,Pending,0,,Career Center,Business Analysis,2
+746,544,64,09/29/2025,Declined,0,,Event Sign-up,Data Visualization,2
+747,352,689,08/28/2024,Completed,4,10/13/2024,Career Center,Cloud Computing,5
+748,902,991,11/03/2024,Declined,0,,Self-signup,Machine Learning,1
+749,620,242,06/16/2024,Completed,11,08/17/2024,Self-signup,Python,4
+750,296,943,02/06/2024,Completed,3,05/05/2024,Career Center,SQL,5
+751,341,547,03/23/2025,Pending,0,,Event Sign-up,Education Technology,3
+752,512,3,09/06/2024,Active,8,10/21/2024,Career Center,Machine Learning,3
+753,855,432,03/23/2024,Pending,0,,Career Center,Cloud Computing,3
+754,626,438,04/04/2024,Pending,0,,Alumni Invite,Finance,2
+755,160,608,04/09/2024,Active,6,07/08/2024,Self-signup,Education Technology,3
+756,628,470,09/08/2025,Pending,0,,Career Center,Nursing Care,2
+757,19,992,07/30/2024,Completed,9,08/31/2024,Event Sign-up,Data Visualization,4
+758,955,851,11/01/2024,Active,3,01/09/2025,Self-signup,Machine Learning,3
+759,255,748,01/09/2024,Active,6,05/06/2024,Faculty Referral,SQL,4
+760,298,339,02/07/2025,Pending,0,,Faculty Referral,Machine Learning,3
+761,288,998,11/21/2024,Declined,0,,Faculty Referral,Python,1
+762,45,547,03/08/2024,Active,8,05/06/2024,Self-signup,SQL,4
+763,345,310,06/14/2025,Active,1,08/07/2025,Self-signup,Python,4
+764,905,551,12/07/2024,Active,4,03/24/2025,Self-signup,Python,3
+765,91,805,12/08/2024,Active,3,03/08/2025,Faculty Referral,SQL,3
+766,294,693,02/11/2025,Pending,0,,Event Sign-up,SQL,2
+767,971,599,05/02/2024,Completed,8,06/07/2024,Self-signup,Project Management,4
+768,548,274,05/13/2025,Pending,0,,Event Sign-up,Python,2
+769,781,595,04/28/2025,Completed,9,08/11/2025,Event Sign-up,Business Analysis,5
+770,237,972,07/20/2024,Active,3,10/06/2024,Event Sign-up,SQL,3
+771,20,590,06/13/2025,Active,4,07/23/2025,Event Sign-up,Machine Learning,4
+772,816,762,09/07/2025,Declined,0,,Self-signup,Data Visualization,2
+773,844,821,03/18/2024,Declined,0,,Career Center,SQL,2
+774,739,836,10/17/2024,Active,4,12/10/2024,Self-signup,SQL,4
+775,844,296,08/08/2024,Pending,0,,Career Center,Python,2
+776,55,299,05/29/2025,Completed,4,07/20/2025,Faculty Referral,Python,4
+777,525,586,04/26/2025,Pending,0,,Career Center,Data Visualization,3
+778,592,590,11/10/2024,Active,7,02/24/2025,Event Sign-up,SQL,3
+779,53,908,11/30/2024,Active,4,02/03/2025,Faculty Referral,Nursing Care,3
+780,854,32,12/04/2024,Active,7,01/22/2025,Self-signup,Cloud Computing,4
+781,3,939,02/23/2024,Declined,0,,Career Center,Cloud Computing,2
+782,596,900,05/16/2024,Completed,12,07/01/2024,Faculty Referral,SQL,5
+783,205,426,05/25/2025,Completed,8,07/03/2025,Faculty Referral,SQL,4
+784,793,661,10/10/2024,Pending,0,,Career Center,Machine Learning,3
+785,995,400,02/08/2025,Completed,4,05/10/2025,Self-signup,Data Visualization,4
+786,886,563,06/29/2024,Completed,6,09/30/2024,Self-signup,Python,5
+787,911,952,05/19/2025,Pending,0,,Faculty Referral,Python,2
+788,56,601,02/20/2024,Active,8,06/17/2024,Faculty Referral,Python,3
+789,692,23,01/28/2025,Active,1,03/27/2025,Career Center,Machine Learning,4
+790,372,21,09/16/2024,Active,4,10/12/2024,Career Center,Project Management,4
+791,241,54,12/15/2024,Completed,7,01/28/2025,Self-signup,Data Visualization,4
+792,220,741,07/18/2024,Active,7,08/14/2024,Self-signup,Business Analysis,3
+793,472,659,08/23/2024,Pending,0,,Career Center,Cloud Computing,3
+794,823,901,07/05/2024,Active,8,09/19/2024,Faculty Referral,Data Visualization,3
+795,988,243,02/22/2024,Active,6,05/11/2024,Event Sign-up,Python,3
+796,32,340,01/21/2024,Completed,12,01/31/2024,Event Sign-up,SQL,4
+797,57,919,03/25/2024,Pending,0,,Self-signup,Education Technology,2
+798,163,970,12/14/2024,Active,2,03/16/2025,Self-signup,Project Management,4
+799,600,57,07/25/2025,Pending,0,,Career Center,Python,2
+800,622,312,05/14/2024,Completed,3,07/21/2024,Career Center,SQL,4
+801,569,457,08/15/2025,Active,2,11/22/2025,Career Center,Python,3
+802,651,712,01/02/2024,Active,8,04/22/2024,Self-signup,Data Visualization,3
+803,818,953,07/03/2024,Completed,10,10/11/2024,Event Sign-up,Business Analysis,4
+804,872,608,11/02/2024,Pending,0,,Event Sign-up,Project Management,2
+805,932,584,08/03/2025,Active,5,11/08/2025,Alumni Invite,Project Management,4
+806,30,417,03/01/2024,Active,2,05/13/2024,Faculty Referral,Nursing Care,4
+807,916,70,09/26/2024,Declined,0,,Self-signup,SQL,2
+808,299,177,01/09/2024,Declined,0,,Self-signup,Project Management,2
+809,413,140,08/20/2025,Declined,0,,Faculty Referral,Data Visualization,2
+810,899,324,09/20/2024,Active,7,10/05/2024,Career Center,Finance,3
+811,834,857,04/15/2025,Pending,0,,Self-signup,SQL,2
+812,260,168,08/08/2025,Active,2,11/02/2025,Event Sign-up,Education Technology,3
+813,550,443,08/08/2024,Active,1,08/31/2024,Faculty Referral,Cloud Computing,3
+814,925,896,02/26/2024,Completed,9,04/13/2024,Career Center,Python,4
+815,31,485,08/17/2024,Completed,6,11/23/2024,Faculty Referral,Networking,4
+816,861,788,03/20/2025,Pending,0,,Career Center,Data Visualization,3
+817,540,115,05/30/2024,Pending,0,,Event Sign-up,Project Management,2
+818,588,752,02/20/2024,Active,5,06/02/2024,Event Sign-up,Project Management,3
+819,911,621,06/02/2025,Active,7,06/22/2025,Career Center,Python,3
+820,288,834,09/23/2025,Active,2,01/14/2026,Event Sign-up,Education Technology,4
+821,877,706,01/30/2024,Declined,0,,Faculty Referral,Machine Learning,2
+822,39,827,08/27/2025,Completed,3,11/13/2025,Career Center,Machine Learning,4
+823,308,434,11/13/2024,Pending,0,,Self-signup,SQL,3
+824,633,225,09/03/2024,Active,5,12/26/2024,Self-signup,Python,3
+825,569,782,04/21/2024,Declined,0,,Self-signup,Education Technology,2
+826,286,323,01/02/2024,Completed,10,02/09/2024,Self-signup,Python,5
+827,541,528,05/13/2024,Completed,7,09/02/2024,Event Sign-up,SQL,4
+828,932,75,05/09/2024,Completed,5,08/25/2024,Career Center,Machine Learning,4
+829,853,956,11/24/2024,Active,3,01/25/2025,Faculty Referral,Machine Learning,4
+830,62,513,02/27/2025,Active,4,03/08/2025,Faculty Referral,Project Management,4
+831,759,702,01/02/2024,Declined,0,,Self-signup,Business Analysis,1
+832,262,679,07/21/2024,Active,1,09/09/2024,Career Center,Business Analysis,4
+833,773,233,01/22/2024,Declined,0,,Faculty Referral,Nursing Care,2
+834,177,522,03/25/2024,Active,2,06/29/2024,Alumni Invite,Business Analysis,3
+835,360,508,06/20/2024,Declined,0,,Alumni Invite,Data Visualization,1
+836,112,362,05/12/2024,Active,1,06/26/2024,Event Sign-up,Cloud Computing,4
+837,211,109,08/05/2025,Active,8,11/18/2025,Self-signup,Machine Learning,3
+838,604,200,06/13/2024,Pending,0,,Self-signup,Business Analysis,2
+839,444,650,04/18/2025,Active,1,07/21/2025,Alumni Invite,Finance,3
+840,935,332,09/09/2024,Active,1,12/18/2024,Event Sign-up,Data Visualization,4
+841,791,549,06/01/2025,Pending,0,,Career Center,Python,3
+842,420,423,12/13/2024,Active,5,12/24/2024,Self-signup,Cloud Computing,3
+843,57,467,05/04/2025,Active,5,07/16/2025,Career Center,Cloud Computing,3
+844,140,800,02/17/2024,Completed,6,05/15/2024,Faculty Referral,Project Management,5
+845,904,463,02/23/2025,Pending,0,,Self-signup,Data Visualization,2
+846,353,697,10/10/2024,Completed,8,11/06/2024,Faculty Referral,Business Analysis,4
+847,599,648,01/13/2024,Active,8,02/10/2024,Self-signup,Business Analysis,4
+848,378,745,05/26/2024,Completed,12,06/11/2024,Career Center,SQL,4
+849,101,933,03/17/2025,Active,2,04/02/2025,Career Center,Nursing Care,3
+850,296,332,09/30/2024,Active,7,11/28/2024,Career Center,Python,3
+851,32,560,07/05/2024,Active,7,09/06/2024,Event Sign-up,Project Management,3
+852,612,526,03/10/2024,Active,3,03/23/2024,Career Center,SQL,3
+853,576,299,02/21/2025,Pending,0,,Self-signup,Cloud Computing,2
+854,870,945,02/22/2025,Declined,0,,Alumni Invite,Finance,2
+855,462,803,06/01/2024,Completed,7,08/16/2024,Alumni Invite,Finance,4
+856,798,338,01/31/2025,Active,3,04/11/2025,Alumni Invite,Networking,4
+857,412,472,05/12/2024,Pending,0,,Alumni Invite,Cloud Computing,2
+858,149,476,05/30/2025,Active,4,06/22/2025,Career Center,Business Analysis,4
+859,667,661,03/06/2024,Active,6,04/16/2024,Faculty Referral,Cloud Computing,4
+860,236,144,08/26/2025,Active,6,11/15/2025,Faculty Referral,Marketing,3
+861,124,68,07/11/2024,Active,3,10/08/2024,Self-signup,Education Technology,4
+862,921,606,03/13/2025,Completed,5,04/14/2025,Alumni Invite,Data Visualization,4
+863,269,251,02/17/2025,Active,3,04/14/2025,Career Center,Cloud Computing,4
+864,976,746,04/13/2025,Active,5,07/18/2025,Self-signup,Marketing,4
+865,288,748,05/13/2025,Completed,7,07/21/2025,Self-signup,Business Analysis,4
+866,832,86,09/05/2025,Active,3,12/29/2025,Self-signup,Machine Learning,4
+867,120,695,07/01/2025,Active,2,09/09/2025,Career Center,SQL,4
+868,60,679,04/28/2025,Active,6,07/23/2025,Faculty Referral,Machine Learning,4
+869,542,355,05/01/2025,Completed,8,05/21/2025,Faculty Referral,Business Analysis,5
+870,907,926,11/01/2024,Completed,3,01/22/2025,Career Center,Finance,4
+871,884,763,09/02/2024,Pending,0,,Event Sign-up,Education Technology,2
+872,658,917,03/29/2024,Active,8,04/23/2024,Self-signup,Machine Learning,4
+873,263,295,03/27/2024,Completed,12,05/12/2024,Faculty Referral,Machine Learning,4
+874,632,597,03/04/2025,Completed,5,04/27/2025,Career Center,SQL,5
+875,714,547,09/23/2025,Pending,0,,Faculty Referral,Data Visualization,3
+876,970,191,06/15/2024,Active,8,10/13/2024,Career Center,Python,3
+877,270,759,05/06/2024,Declined,0,,Career Center,Cloud Computing,1
+878,253,279,09/01/2024,Pending,0,,Career Center,Machine Learning,3
+879,841,415,01/03/2024,Active,2,01/15/2024,Event Sign-up,Education Technology,4
+880,631,40,11/09/2024,Completed,7,02/06/2025,Event Sign-up,Education Technology,5
+881,715,144,05/04/2025,Active,7,08/27/2025,Faculty Referral,Data Visualization,4
+882,130,429,04/17/2025,Active,1,06/03/2025,Career Center,Machine Learning,4
+883,123,92,05/28/2025,Active,7,07/14/2025,Career Center,Business Analysis,3
+884,671,508,01/04/2024,Declined,0,,Faculty Referral,Education Technology,2
+885,774,536,05/18/2025,Active,1,07/19/2025,Self-signup,Marketing,3
+886,457,324,08/30/2024,Pending,0,,Career Center,SQL,3
+887,194,858,06/27/2024,Completed,9,09/03/2024,Self-signup,Python,5
+888,242,583,03/12/2025,Active,7,05/14/2025,Career Center,Networking,4
+889,176,295,06/06/2025,Completed,10,08/04/2025,Self-signup,Cloud Computing,4
+890,310,190,10/10/2024,Pending,0,,Self-signup,Project Management,2
+891,939,30,06/25/2025,Active,3,08/03/2025,Alumni Invite,Cloud Computing,3
+892,411,463,06/02/2024,Active,4,07/15/2024,Event Sign-up,Finance,3
+893,218,200,12/07/2024,Active,7,03/21/2025,Career Center,Machine Learning,4
+894,447,514,09/07/2025,Declined,0,,Self-signup,Business Analysis,2
+895,519,580,02/21/2025,Completed,9,04/21/2025,Career Center,Education Technology,4
+896,334,903,11/02/2024,Pending,0,,Career Center,Business Analysis,3
+897,496,959,01/22/2025,Pending,0,,Event Sign-up,Project Management,2
+898,947,7,02/02/2025,Completed,4,03/31/2025,Event Sign-up,SQL,4
+899,214,536,01/15/2025,Active,1,04/20/2025,Career Center,Project Management,4
+900,234,659,07/20/2024,Active,6,09/22/2024,Self-signup,SQL,4
+901,189,833,06/19/2024,Declined,0,,Faculty Referral,SQL,2
+902,346,669,10/24/2024,Active,3,11/26/2024,Career Center,Finance,3
+903,229,832,04/30/2025,Pending,0,,Faculty Referral,Machine Learning,2
+904,121,68,08/08/2024,Completed,4,08/20/2024,Faculty Referral,Project Management,4
+905,189,730,07/07/2025,Pending,0,,Faculty Referral,Data Visualization,2
+906,672,295,08/29/2025,Active,7,09/19/2025,Career Center,Python,3
+907,348,267,07/16/2025,Active,8,09/14/2025,Faculty Referral,SQL,3
+908,398,934,05/06/2025,Completed,4,07/08/2025,Career Center,Business Analysis,4
+909,306,943,09/20/2024,Active,1,01/02/2025,Career Center,SQL,4
+910,955,303,09/09/2025,Active,3,11/12/2025,Event Sign-up,Python,3
+911,699,141,08/14/2024,Active,5,09/19/2024,Self-signup,Marketing,4
+912,873,12,04/01/2025,Completed,5,07/30/2025,Faculty Referral,SQL,5
+913,176,402,10/16/2024,Completed,7,01/13/2025,Self-signup,Education Technology,4
+914,516,305,05/07/2024,Declined,0,,Self-signup,SQL,1
+915,409,702,09/11/2025,Declined,0,,Career Center,Education Technology,1
+916,185,753,05/25/2025,Pending,0,,Career Center,Python,3
+917,813,350,05/15/2024,Declined,0,,Career Center,Python,2
+918,442,865,02/11/2025,Completed,8,03/18/2025,Self-signup,SQL,5
+919,859,38,01/31/2025,Completed,12,03/10/2025,Career Center,Education Technology,4
+920,544,525,09/22/2024,Pending,0,,Career Center,Machine Learning,2
+921,160,952,11/15/2024,Completed,7,02/14/2025,Event Sign-up,Python,5
+922,798,156,05/04/2024,Active,4,08/02/2024,Event Sign-up,Data Visualization,4
+923,830,447,08/27/2024,Completed,9,10/13/2024,Career Center,Cloud Computing,4
+924,851,790,01/29/2025,Active,2,05/14/2025,Career Center,Cloud Computing,3
+925,408,38,02/03/2025,Completed,5,02/13/2025,Alumni Invite,Project Management,5
+926,294,442,01/29/2025,Completed,6,03/30/2025,Faculty Referral,Data Visualization,5
+927,934,744,06/12/2025,Active,7,07/23/2025,Event Sign-up,Business Analysis,3
+928,92,115,05/09/2024,Active,1,08/19/2024,Faculty Referral,Marketing,4
+929,926,9,06/15/2024,Active,5,10/08/2024,Career Center,Project Management,3
+930,708,182,07/01/2025,Completed,8,07/09/2025,Self-signup,Networking,4
+931,274,71,03/27/2024,Completed,10,04/08/2024,Self-signup,Cloud Computing,5
+932,407,819,06/27/2025,Active,7,10/12/2025,Alumni Invite,Finance,4
+933,3,53,12/03/2024,Active,7,02/21/2025,Career Center,Education Technology,4
+934,810,499,06/24/2024,Declined,0,,Self-signup,Machine Learning,2
+935,413,97,03/26/2024,Completed,12,05/21/2024,Self-signup,Marketing,5
+936,232,384,08/23/2024,Completed,4,09/29/2024,Self-signup,Data Visualization,5
+937,531,201,09/15/2024,Completed,3,10/31/2024,Alumni Invite,SQL,5
+938,373,852,05/17/2025,Active,4,08/01/2025,Faculty Referral,Nursing Care,4
+939,745,755,09/17/2025,Active,8,10/13/2025,Self-signup,Business Analysis,4
+940,533,666,08/28/2024,Pending,0,,Self-signup,SQL,3
+941,435,877,07/03/2025,Active,3,08/16/2025,Alumni Invite,Networking,3
+942,697,476,02/19/2025,Declined,0,,Alumni Invite,Business Analysis,2
+943,843,90,01/18/2024,Completed,8,02/02/2024,Faculty Referral,Python,4
+944,645,542,12/06/2024,Active,1,04/04/2025,Faculty Referral,Project Management,3
+945,95,784,03/15/2024,Active,7,05/09/2024,Alumni Invite,Data Visualization,4
+946,894,710,06/09/2024,Completed,5,08/18/2024,Alumni Invite,SQL,5
+947,95,878,01/02/2025,Active,8,01/14/2025,Faculty Referral,Finance,4
+948,955,432,12/09/2024,Active,2,03/23/2025,Self-signup,Python,3
+949,635,515,04/18/2024,Active,5,07/17/2024,Self-signup,Nursing Care,4
+950,666,728,03/29/2025,Declined,0,,Self-signup,Project Management,2
+951,821,380,05/31/2024,Declined,0,,Alumni Invite,Networking,2
+952,556,202,03/17/2025,Completed,5,04/22/2025,Career Center,Data Visualization,4
+953,745,163,08/03/2024,Active,6,08/21/2024,Event Sign-up,SQL,3
+954,114,140,06/25/2024,Active,2,07/04/2024,Self-signup,Nursing Care,4
+955,906,762,08/29/2025,Declined,0,,Self-signup,Marketing,1
+956,584,76,06/16/2025,Completed,4,08/11/2025,Career Center,Python,4
+957,61,40,01/02/2025,Active,3,01/12/2025,Self-signup,Marketing,4
+958,541,942,04/22/2025,Active,1,06/30/2025,Career Center,Marketing,3
+959,938,940,09/03/2025,Active,4,12/08/2025,Faculty Referral,Python,4
+960,342,500,06/15/2025,Completed,5,08/15/2025,Alumni Invite,Education Technology,5
+961,644,388,08/29/2024,Active,1,10/07/2024,Self-signup,Project Management,3
+962,24,517,09/25/2024,Pending,0,,Career Center,Nursing Care,2
+963,925,46,01/07/2024,Completed,12,03/26/2024,Self-signup,Data Visualization,4
+964,318,367,10/26/2024,Active,5,11/15/2024,Event Sign-up,Finance,3
+965,383,664,04/25/2024,Completed,9,05/19/2024,Alumni Invite,Finance,4
+966,803,884,05/18/2025,Active,2,08/02/2025,Career Center,Data Visualization,3
+967,127,335,04/04/2025,Pending,0,,Self-signup,Python,3
+968,781,947,04/03/2025,Active,5,06/11/2025,Faculty Referral,Cloud Computing,3
+969,416,291,09/24/2024,Completed,6,12/05/2024,Faculty Referral,Cloud Computing,5
+970,326,764,05/15/2024,Active,8,08/11/2024,Event Sign-up,Python,3
+971,574,837,04/02/2024,Active,7,06/08/2024,Event Sign-up,Cloud Computing,4
+972,713,623,02/17/2025,Declined,0,,Faculty Referral,Networking,2
+973,172,488,06/29/2024,Pending,0,,Self-signup,Python,2
+974,506,90,09/06/2025,Pending,0,,Self-signup,SQL,3
+975,525,769,08/27/2024,Active,1,12/22/2024,Career Center,Python,3
+976,746,544,07/20/2024,Active,7,08/25/2024,Self-signup,Business Analysis,3
+977,741,992,05/11/2025,Active,7,06/17/2025,Faculty Referral,Python,4
+978,519,623,12/11/2024,Pending,0,,Self-signup,Networking,2
+979,959,564,12/26/2024,Active,6,03/26/2025,Self-signup,Nursing Care,4
+980,911,232,07/11/2025,Declined,0,,Faculty Referral,SQL,1
+981,762,15,04/16/2024,Pending,0,,Career Center,Data Visualization,2
+982,277,939,04/24/2025,Completed,4,05/03/2025,Self-signup,SQL,4
+983,35,103,05/01/2024,Pending,0,,Faculty Referral,Nursing Care,2
+984,95,133,09/29/2025,Declined,0,,Faculty Referral,Machine Learning,1
+985,11,863,01/07/2024,Completed,6,04/07/2024,Alumni Invite,Networking,5
+986,969,348,07/05/2025,Pending,0,,Event Sign-up,Nursing Care,3
+987,734,759,02/16/2025,Active,3,02/24/2025,Event Sign-up,Nursing Care,3
+988,396,633,03/15/2024,Active,1,05/29/2024,Alumni Invite,SQL,3
+989,84,98,02/09/2024,Completed,10,02/27/2024,Self-signup,Nursing Care,4
+990,661,180,09/14/2025,Active,2,11/04/2025,Self-signup,Python,3
+991,580,517,11/23/2024,Completed,8,01/12/2025,Faculty Referral,Education Technology,5
+992,825,986,08/04/2024,Active,6,10/24/2024,Career Center,Business Analysis,3
+993,823,608,04/17/2025,Completed,7,08/11/2025,Self-signup,SQL,4
+994,50,846,01/19/2025,Pending,0,,Alumni Invite,Data Visualization,3
+995,340,402,10/23/2024,Completed,8,11/05/2024,Career Center,Marketing,5
+996,964,654,06/27/2024,Pending,0,,Self-signup,SQL,2
+997,281,513,05/14/2025,Active,7,05/31/2025,Self-signup,Education Technology,4
+998,154,491,09/01/2024,Active,2,10/13/2024,Career Center,Education Technology,3
+999,675,684,09/18/2024,Completed,9,11/30/2024,Self-signup,Nursing Care,4
+1000,156,769,03/27/2024,Active,4,05/05/2024,Event Sign-up,Project Management,4
