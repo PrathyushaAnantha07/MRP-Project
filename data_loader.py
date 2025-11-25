@@ -1,15 +1,20 @@
+# data_loader.py
+
+import os
 import pandas as pd
 
-def load_data():
-    # TODO: if you move the CSVs, update this base_path
-    base_path = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/App/Synthetic_Alumni_Data"
+# Base path = folder where *this* file lives (the repo root on Streamlit Cloud)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_PATH = os.path.join(BASE_DIR, "Synthetic_Alumni_Data")
 
-    alumni = pd.read_csv(f"{base_path}/alumni_profiles.csv")
-    skills = pd.read_csv(f"{base_path}/skills_interests.csv")
-    mentor = pd.read_csv(f"{base_path}/mentorship.csv")
-    events = pd.read_csv(f"{base_path}/events_registrations.csv")
-    jobs = pd.read_csv(f"{base_path}/jobs_applications.csv")
-    msgs = pd.read_csv(f"{base_path}/messages_engagement.csv")
+def load_data():
+    # Use relative paths so it works both locally and in the cloud
+    alumni = pd.read_csv(os.path.join(BASE_PATH, "alumni_profiles.csv"))
+    skills = pd.read_csv(os.path.join(BASE_PATH, "skills_interests.csv"))
+    mentor = pd.read_csv(os.path.join(BASE_PATH, "mentorship.csv"))
+    events = pd.read_csv(os.path.join(BASE_PATH, "events_registrations.csv"))
+    jobs = pd.read_csv(os.path.join(BASE_PATH, "jobs_applications.csv"))
+    msgs = pd.read_csv(os.path.join(BASE_PATH, "messages_engagement.csv"))
 
     # Try to parse dates (ignore errors instead of crashing)
     date_cols = {
