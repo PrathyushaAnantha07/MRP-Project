@@ -5,7 +5,10 @@ import pandas as pd
 import os
 
 # ✅ Path to your CSV
-BASE_PATH = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/App/Synthetic_Alumni_Data"
+BASE_PATH = os.path.join(
+    os.path.dirname(os.path.dirname(__file__)),  
+    "Synthetic_Alumni_Data"
+)
 DATA_PATH = os.path.join(BASE_PATH, "mentorship.csv")
 
 

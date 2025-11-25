@@ -6,7 +6,10 @@ import altair as alt
 import os
 
 # 👇 Adjust this to your folder path
-BASE_PATH = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/App/Synthetic_Alumni_Data"
+BASE_PATH = os.path.join(
+    os.path.dirname(os.path.dirname(__file__)),  
+    "Synthetic_Alumni_Data"
+)
 DATA_PATH = os.path.join(BASE_PATH, "events_registrations.csv")
 
 

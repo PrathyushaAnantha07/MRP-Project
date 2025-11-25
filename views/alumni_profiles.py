@@ -1,11 +1,13 @@
 # views/alumni_profiles.py
-
 import streamlit as st
 import pandas as pd
 import os
 
-# ✅ Absolute base path to your datasets
-BASE_PATH = "/Users/saisrivatsat/Downloads/UDownloads/Hruthik #SLU/MRP/App/Synthetic_Alumni_Data"
+# ✅ Base path to datasets 
+BASE_PATH = os.path.join(
+    os.path.dirname(os.path.dirname(__file__)),  
+    "Synthetic_Alumni_Data"
+)
 DATA_PATH = os.path.join(BASE_PATH, "alumni_profiles.csv")
 
 
