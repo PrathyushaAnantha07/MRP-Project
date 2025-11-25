@@ -332,7 +332,7 @@ def render(jobs_df: pd.DataFrame):
                 st.session_state["jobs_df"] = df
                 _save_jobs(df)
                 st.warning(f"🗑️ Application ID {selected_app} deleted.")
-                st.experimental_rerun()
+                st.rerun()
 
     # ===== RIGHT: CREATE NEW APPLICATION =====
     with col_right:

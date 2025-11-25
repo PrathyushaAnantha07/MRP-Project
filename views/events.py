@@ -296,7 +296,7 @@ def render(events_df: pd.DataFrame):
                 st.session_state["events_df"] = df
                 _save_events(df)
                 st.warning(f"🗑️ Registration ID {selected_reg} deleted.")
-                st.experimental_rerun()
+                st.rerun()
 
     # ===== RIGHT: CREATE NEW REGISTRATION =====
     with col_right:

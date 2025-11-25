@@ -239,7 +239,7 @@ def sidebar_menu():
     # Logout button right under the header
     if st.sidebar.button("Logout", key="logout_btn", use_container_width=True):
         st.session_state.clear()
-        st.experimental_rerun()
+        st.rerun()
 
     st.sidebar.markdown("<hr>", unsafe_allow_html=True)
 
@@ -257,7 +257,7 @@ def sidebar_menu():
     # Refresh data button
     if st.sidebar.button("🔄 Refresh data from CSV", key="refresh_btn", use_container_width=True):
         st.session_state["data_stale"] = True
-        st.experimental_rerun()
+        st.rerun()
 
     st.sidebar.caption("Team 19 · Recent Alumni Focus")
 

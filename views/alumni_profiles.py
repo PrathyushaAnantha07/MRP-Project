@@ -176,7 +176,7 @@ def render(alumni_df: pd.DataFrame):
                 st.session_state["alumni_df"] = df
                 _save_alumni(df)
                 st.warning(f"🗑️ Alumni ID {selected_id} deleted successfully.")
-                st.experimental_rerun()
+                st.rerun()
 
     # ----------------- CREATE NEW -----------------
     with right_col:

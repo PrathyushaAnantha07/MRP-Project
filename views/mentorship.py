@@ -191,7 +191,7 @@ def render(mentor_df: pd.DataFrame):
                 st.session_state["mentor_df"] = df
                 _save_mentorship(df)
                 st.warning(f"🗑️ Mentorship ID {selected_id} deleted.")
-                st.experimental_rerun()
+                st.rerun()
 
     # ===== RIGHT: CREATE NEW =====
     with col_right:
