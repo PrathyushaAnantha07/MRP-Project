@@ -211,7 +211,7 @@ def show_login():
             time.sleep(2)
             msg.empty()
 
-            st.experimental_rerun()
+            st.rerun()
         else:
             st.error("Invalid username or password. Hint: admin / veda123 😉")
 
